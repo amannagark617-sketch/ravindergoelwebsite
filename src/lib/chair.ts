@@ -209,7 +209,7 @@ function proceduralChair(): Chair {
 }
 
 /* The real Little Nap chair, scanned as one solid piece: it cannot recline, so it turns and lifts instead. */
-const STEEL = 0x6f87ad;
+const LEATHER_RED = 0xa8202e;
 
 function realChair(detail: "hi" | "lite"): Chair {
   const m = model!;
@@ -256,12 +256,12 @@ export function primeChairModel(): Promise<void> {
         hi: prep(geo(hi), Math.PI / 4),
         lite: prep(geo(lite), Math.PI / 5),
         leather: new THREE.MeshPhysicalMaterial({
-          color: STEEL,
+          color: LEATHER_RED,
           roughness: 0.5,
           metalness: 0,
           sheen: 0.25,
           sheenRoughness: 0.5,
-          sheenColor: new THREE.Color(0xa9bbd6),
+          sheenColor: new THREE.Color(0xd46a74),
           clearcoat: 0.15,
           clearcoatRoughness: 0.5,
         }),
