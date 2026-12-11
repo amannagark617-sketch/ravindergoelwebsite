@@ -63,7 +63,7 @@ const jsonLd = {
       "@type": "Person",
       "@id": `${SITE_URL}/#person`,
       name: "Ravinder Goel",
-      alternateName: ["RG", "Ravinder Goel Little Nap"],
+      alternateName: ["RG", "Ravinder Goel Little Nap", "Ravindra Goel", "Ravinder Goyal", "Ravindra Goyal"],
       url: SITE_URL,
       image: `${SITE_URL}/images/ravinder-office.jpg`,
       jobTitle: "Founder and CEO",

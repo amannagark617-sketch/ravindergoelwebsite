@@ -29,6 +29,7 @@ let shared: Shared | null = null;
 type Model = { hi: THREE.BufferGeometry; lite: THREE.BufferGeometry; leather: THREE.MeshPhysicalMaterial };
 let model: Model | null = null;
 let primed: Promise<void> | null = null;
+let primedHi = false;
 
 /** Extrude a side profile drawn in (z, y) across the chair's width, centred on x = 0. */
 function side(shape: THREE.Shape, width: number, bevel = 0.04): THREE.BufferGeometry {
@@ -242,19 +243,22 @@ function prep(g: THREE.BufferGeometry, crease: number): THREE.BufferGeometry {
 }
 
 /** Loads the real chair (full detail and light). Falls back to the procedural chair if it fails. */
-export function primeChairModel(): Promise<void> {
-  if (primed) return primed;
+export function primeChairModel(withHi = false): Promise<void> {
+  if (primed && (!withHi || primedHi)) return primed;
+  primedHi = primedHi || withHi;
   primed = (async () => {
     try {
       const loader = new GLTFLoader();
+      // The full-detail chair (about 1 MB) is fetched only by scenes that ask for it.
       const [hi, lite] = await Promise.all([
-        loader.loadAsync("/models/recliner.glb"),
+        withHi ? loader.loadAsync("/models/recliner.glb") : Promise.resolve(null),
         loader.loadAsync("/models/recliner-lite.glb"),
       ]);
       const geo = (g: { scene: THREE.Object3D }) => (g.scene.children[0] as THREE.Mesh).geometry;
+      const liteGeo = prep(geo(lite), Math.PI / 5);
       model = {
-        hi: prep(geo(hi), Math.PI / 4),
-        lite: prep(geo(lite), Math.PI / 5),
+        hi: hi ? prep(geo(hi), Math.PI / 4) : liteGeo,
+        lite: liteGeo,
         leather: new THREE.MeshPhysicalMaterial({
           color: LEATHER_RED,
           roughness: 0.5,

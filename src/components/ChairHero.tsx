@@ -15,7 +15,7 @@ export default function ChairHero() {
     if (!webglOk()) return;
     let alive = true;
     let off = () => {};
-    primeChairModel().then(() => {
+    primeChairModel(true).then(() => {
       if (alive) off = setup();
     });
     return () => {

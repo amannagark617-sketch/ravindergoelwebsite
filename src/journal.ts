@@ -5,11 +5,13 @@ export type Article = {
   title: string;
   description: string;
   date: string; // ISO
+  updated?: string; // ISO, when the text was last changed
   minutes: number;
   topic: string;
   body: Block[];
   sources: Source[];
   related: Source[];
+  faq?: { q: string; a: string }[];
 };
 
 const LI: Source = { label: "Ravinder Goel on LinkedIn", href: "https://www.linkedin.com/in/ravindergoel/" };
@@ -58,6 +60,8 @@ export const articles: Article[] = [
     related: [
       { label: "His journey", href: "/journey" },
       { label: "Press kit and fact sheet", href: "/press" },
+      { label: "The Little Nap story", href: "/little-nap" },
+      { label: "The observation behind Little Nap", href: "/journal/the-observation-behind-little-nap" },
     ],
   },
   {
@@ -97,6 +101,8 @@ export const articles: Article[] = [
     related: [
       { label: "Vision", href: "/vision" },
       { label: "Values", href: "/values" },
+      { label: "His journey", href: "/journey" },
+      { label: "How to choose a recliner", href: "/journal/how-to-choose-a-recliner" },
     ],
   },
   {
@@ -136,7 +142,11 @@ export const articles: Article[] = [
       { label: "How He Built a ₹100 Crore Furniture Empire (YouTube)", href: "https://youtu.be/lZpzhJfoxog" },
       LI,
     ],
-    related: [{ label: "His journey", href: "/journey" }],
+    related: [
+      { label: "His journey", href: "/journey" },
+      { label: "From ₹5 lakh to ₹100 crore", href: "/journal/from-5-lakh-to-100-crore" },
+      { label: "Press kit and fact sheet", href: "/press" },
+    ],
   },
   {
     slug: "recliners-in-1300-cinema-screens",
@@ -179,6 +189,7 @@ export const articles: Article[] = [
     related: [
       { label: "The Little Nap story and group", href: "/little-nap" },
       { label: "Showrooms", href: "/showrooms" },
+      { label: "Planning a home theatre with recliners", href: "/journal/home-theatre-recliners-how-to-plan" },
     ],
   },
   {
@@ -213,7 +224,11 @@ export const articles: Article[] = [
       { label: "FounderGyaan interview, shared by Ravinder Goel", href: "https://www.linkedin.com/in/ravindergoel/" },
       { label: "Little Nap: La-Z-Boy at Little Nap", href: "https://www.littlenap.in/about-lazyboy" },
     ],
-    related: [{ label: "La-Z-Boy in India: the full story", href: "/la-z-boy" }],
+    related: [
+      { label: "La-Z-Boy in India: the full story", href: "/la-z-boy" },
+      { label: "Little Nap recliners", href: "/recliners" },
+      { label: "The Little Nap story", href: "/little-nap" },
+    ],
   },
   {
     slug: "afmt-north-india-chapter",
@@ -246,7 +261,11 @@ export const articles: Article[] = [
     sources: [
       { label: "Ravinder Goel on LinkedIn: AFMT North India Chapter 3rd AGM", href: "https://www.linkedin.com/in/ravindergoel/" },
     ],
-    related: [{ label: "About AFMT on the Journey page", href: "/journey" }],
+    related: [
+      { label: "About AFMT on the Journey page", href: "/journey" },
+      { label: "Awards and press", href: "/recognition" },
+      { label: "The Little Nap story", href: "/little-nap" },
+    ],
   },
   {
     slug: "building-a-470-person-team",
@@ -287,7 +306,11 @@ export const articles: Article[] = [
       { label: "Ravinder Goel on LinkedIn: Q2 Review and Q3 Strategy Meeting (October 2026)", href: "https://www.linkedin.com/in/ravindergoel/" },
       { label: "Ravinder Goel on LinkedIn: The greatest achievement of any organization is who it builds", href: "https://www.linkedin.com/in/ravindergoel/" },
     ],
-    related: [{ label: "Values and beliefs", href: "/values" }],
+    related: [
+      { label: "Values and beliefs", href: "/values" },
+      { label: "The Little Nap story", href: "/little-nap" },
+      { label: "Fifteen years of Little Nap", href: "/journal/fifteen-years-of-little-nap" },
+    ],
   },
   {
     slug: "leading-through-uncertainty",
@@ -317,7 +340,11 @@ export const articles: Article[] = [
       },
     ],
     sources: [{ label: "Ravinder Goel on LinkedIn: How long is this going to continue? (2026)", href: "https://www.linkedin.com/in/ravindergoel/" }],
-    related: [{ label: "Vision", href: "/vision" }],
+    related: [
+      { label: "Vision", href: "/vision" },
+      { label: "His journey", href: "/journey" },
+      { label: "Building a 470-person team", href: "/journal/building-a-470-person-team" },
+    ],
   },
   {
     slug: "fifteen-years-of-little-nap",
@@ -347,7 +374,11 @@ export const articles: Article[] = [
       },
     ],
     sources: [{ label: "Ravinder Goel on LinkedIn: 15 Years of Little Nap. A Journey of Gratitude (15 July 2026)", href: "https://www.linkedin.com/in/ravindergoel/" }],
-    related: [{ label: "His journey", href: "/journey" }],
+    related: [
+      { label: "His journey", href: "/journey" },
+      { label: "The Little Nap story", href: "/little-nap" },
+      { label: "Little Nap recliners", href: "/recliners" },
+    ],
   },
   {
     slug: "little-nap-franchise",
@@ -381,14 +412,19 @@ export const articles: Article[] = [
       { label: "Ravinder Goel on LinkedIn: Why do some brands expand across India faster than others? (2026)", href: "https://www.linkedin.com/in/ravindergoel/" },
       { label: "Little Nap: franchise enquiries", href: "https://www.littlenap.in/franchise" },
     ],
-    related: [{ label: "Showrooms", href: "/showrooms" }],
+    related: [
+      { label: "Showrooms", href: "/showrooms" },
+      { label: "The Little Nap story", href: "/little-nap" },
+      { label: "How a Little Nap recliner is made", href: "/journal/how-a-little-nap-recliner-is-made" },
+    ],
   },
   {
     slug: "manual-vs-motorised-recliners",
     title: "Manual vs motorised recliners: which one should you buy?",
     description:
-      "A plain comparison of manual and motorised recliners: how they work, weight, power needs, warranty and who each one suits, with figures from Little Nap.",
+      "Manual vs motorised (motorized) recliners compared: how they work, weight, power needs, running cost, warranty and who each one suits, with figures from Little Nap.",
     date: "2026-12-04",
+    updated: "2026-12-12",
     minutes: 4,
     topic: "Guides",
     body: [
@@ -397,8 +433,20 @@ export const articles: Article[] = [
       { h: "Power", p: ["A motorised recliner needs a 5-amp socket close by, and it stops working when there is no power. Little Nap uses an Okin motor rated at 58 W and 29 V. Options include a headrest motor, dual motor and triple motor, and the dual motor control is priced separately."] },
       { h: "Warranty and life", p: ["On living room and home theatre recliners, Little Nap gives 3 years on the mechanism, 2 years on the motor and 1 year on accessories. Recliners in the Smart Comfort range carry 1 year on the mechanism, the motor and accessories. Damage from power spikes is not covered. The company says motorised units last 10 to 15 years. The mechanism is rated for 160 kg, and motorised units for up to 165 kg."] },
       { h: "Who each one suits", p: ["Manual recliners suit a tighter budget and users with no trouble moving. Motorised recliners suit elderly users and anyone who wants easy, one-touch control, and they allow extras such as a massage function. Motorised recliners generally cost more. For a compact room, a manual model needs less electrical planning."] },
+      { h: "Getting up and sitting down", p: ["A manual recliner closes when you push the footrest down with your legs or pull the lever again. That is easy for most adults, but it can be hard for someone with weak knees or after an operation. A motorised recliner brings you back upright at the press of a button, which is why it is often the choice for elderly parents."] },
+      { h: "Space and where it can go", p: ["Both types need room behind them to recline. Little Nap's figures are about 6 inches for a standard recliner, 5 inches for a slider, 9 inches for a motorised lounger and 15 inches for a press-back lounger. A motorised recliner also needs a socket within reach of its cable, so decide where the chair will sit before you choose."] },
+      { h: "Running cost", p: ["A manual recliner costs nothing to run. The motor in a Little Nap motorised recliner is rated at 58 W and draws power only while the chair is moving, so its running cost is small. The real difference is the price you pay at the start, and the chance of a service visit for the motor in later years."] },
+      { h: "During a power cut", p: ["A motorised recliner stays where it is when the power goes. If cuts are common where you live, keep the chair upright when nobody is using it, and ask the showroom what options there are for your model. A manual recliner is not affected."] },
+      { h: "Swivel, rocking and gliding", p: ["Some recliners also swivel or glide. On Little Nap's swivel models the swivel can be stopped, and a swivel glider can be locked at 180 degrees. Rocking cannot be stopped, and a swivel glider does not rock once it is fully reclined."] },
       { h: "A note on certification", p: ["In 2026 Little Nap Recliners achieved BIS certification under IS 302 (Part 1):2024 for motorised recliners."] },
       { h: "Before you decide", p: ["Both types are for indoor use only. Specifications vary by model, so check the model you like with a Little Nap showroom."] },
+    ],
+    faq: [
+      { q: "Is a motorised recliner better than a manual one?", a: "Not for everyone. A motorised recliner is easier to use and can stop at any angle, but it costs more, weighs more and needs a socket. A manual recliner suits anyone who moves easily and wants a simpler chair." },
+      { q: "Is a motorized recliner the same as a power recliner?", a: "Yes. Motorised, motorized, electric and power recliner all mean a recliner that moves with a motor at the press of a button." },
+      { q: "Do motorised recliners use a lot of electricity?", a: "No. The motor runs only while the chair is moving. Little Nap's motors are rated at 58 W." },
+      { q: "Which lasts longer, a manual or a motorised recliner?", a: "A manual recliner has fewer parts that can fail, so it usually needs less servicing. Little Nap says its motorised recliners last 10 to 15 years with normal care." },
+      { q: "How many positions does a manual recliner have?", a: "A Little Nap manual recliner has 3 positions. A motorised recliner can stop at any point between upright and fully reclined." },
     ],
     sources: [
       { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
@@ -416,6 +464,7 @@ export const articles: Article[] = [
     description:
       "A buying guide for recliner chairs in India: how to measure the room, check the fit, look under the seat, and choose a fabric, with sizes Little Nap offers.",
     date: "2026-12-05",
+    updated: "2026-12-12",
     minutes: 5,
     topic: "Guides",
     body: [
@@ -425,7 +474,19 @@ export const articles: Article[] = [
       { h: "Look under the seat", p: ["A four-sided frame lasts longer than a two- or three-sided one, which can warp when people push on the arms to stand up. Look for a mesh layer between springs and cushions, and a hardwood base instead of plastic. Little Nap's frames are hardwood, with no-sag springs."] },
       { h: "Choose the fabric", p: ["Leatherette is easy to clean but can feel warm. Fabric is more comfortable but needs more care. Full leather costs extra. Little Nap offers fabric, leatherette, full leather and touch leather, in more than 150 colours. In a small room, light neutrals make it feel more open."] },
       { h: "Sizes you can ask for", p: ["Little Nap offers seat widths of 22, 23 or 24 inches and arm heights from 4 to 7 inches. A cup holder needs an arm at least 5.5 inches high, and a chiller glass holder at least 6 inches. Changing the arm size carries no extra charge. You can also choose how hard or soft the seat is, and add USB ports."] },
+      { h: "Think about who will use it most", p: ["A tall person needs a longer seat and a higher headrest. A shorter person needs a seat they can sit back in with their feet still on the floor. For an elderly parent, a seat that is not too low and firm arms that reach the front of the seat make standing up easier. If two people of very different heights will share the chair, let both sit in it before you buy."] },
+      { h: "Manual or motorised", p: ["A manual recliner moves with a lever or when you push back. A motorised one moves at the press of a button and can stop at any angle, but needs a socket nearby and costs more. Our comparison of manual and motorised recliners covers the details."] },
+      { h: "Single seater, two seater or three seater", p: ["A single seater fits a corner, a bedroom or a reading spot. A two- or three-seater recliner sofa takes the place of a normal sofa in the living room, and an L-shape suits a large room or a big family. Each reclining seat needs its own space behind it, so measure the whole wall, not just the sofa."] },
+      { h: "Check the details before you pay", p: ["Ask which parts the warranty covers, for how long, and whether service is done at home. Ask how long the model takes to make: at Little Nap most models take at least 15 days, and some take 45. A recliner usually comes in two parts, the backrest and the seat, which helps it through narrow doors."] },
+      { h: "Try before you buy", p: ["Sit in the chair for a few minutes, recline it fully and bring it back upright. Listen to the motor if it has one, and feel whether the leg rest supports your heels. If you cannot visit a showroom, Little Nap can show recliners on a video call."] },
       { h: "Pick the type for the room", p: ["Living room recliners, home theatre recliners, loungers and recliner sofas are built differently, so choose for where it will sit."] },
+    ],
+    faq: [
+      { q: "What size recliner do I need?", a: "Measure the space with the chair fully reclined, not just upright. On Little Nap's figures a recliner is about 39 inches deep upright and about 69 inches long fully reclined, and it needs about 6 inches behind it." },
+      { q: "Is leather or fabric better for a recliner?", a: "Leatherette is the easiest to clean but can feel warm. Fabric is softer and breathes better in hot weather but needs more care. Full leather costs the most." },
+      { q: "How long does a made-to-order recliner take?", a: "At Little Nap, most models take at least 15 days to make. Grande and Versatil take at least 21 days, and Adorne, Verve, Aderia, Niveo and Fusion take at least 45." },
+      { q: "Will a recliner fit through my door?", a: "Most recliners arrive in two parts, the backrest and the seat, and are put together in your home. Little Nap asks for a door at least 24 inches wide." },
+      { q: "Can I choose how soft the seat is?", a: "Yes. Little Nap lets you choose how hard or soft the seat is, along with seat width, arm height and the fabric." },
     ],
     sources: [
       { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
@@ -444,16 +505,27 @@ export const articles: Article[] = [
     description:
       "What goes into a Little Nap recliner: teak and hardwood frame, no-sag springs, foam, Okin motor, leather, a 67-point inspection and the factories in Manesar and Dewas.",
     date: "2026-12-06",
-    minutes: 5,
+    updated: "2026-12-12",
+    minutes: 4,
     topic: "Guides",
     body: [
       {  p: ["Little Nap recliners are hand-crafted in the company's two factories, in IMT Manesar in Haryana and Dewas in Madhya Pradesh. Together they can build about 5,000 recliners a month. The company describes its method as German engineering, Indian craftsmanship and global design."] },
       { h: "The frame", p: ["According to Little Nap, the frame is teak wood with no-sag springs, and it uses kiln-dried hardwood. The plywood is 18 mm and 12 mm, and Kitply is used for resistance to moisture and borers."] },
       { h: "The mechanism and the motor", p: ["The mechanisms are lead-free mild steel. Motorised recliners use an electric Okin motor rated at 58 W and 29 V."] },
       { h: "Foam, thread and cover", p: ["The foam density is 28 throughout. Stitching uses Gutermann thread. The leather is bovine leather from Gruppo Mastrotto, and one recliner uses about 150 sq ft of leather or about 7 metres of fabric or leatherette."] },
+      { h: "Choices made for each order", p: ["Because each recliner is made to order, the buyer chooses much of it. Seat widths are 22, 23 or 24 inches, and arm heights run from 4 to 7 inches. The seat can be made harder or softer. Covers come in fabric, leatherette, full leather and touch leather, in more than 150 colours."] },
+      { h: "Functions and extras", p: ["A Little Nap recliner can be manual, motorised, push-back or a swivel glider, and motorised models come with a single motor, a headrest motor, two motors or three. Extras include multifunction cup holders and USB ports. A cup holder needs an arm at least 5.5 inches high, and a chiller glass holder at least 6 inches."] },
+      { h: "Living room and home theatre builds", p: ["The two are built differently. On a living room recliner the arms sit in the air and move as the chair reclines, so there is no glass holder. On a home theatre recliner the arms sit on the floor, which gives a more commercial look and room for more accessories, but a swivel glider is not available."] },
       { h: "Inspection and lead time", p: ["Every seat goes through a 67-point quality inspection, from material selection to final assembly. Most models take at least 15 days to make. Grande and Versatil take 21 days, and Adorne, Verve, Aderia, Niveo and Fusion take 45 days."] },
       { h: "How it reaches you", p: ["A recliner ships in two parts, the backrest and the seat. On site, the backrest bracket fits into the seat's KD fitting, and a locking sound tells you it is in place. Little Nap says on-site service is provided within 7 working days."] },
       { h: "From one chair to cinemas", p: ["The same factories make the recliners in more than 1,300 cinema screens, and the recliners sold through Little Nap's 18 showrooms across India."] },
+    ],
+    faq: [
+      { q: "Where are Little Nap recliners made?", a: "In Little Nap's own factories in IMT Manesar, Haryana, and Dewas, Madhya Pradesh. Together they can make about 5,000 recliners a month." },
+      { q: "What wood is used in the frame?", a: "Little Nap says the frame is teak wood with no-sag springs and kiln-dried hardwood. The plywood is 18 mm and 12 mm Kitply, chosen for resistance to moisture and borers." },
+      { q: "How long does it take to make a recliner?", a: "Most models take at least 15 days. Grande and Versatil take at least 21 days, and Adorne, Verve, Aderia, Niveo and Fusion take at least 45." },
+      { q: "How much leather goes into one recliner?", a: "About 150 sq ft of leather, or about 7 metres of fabric or leatherette." },
+      { q: "What motor does a Little Nap recliner use?", a: "An electric Okin motor rated at 58 W and 29 V." },
     ],
     sources: [
       { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
@@ -472,6 +544,7 @@ export const articles: Article[] = [
     description:
       "Planning a home theatre with recliners: arms, cup holders, power, space behind each seat and what Little Nap's cinema work has taught it about layout.",
     date: "2026-12-07",
+    updated: "2026-12-12",
     minutes: 4,
     topic: "Guides",
     body: [
@@ -479,7 +552,17 @@ export const articles: Article[] = [
       { h: "What is different about a home theatre recliner", p: ["On a home theatre recliner the arms sit on the floor, not in the air as on a living room model, which gives it a commercial look. Accessories can be added freely, and many models include built-in cup holders. A swivel glider is not available on these models. Little Nap offers them in various sizes for different room dimensions, with power reclining and adjustable headrests."] },
       { h: "Power and space", p: ["Each motorised recliner needs a 5-amp socket, so plan the sockets before the seats go in. Leave about 6 inches behind a standard recliner and more for a lounger. Little Nap's FAQ gives 39 inches as the depth upright and 69 inches as the length fully reclined, so check the room for the reclined size. The door has to be at least 24 inches wide."] },
       { h: "What cinemas do", p: ["For multiplexes, Little Nap offers 3D layout help, detailed drawings and consultation before installation. Its cinema seats include swivel tables that turn 90 degrees to stay clear of the next seat, and motorised seats for tight spaces. Its recliners are in more than 1,300 cinema screens, with clients including PVR INOX, Cinepolis, Miraj Cinemas and NY Cinemas."] },
+      { h: "Seats and rows", p: ["Start with the width of the room. Each recliner needs its own width plus its arms, and seats in a row share arms only on some models, so ask for the total width of the row you want. Leave a walkway at one end of each row. For a second row, home theatre planners usually raise the back row on a platform so that people can see over the heads in front."] },
+      { h: "Distance from the screen", p: ["Measure from the screen to where your eyes will be with the seat reclined, not upright, because a reclined seat sits further back. A common rule for a 4K screen is to sit between 1 and 1.5 times the screen's diagonal away."] },
+      { h: "Cup holders, tables and charging", p: ["A cup holder needs an arm at least 5.5 inches high, and a chiller glass holder at least 6 inches. USB ports can be added. Little Nap's swivel tables turn 90 or 180 degrees; a 360-degree table does not fit the Millux, Versatil HT, Serene or Signature models."] },
+      { h: "Light and sound", p: ["Keep speakers clear of the backrest when it is fully reclined, and leave room behind the back row for the recline. Darker covers reflect less light from the screen."] },
       { h: "Warranty", p: ["On living room and home theatre recliners, Little Nap gives 3 years on the mechanism, 2 years on the motor and 1 year on accessories. Recliners in the Smart Comfort range carry 1 year on the mechanism, the motor and accessories."] },
+    ],
+    faq: [
+      { q: "How much space does a home theatre recliner need?", a: "On Little Nap's figures, about 39 inches of depth upright and about 69 inches fully reclined, plus about 6 inches behind a standard recliner and more behind a lounger." },
+      { q: "Do I need a separate socket for each recliner?", a: "Yes. Each motorised recliner needs its own 5-amp socket, so plan the sockets before the seats go in." },
+      { q: "Can home theatre recliners have cup holders?", a: "Yes. Many models include them. The arm must be at least 5.5 inches high for a cup holder and 6 inches for a chiller glass holder." },
+      { q: "What is the difference between a home theatre and a living room recliner?", a: "On a home theatre recliner the arms sit on the floor and take more accessories. On a living room recliner the arms are in the air and move with the chair, and a swivel glider is available." },
     ],
     sources: [
       { label: "Little Nap: home theatre recliners", href: "https://www.littlenap.in/home-theater-recliners" },
@@ -498,15 +581,26 @@ export const articles: Article[] = [
     description:
       "A recliner should last 10 to 15 years with care. Cleaning, sunlight, hardware checks and servicing for manual and motorised recliners, with Little Nap's warranty terms.",
     date: "2026-12-08",
+    updated: "2026-12-12",
     minutes: 4,
     topic: "Guides",
     body: [
       {  p: ["Little Nap says a well-made recliner lasts about 10 to 15 years, and sometimes longer. How long yours lasts depends on the materials, the type of mechanism and how often it is used."] },
       { h: "What decides the life of a recliner", p: ["Hardwood, good foam and a strong fabric last longer than cheaper parts. A chair used every day wears sooner than one used now and then. Motorised recliners may need servicing from time to time, while manual ones generally need less."] },
       { h: "Looking after it", p: ["Vacuum or wipe the chair every week. Keep it out of long direct sunlight, which can fade or crack fabric and leather. Do not stand or jump on it, and teach children to use the footrest gently. Every few months, check the mechanism for loose screws and bolts. Little Nap recommends a professional service once a year, especially for motorised models."] },
+      { h: "How long do recliner motors last?", p: ["Little Nap says its motorised recliners last 10 to 15 years. The motor is usually the part that needs attention first. On Little Nap recliners the motor carries a 2-year warranty, which does not cover damage from power spikes, so a surge protector or stabiliser is worth having where the supply is unsteady."] },
+      { h: "How long do manual recliners last?", p: ["A manual recliner has no motor or wiring, so there is less to wear out. With a sound frame and regular care it can last as long as a motorised one. The parts that wear are usually the springs, the lever and the cushions."] },
+      { h: "Signs a recliner needs a service", p: ["Book a service if the chair squeaks or creaks, the footrest does not close fully, the chair leans to one side, the motor hums but the chair does not move, or the lever becomes stiff. Flattened cushions can often be refilled or replaced without changing the chair."] },
+      { h: "Repair or replace", p: ["If the frame is sound, a new mechanism, motor or cover usually costs less than a new chair. If the frame is cracked or the chair wobbles at the joints, replacing it is often the better choice."] },
       { h: "Fabric or leatherette", p: ["Leatherette is easy to clean but can feel warm. Fabric is more comfortable but costs more to maintain. Napper leatherette is fire resistant and looks closer to real leather than standard leatherette."] },
       { h: "Massage chairs", p: ["Clean a massage chair with a soft cloth, avoid spills and keep it away from direct sunlight."] },
       { h: "Warranty and service", p: ["On living room and home theatre recliners, Little Nap gives 3 years on the mechanism, 2 years on the motor and 1 year on accessories. Recliners in the Smart Comfort range carry 1 year on the mechanism, the motor and accessories. On-site service is provided within 7 working days. Damage from power spikes is not covered. Recliners are for indoor use only."] },
+    ],
+    faq: [
+      { q: "How long should a recliner last?", a: "Little Nap says a well-made recliner lasts about 10 to 15 years, and sometimes longer. Materials, the type of mechanism and how often it is used make the difference." },
+      { q: "How long do power recliner motors last?", a: "Little Nap says its motorised recliners last 10 to 15 years with normal care. A yearly service and protection from power spikes help the motor last." },
+      { q: "How long do manual recliners last?", a: "As long as a motorised recliner or longer, because there is no motor to wear out. The springs, lever and cushions are the parts to watch." },
+      { q: "Does daily use wear a recliner out faster?", a: "Yes. A chair used every day wears sooner than one used now and then. A yearly service and checking the screws every few months help it last." },
     ],
     sources: [
       { label: "Do Recliners Last Long?, Little Nap", href: "https://www.littlenap.in/blog/do-recliners-last-long-what-to-expect-and-how-to-extend-lifespan" },

@@ -42,11 +42,11 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     headline: a.title,
     description: a.description,
     datePublished: a.date,
-    dateModified: a.date,
+    dateModified: a.updated ?? a.date,
     inLanguage: "en-IN",
     mainEntityOfPage: `${SITE}/journal/${a.slug}`,
     image: `${SITE}${scene ?? `/images/${m.hero.src}`}`,
-    author: { "@type": "Organization", name: "ravindergoel.com", url: SITE },
+    author: { "@id": `${SITE}/#person`, "@type": "Person", name: "Ravinder Goel", url: SITE },
     publisher: { "@id": `${SITE}/#person` },
     about: { "@id": `${SITE}/#person` },
     citation: a.sources.map((s) => s.href),
@@ -62,7 +62,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           <h1>{a.title}</h1>
           <p className="article-lede">{a.description}</p>
           <p className="j-meta">
-            {fmt(a.date)} · {a.minutes} min read
+            {fmt(a.date)}
+            {a.updated && a.updated !== a.date ? ` · Updated ${fmt(a.updated)}` : ""} · {a.minutes} min read
           </p>
         </header>
         <figure className="article-hero">
@@ -79,6 +80,17 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                           </section>
           ))}
         </div>
+        {a.faq?.length ? (
+          <section className="article-body article-faq">
+            <h2>Questions people ask</h2>
+            {a.faq.map((f) => (
+              <div key={f.q}>
+                <h3>{f.q}</h3>
+                <p>{f.a}</p>
+              </div>
+            ))}
+          </section>
+        ) : null}
         <aside className="article-sources">
           <h2>Sources</h2>
           <ul>
@@ -103,6 +115,18 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           <JournalList exclude={a.slug} limit={3} heading="Keep reading" />
         </section>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+        {a.faq?.length ? (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                mainEntity: a.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+              }),
+            }}
+          />
+        ) : null}
       </article>
     </main>
   );

@@ -3,25 +3,26 @@ import { articles } from "@/journal";
 
 export const dynamic = "force-static";
 
-const routes: [string, number][] = [
-  ["", 1],
-  ["/journey", 0.9],
-  ["/little-nap", 0.9],
-  ["/recliners", 0.9],
-  ["/la-z-boy", 0.8],
-  ["/press", 0.8],
-  ["/recognition", 0.8],
-  ["/vision", 0.7],
-  ["/values", 0.7],
-  ["/showrooms", 0.7],
-  ["/journal", 0.8],
-  ["/gallery", 0.5],
-  ["/connect", 0.6],
+// [path, priority, date the page's content last changed]. Update the date when a page's text changes,
+// so search engines can tell which pages are new instead of seeing every page change on each deploy.
+const routes: [string, number, string][] = [
+  ["", 1, "2026-12-11"],
+  ["/journey", 0.9, "2026-12-11"],
+  ["/little-nap", 0.9, "2026-12-11"],
+  ["/recliners", 0.9, "2026-12-11"],
+  ["/la-z-boy", 0.8, "2026-12-11"],
+  ["/press", 0.8, "2026-12-11"],
+  ["/recognition", 0.8, "2026-12-11"],
+  ["/vision", 0.7, "2026-12-11"],
+  ["/values", 0.7, "2026-12-11"],
+  ["/showrooms", 0.8, "2026-12-12"],
+  ["/journal", 0.8, "2026-12-12"],
+  ["/gallery", 0.5, "2026-12-11"],
+  ["/connect", 0.6, "2026-12-11"],
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
-  const pages = routes.map(([r, priority]) => ({ url: `https://www.ravindergoel.com${r}`, lastModified, priority }));
-  const posts = articles.map((a) => ({ url: `https://www.ravindergoel.com/journal/${a.slug}`, lastModified: new Date(a.date), priority: 0.7 }));
+  const pages = routes.map(([r, priority, d]) => ({ url: `https://www.ravindergoel.com${r}`, lastModified: new Date(d), priority }));
+  const posts = articles.map((a) => ({ url: `https://www.ravindergoel.com/journal/${a.slug}`, lastModified: new Date(a.updated ?? a.date), priority: 0.7 }));
   return [...pages, ...posts];
 }
