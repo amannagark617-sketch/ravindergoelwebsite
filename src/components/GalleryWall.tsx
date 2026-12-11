@@ -47,7 +47,7 @@ export default function GalleryWall() {
             aria-label={`Enlarge photograph ${i + 1}: ${p.alt}`}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={p.src} alt="" width={p.w} height={p.h} loading="lazy" />
+            <img src={p.src} alt={p.alt} width={p.w} height={p.h} loading="lazy" />
           </button>
         ))}
       </div>

@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import PageIntro from "@/components/PageIntro";
 import FilmJourney from "@/components/FilmJourney";
 import { chapters } from "@/content";
 import { art } from "@/lib/art";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta("/journey", {
   title: "Journey: From Khanpur to Founder of Little Nap",
   description:
     "How Ravinder Goel, known as RG, went from a middle-class family in Khanpur to founding Little Nap Recliners in 2011 with a ₹5 lakh credit card loan.",
-};
+});
 
 export default function Journey() {
   const images = chapters.map((c) => (c.art ? art(c.art) : null) ?? c.img ?? null);

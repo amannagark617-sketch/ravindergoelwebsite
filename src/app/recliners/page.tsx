@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import PageIntro from "@/components/PageIntro";
 import Parallax from "@/components/Parallax";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta("/recliners", {
   title: "Little Nap Recliners: Motorized, Home Theatre and Cinema Recliners",
   description:
     "Little Nap Recliners makes recliner chairs in India: living room recliners, motorized recliners, home theatre and multiplex recliners, loungers and massage chairs. Exclusive La-Z-Boy partner in India.",
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
     "La-Z-Boy India",
     "La-Z-Boy recliners India",
   ],
-};
+});
 
 const SITE = "https://www.littlenap.in";
 
@@ -91,7 +92,7 @@ export default function Recliners() {
             <Link href="/la-z-boy">Read the La-Z-Boy story</Link> or <Link href="/showrooms">find a showroom</Link>.
           </p>
         </section>
-        <Parallax className="split-photo" src="/images/ravinder-theatre-hands.jpg" />
+        <Parallax className="split-photo" src="/images/ravinder-theatre-hands.jpg" alt="Ravinder Goel with Little Nap home theatre recliners" />
       </div>
       <section className="prose-block">
         <h2>Cinema, home theatre and beyond</h2>

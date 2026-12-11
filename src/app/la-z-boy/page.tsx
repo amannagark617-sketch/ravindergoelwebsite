@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import PageIntro from "@/components/PageIntro";
 import Parallax from "@/components/Parallax";
 import GlobeJourney from "@/components/GlobeJourney";
 import { laZBoy } from "@/content";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta("/la-z-boy", {
   title: "La-Z-Boy India: Little Nap, the Exclusive La-Z-Boy Partner",
   description:
     "La-Z-Boy recliners in India: how the American recliner brand founded in 1927 chose Little Nap Recliners and Ravinder Goel as its exclusive partner in India in April 2020.",
-};
+});
 
 export default function LaZBoy() {
   return (
@@ -28,7 +29,7 @@ export default function LaZBoy() {
           <h2>{laZBoy.whyTitle}</h2>
           <p>{laZBoy.why}</p>
         </section>
-        <Parallax className="split-photo" src="/images/ravinder-lounge.jpg" />
+        <Parallax className="split-photo" src="/images/ravinder-lounge.jpg" alt="Ravinder Goel with a leather recliner in a home cinema" />
       </div>
       <section className="timeline">
         <h2>Timeline</h2>

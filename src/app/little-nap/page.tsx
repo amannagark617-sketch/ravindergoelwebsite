@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import PageIntro from "@/components/PageIntro";
 import Parallax from "@/components/Parallax";
@@ -11,11 +12,11 @@ import { abReviews } from "@/abReviews";
 
 const ReclinerJourney = dynamic(() => import("@/components/ReclinerJourney"));
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta("/little-nap", {
   title: "Little Nap Recliners: Company, Factories and Showrooms",
   description:
     "Little Nap Recliners, founded by Ravinder Goel in 2011: two factories, 18 showrooms, 470+ people, recliners in 1,300+ cinema screens, and the companies in the group.",
-};
+});
 
 const AB = "https://www.ambitionbox.com/overview/little-nap-recliners-overview?utm_source=employer-dashboard&utm_campaign=little-nap-recliners&utm_medium=badges";
 
@@ -39,7 +40,7 @@ export default function LittleNap() {
           <p>{littleNap.places.join(", ")}.</p>
           <p>{littleNap.craft}</p>
         </section>
-        <Parallax className="split-photo" src="/images/ravinder-showroom-lean.jpg" />
+        <Parallax className="split-photo" src="/images/ravinder-showroom-lean.jpg" alt="Ravinder Goel in a Little Nap Recliners showroom" />
       </div>
       <section className="group">
         <h2>{littleNap.groupTitle}</h2>

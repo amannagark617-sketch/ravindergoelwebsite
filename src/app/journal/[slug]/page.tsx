@@ -67,7 +67,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         </header>
         <figure className="article-hero">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={scene ?? `/images/${m.hero.src}`} alt="" width={1600} height={900} />
+          <img src={scene ?? `/images/${m.hero.src}`} alt={a.title} width={1600} height={900} />
         </figure>
         <div className="article-body">
           {a.body.map((b, k) => (

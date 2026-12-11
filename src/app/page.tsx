@@ -4,9 +4,21 @@ import VideoGallery from "@/components/VideoGallery";
 import GalleryStrip from "@/components/GalleryStrip";
 import { videos, PLAYLIST_URL } from "@/content";
 
+const profileLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://www.ravindergoel.com/#profile",
+  url: "https://www.ravindergoel.com",
+  name: "Ravinder Goel (RG) | Founder and CEO, Little Nap Recliners",
+  inLanguage: "en-IN",
+  isPartOf: { "@id": "https://www.ravindergoel.com/#website" },
+  mainEntity: { "@id": "https://www.ravindergoel.com/#person" },
+};
+
 export default function Home() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(profileLd) }} />
       <Hero />
       <Portrait />
       <GalleryStrip />

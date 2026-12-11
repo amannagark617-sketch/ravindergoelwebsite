@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import PageIntro from "@/components/PageIntro";
 import JournalList from "@/components/JournalList";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta("/journal", {
   title: "Blog: Recliner Guides and Stories by Ravinder Goel",
   description:
     "The Little Nap Recliners blog: recliner buying guides, how recliners are made, home theatre and cinema seating, La-Z-Boy in India, and the founder story of Ravinder Goel.",
-};
+});
 
 export default function Journal() {
   return (

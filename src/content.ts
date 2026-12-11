@@ -119,7 +119,7 @@ export const homeIndex = [
   { href: "/journey", title: "Journey", note: "From failed entrance exams to a ₹100 crore+ brand.", img: "/images/journal/from-5-lakh-to-100-crore.jpg" },
   { href: "/la-z-boy", title: "La-Z-Boy", note: "How La-Z-Boy came to India through Little Nap.", img: "/images/journal/la-z-boy-in-india.jpg" },
   { href: "/values", title: "Values", note: "The DNA and five core values he built Little Nap on.", img: "/images/journal/building-a-470-person-team.jpg" },
-  { href: "/beliefs", title: "Beliefs", note: "What he believes about comfort, customers and teams.", img: "/images/journal/leading-through-uncertainty.jpg" },
+  { href: "/values", title: "Beliefs", note: "What he believes about comfort, customers and teams.", img: "/images/journal/leading-through-uncertainty.jpg" },
   { href: "/recognition", title: "Recognition", note: "Awards, press and podcasts.", img: "/images/journal/afmt-north-india-chapter.jpg" },
   { href: "/gallery", title: "Gallery", note: `${gallery.length} photographs.`, img: "/images/ravinder-portrait.jpg" },
   { href: "/little-nap", title: "Little Nap", note: "The company, the group and its partners.", img: "/images/journal/little-nap-franchise.jpg" },

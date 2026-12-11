@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import PageIntro from "@/components/PageIntro";
 import { LINKEDIN } from "@/content";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta("/press", {
   title: "Press Kit: Biography, Facts and Photos",
   description:
     "Press kit for Ravinder Goel (RG), Founder and CEO of Little Nap Recliners: a 90-second biography, fact sheet, frequently asked questions and downloadable photographs.",
-};
+});
 
 const facts: [string, string][] = [
   ["Full name", "Ravinder Goel"],

@@ -12,7 +12,7 @@ export default function HomeIndex() {
     <section className="home-index" aria-label="Explore the site">
       <ul>
         {homeIndex.map((h, i) => (
-          <li key={h.href} className={i === active ? "is-active" : ""}>
+          <li key={h.title} className={i === active ? "is-active" : ""}>
             <Link
               href={h.href}
               onMouseEnter={() => setActive(i)}
