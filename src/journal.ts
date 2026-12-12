@@ -497,6 +497,7 @@ export const articles: Article[] = [
       { label: "Best Single-Seater Recliners for Small Indian Apartments, Little Nap", href: "https://www.littlenap.in/blog/best-single-seater-recliners-for-small-indian-apartments" },
     ],
     related: [
+      { label: "Recliner size and dimensions", href: "/journal/recliner-size-and-dimensions" },
       { label: "Leather, leatherette or fabric", href: "/journal/leather-leatherette-or-fabric-recliner" },
       { label: "Little Nap recliners", href: "/recliners" },
       { label: "Showrooms", href: "/showrooms" },
@@ -539,6 +540,7 @@ export const articles: Article[] = [
       { label: "Little Nap Recliners", href: "https://www.littlenap.in" },
     ],
     related: [
+      { label: "Made-to-order recliners", href: "/journal/made-to-order-recliners" },
       { label: "Little Nap recliners", href: "/recliners" },
       { label: "The Little Nap story", href: "/little-nap" },
       { label: "Cinema recliners", href: "/journal/recliners-in-1300-cinema-screens" },
@@ -576,6 +578,7 @@ export const articles: Article[] = [
       { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
     ],
     related: [
+      { label: "Lounger or recliner", href: "/journal/lounger-vs-recliner" },
       { label: "Cinema recliners for multiplexes", href: "/journal/cinema-recliners-for-multiplexes" },
       { label: "Little Nap recliners", href: "/recliners" },
       { label: "Recliners in 1,300 cinema screens", href: "/journal/recliners-in-1300-cinema-screens" },
@@ -614,6 +617,7 @@ export const articles: Article[] = [
       { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
     ],
     related: [
+      { label: "Looking after a recliner in Indian weather", href: "/journal/recliner-care-in-indian-weather" },
       { label: "Little Nap recliners", href: "/recliners" },
       { label: "Manual vs motorised recliners", href: "/journal/manual-vs-motorised-recliners" },
       { label: "Showrooms", href: "/showrooms" },
@@ -684,6 +688,7 @@ export const articles: Article[] = [
       { label: "How to Choose the Best Recliner Sofa for Your Home, Little Nap", href: "https://www.littlenap.in/blog/how-to-choose-the-best-recliner-sofa-for-your-home" },
     ],
     related: [
+      { label: "Recliner delivery and installation", href: "/journal/recliner-delivery-and-installation" },
       { label: "Little Nap recliners", href: "/recliners" },
       { label: "Manual vs motorised recliners", href: "/journal/manual-vs-motorised-recliners" },
       { label: "How a Little Nap recliner is made", href: "/journal/how-a-little-nap-recliner-is-made" },
@@ -753,6 +758,7 @@ export const articles: Article[] = [
       { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
     ],
     related: [
+      { label: "Swivel, glider and rocker recliners", href: "/journal/swivel-glider-and-rocker-recliners" },
       { label: "Manual vs motorised recliners", href: "/journal/manual-vs-motorised-recliners" },
       { label: "How to choose a recliner", href: "/journal/how-to-choose-a-recliner" },
       { label: "Showrooms", href: "/showrooms" },
@@ -956,6 +962,199 @@ export const articles: Article[] = [
       { label: "How to choose a recliner", href: "/journal/how-to-choose-a-recliner" },
     ],
   },
+  {
+    slug: "recliner-size-and-dimensions",
+    title: "Recliner size and dimensions: how much space a recliner needs",
+    description:
+      "Recliner dimensions in inches and feet: length fully reclined, depth upright, space behind the chair, seat widths, arm heights, lounger lengths and door width, with Little Nap's figures.",
+    date: "2026-12-12",
+    minutes: 3,
+    topic: "Guides",
+    body: [
+      {  p: ["The most common mistake with a recliner is measuring it upright. A recliner gets longer as it opens, and it needs space behind it to tilt back. These are the measurements to check, using the figures Little Nap gives for its own recliners."] },
+      { h: "Length fully reclined", p: ["A Little Nap recliner is about 69 inches long when fully reclined, a little under 6 feet. Measure from where the backrest will be to the nearest table or wall in front, and leave room to walk past."] },
+      { h: "Depth upright", p: ["Upright, the same recliner is about 39 inches deep, a little over 3 feet. This is the figure to use when the chair is pushed against a wall and not in use."] },
+      { h: "Space behind the chair", p: ["Different types need different gaps behind them: about 6 inches for a standard recliner, about 5 inches for a slider, about 9 inches for a motorised lounger and about 15 inches for a press-back lounger. In a small apartment, a corner or the space beside a window often works better than the middle of the room."] },
+      { h: "Seat width and arm height", p: ["Little Nap offers seat widths of 22, 23 or 24 inches and arm heights from 4 to 7 inches. A cup holder needs an arm at least 5.5 inches high, and a chiller glass holder at least 6 inches. Changing the arm size carries no extra charge."] },
+      { h: "Loungers", p: ["Little Nap's standard lounger is 6 feet long. Larger sizes cost extra, and storage is possible only in 7-foot loungers."] },
+      { h: "Getting it through the door", p: ["A recliner usually arrives in two parts, the backrest and the seat, and is put together in your home. Little Nap asks for a door at least 24 inches wide. For a recliner sofa, check the corridor, the turns and the stairs as well."] },
+      { h: "A quick checklist", p: ["Measure the room length with the chair open, the gap behind it, the door width and the distance to a 5-amp socket if the chair is motorised. Take these numbers with you to the showroom."] },
+    ],
+    faq: [
+      { q: "How long is a recliner when fully reclined?", a: "A Little Nap recliner is about 69 inches long fully reclined, a little under 6 feet." },
+      { q: "How much space does a recliner need behind it?", a: "About 6 inches for a standard recliner, 5 inches for a slider, 9 inches for a motorised lounger and 15 inches for a press-back lounger." },
+      { q: "What seat widths do recliners come in?", a: "Little Nap offers seat widths of 22, 23 or 24 inches." },
+      { q: "Will a recliner fit through a narrow door?", a: "Recliners usually come in two parts. Little Nap asks for a door at least 24 inches wide." },
+    ],
+    sources: [
+      { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
+      { label: "Little Nap: loungers and recliner sofas", href: "https://www.littlenap.in/lounger" },
+    ],
+    related: [
+      { label: "How to choose a recliner", href: "/journal/how-to-choose-a-recliner" },
+      { label: "Single seater or 3-seater recliner", href: "/journal/single-seater-vs-three-seater-recliner" },
+      { label: "Showrooms", href: "/showrooms" },
+    ],
+  },
+  {
+    slug: "lounger-vs-recliner",
+    title: "Lounger or recliner: what is the difference?",
+    description:
+      "Lounger vs recliner: length, how each one opens, space behind it, storage, motorised options and which one suits a living room, bedroom or home theatre.",
+    date: "2026-12-12",
+    minutes: 3,
+    topic: "Guides",
+    body: [
+      {  p: ["Both a lounger and a recliner let you lean back and raise your legs. The difference is in the shape. A recliner is a chair that opens into a resting position. A lounger is longer and built for lying back for a long time, closer to a day bed."] },
+      { h: "Length", p: ["A Little Nap recliner is about 69 inches long when fully reclined. Little Nap's standard lounger is 6 feet long, and larger sizes are available at extra cost."] },
+      { h: "Space behind", p: ["A standard recliner needs about 6 inches behind it. A motorised lounger needs about 9 inches, and a press-back lounger, which you open by leaning back, about 15 inches."] },
+      { h: "Storage", p: ["Storage space is possible only in 7-foot loungers, which makes them useful in a bedroom or a study where space is short."] },
+      { h: "Little Nap loungers", p: ["Little Nap's loungers include the Repose, a front-row lounger with loose cushions, the Regalia, with a PU back and seat, and the Primus, a multipurpose lounger. Zero gravity loungers are also part of the range."] },
+      { h: "Which to choose", p: ["Choose a recliner if the chair is mainly for sitting, watching television and reading, or if space is tight. Choose a lounger if you want to lie back fully for long periods, for a nap after lunch or a full-length film, and you have the room for it."] },
+      { h: "In a home theatre", p: ["Many home theatres use recliners in the back rows and loungers in the front row, where there is more room to stretch out. Plan the sockets for any motorised seats before the seating goes in."] },
+    ],
+    faq: [
+      { q: "Is a lounger the same as a recliner?", a: "No. A recliner is a chair that opens into a resting position. A lounger is longer and made for lying back for long periods." },
+      { q: "How long is a lounger?", a: "Little Nap's standard lounger is 6 feet long. Larger sizes cost extra." },
+      { q: "Can a lounger have storage?", a: "At Little Nap, storage is possible only in 7-foot loungers." },
+      { q: "How much space does a lounger need behind it?", a: "About 9 inches for a motorised lounger and about 15 inches for a press-back lounger." },
+    ],
+    sources: [
+      { label: "Little Nap: loungers and recliner sofas", href: "https://www.littlenap.in/lounger" },
+      { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
+    ],
+    related: [
+      { label: "What is motion furniture?", href: "/journal/what-is-motion-furniture" },
+      { label: "Home theatre recliners: how to plan your room", href: "/journal/home-theatre-recliners-how-to-plan" },
+      { label: "Recliner size and dimensions", href: "/journal/recliner-size-and-dimensions" },
+    ],
+  },
+  {
+    slug: "swivel-glider-and-rocker-recliners",
+    title: "Swivel, glider and rocker recliners explained",
+    description:
+      "How swivel, glider and rocker recliners work, which movements can be stopped or locked, and who each one suits, with details from Little Nap.",
+    date: "2026-12-12",
+    minutes: 3,
+    topic: "Guides",
+    body: [
+      {  p: ["Some recliners do more than lean back. A swivel recliner turns, a glider moves gently backwards and forwards, and a rocker rocks. Each one suits a different room and a different person."] },
+      { h: "Swivel recliners", p: ["A swivel recliner turns on its base, so you can face the television, a window or the person next to you without moving the chair. On Little Nap's swivel models, the swivel can be stopped when you do not want it."] },
+      { h: "Swivel gliders", p: ["A swivel glider turns and also glides with a smooth, gentle movement. On Little Nap's swivel gliders, the glide can be locked at 180 degrees. Once the chair is fully reclined, it does not glide."] },
+      { h: "Rockers", p: ["A rocking recliner rocks like a traditional rocking chair when upright. On Little Nap's rocking models the rocking cannot be stopped, so think about where it will sit and who will use it."] },
+      { h: "Who each one suits", p: ["A swivel suits an open living room or a reading corner. A glider is popular in a nursery and with anyone who finds gentle movement relaxing. For an elderly parent, a fixed base with a motorised recline and a one-touch return to upright is often the safer choice."] },
+      { h: "Space", p: ["A swivel or rocking chair needs a little more room around it than a fixed recliner, so it does not touch a wall or a side table as it moves. Sit in it at the showroom and try the full movement."] },
+    ],
+    faq: [
+      { q: "Can the swivel on a recliner be stopped?", a: "On Little Nap's swivel models, yes, the swivel can be stopped." },
+      { q: "Can a glider recliner be locked?", a: "Little Nap's swivel gliders can be locked at 180 degrees, and they do not glide once fully reclined." },
+      { q: "Can the rocking be stopped?", a: "On Little Nap's rocking models, no, the rocking cannot be stopped." },
+      { q: "Which is best for an elderly person?", a: "Often a fixed base with a motorised recline and a one-touch return to upright. Try it in person first." },
+    ],
+    sources: [
+      { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
+    ],
+    related: [
+      { label: "Choosing a recliner for elderly parents", href: "/journal/recliners-for-elderly-parents" },
+      { label: "Manual vs motorised recliners", href: "/journal/manual-vs-motorised-recliners" },
+      { label: "What is motion furniture?", href: "/journal/what-is-motion-furniture" },
+    ],
+  },
+  {
+    slug: "recliner-delivery-and-installation",
+    title: "Recliner delivery and installation: what to expect",
+    description:
+      "How long a made-to-order recliner takes, how it arrives in two parts, how it is put together at home, door width, sockets and after-sales service, with Little Nap's timelines.",
+    date: "2026-12-12",
+    minutes: 3,
+    topic: "Guides",
+    body: [
+      {  p: ["A recliner is usually made to order, so it does not arrive the next day. Knowing the steps between paying and sitting in it helps you plan the room and the date."] },
+      { h: "How long it takes to make", p: ["At Little Nap, most models take at least 15 days to make. The Grande and Versatil take 21 days, and the Adorne, Verve, Aderia, Niveo and Fusion take 45 days. Ask for the time for your model when you order."] },
+      { h: "How it arrives", p: ["A recliner ships in two parts, the backrest and the seat. This helps it through narrow doors and corridors. Little Nap asks for a door at least 24 inches wide."] },
+      { h: "Putting it together", p: ["On site, the backrest bracket slides into the seat's fitting, and a locking sound tells you it is in place. Check that both sides are locked before anyone sits in the chair."] },
+      { h: "Before the delivery day", p: ["Clear the path from the door to the room, and measure the turns on stairs and corridors for a recliner sofa. For a motorised chair, make sure there is a 5-amp socket close to where it will stand."] },
+      { h: "After-sales service", p: ["Little Nap says on-site service is provided within 7 working days. On its living room and home theatre recliners, the warranty is 3 years on the mechanism, 2 years on the motor and 1 year on accessories. Damage from power spikes is not covered, so a surge protector is worth having."] },
+    ],
+    faq: [
+      { q: "How long does a recliner take to deliver?", a: "At Little Nap, most models take at least 15 days to make; some take 21 or 45 days. Ask for the time for your model." },
+      { q: "Does a recliner come assembled?", a: "It comes in two parts, the backrest and the seat, which lock together in your home." },
+      { q: "How wide must the door be?", a: "Little Nap asks for a door at least 24 inches wide." },
+      { q: "How quickly is service provided?", a: "Little Nap says on-site service is provided within 7 working days." },
+    ],
+    sources: [
+      { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
+    ],
+    related: [
+      { label: "How a Little Nap recliner is made", href: "/journal/how-a-little-nap-recliner-is-made" },
+      { label: "Recliner size and dimensions", href: "/journal/recliner-size-and-dimensions" },
+      { label: "How long do recliners last", href: "/journal/how-long-do-recliners-last-and-how-to-care-for-them" },
+    ],
+  },
+  {
+    slug: "made-to-order-recliners",
+    title: "Made-to-order recliners: what you can customise",
+    description:
+      "What you can choose on a made-to-order recliner: seat width, arm height, firmness, cover and colour, motors, USB ports and cup holders, and how long it takes, with Little Nap's options.",
+    date: "2026-12-12",
+    minutes: 3,
+    topic: "Guides",
+    body: [
+      {  p: ["A recliner off the shelf fits an average person. A made-to-order recliner can be fitted to you and your room. Little Nap makes each recliner to order, so much of it is your choice."] },
+      { h: "Seat width", p: ["Seat widths of 22, 23 or 24 inches are available. A wider seat suits a larger frame or someone who likes to sit cross-legged. A narrower one gives better support at the sides."] },
+      { h: "Arm height", p: ["Arm heights run from 4 to 7 inches, with no extra charge for changing them. A cup holder needs an arm at least 5.5 inches high, and a chiller glass holder at least 6 inches."] },
+      { h: "Firmness", p: ["The seat can be made harder or softer. Someone with back trouble often prefers a firmer seat, while a softer one suits long hours of television."] },
+      { h: "Cover and colour", p: ["Covers come in fabric, leatherette, full leather and touch leather, in more than 150 colours. Full leather costs extra."] },
+      { h: "Motors and extras", p: ["Motorised options include a headrest motor, a dual motor and a triple motor. USB ports can be added, and home theatre models can carry cup holders and chiller glass holders."] },
+      { h: "Time to make", p: ["Because each chair is built for you, it takes time: at least 15 days for most Little Nap models, 21 days for the Grande and Versatil, and 45 days for the Adorne, Verve, Aderia, Niveo and Fusion."] },
+    ],
+    faq: [
+      { q: "Can I choose the size of a recliner?", a: "At Little Nap, yes. Seat widths are 22, 23 or 24 inches, and arm heights run from 4 to 7 inches." },
+      { q: "Does changing the arm size cost more?", a: "No. Little Nap does not charge extra for changing the arm size." },
+      { q: "How many colours are available?", a: "More than 150, across fabric, leatherette, full leather and touch leather." },
+      { q: "How long does a custom recliner take?", a: "At least 15 days for most Little Nap models, and up to 45 days for some." },
+    ],
+    sources: [
+      { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
+      { label: "Little Nap Recliners", href: "https://www.littlenap.in" },
+    ],
+    related: [
+      { label: "Leather, leatherette or fabric", href: "/journal/leather-leatherette-or-fabric-recliner" },
+      { label: "Recliners for back pain", href: "/journal/recliners-for-back-pain" },
+      { label: "How a Little Nap recliner is made", href: "/journal/how-a-little-nap-recliner-is-made" },
+    ],
+  },
+  {
+    slug: "recliner-care-in-indian-weather",
+    title: "Looking after a recliner in Indian summers and monsoons",
+    description:
+      "How heat, sunlight, humidity, dust and power cuts affect a recliner in India, and simple care for leather, leatherette, fabric and motorised recliners through the year.",
+    date: "2026-12-12",
+    minutes: 3,
+    topic: "Guides",
+    body: [
+      {  p: ["Indian weather is hard on furniture: strong sun and heat for months, then humidity in the monsoon, and dust for much of the year. A little care through the seasons keeps a recliner looking and working well. Little Nap says a well-made recliner lasts about 10 to 15 years with care."] },
+      { h: "Summer and sunlight", p: ["Keep the recliner out of long direct sunlight, which can fade fabric and crack leather. Curtains or blinds in the afternoon make a real difference. Leatherette can feel warm in hot weather, so a light throw helps in May and June."] },
+      { h: "Monsoon and humidity", p: ["Damp air can leave a musty smell in fabric and mark leather. Keep the chair a few inches from damp walls, let air move around it, and wipe off any moisture straight away."] },
+      { h: "Dust", p: ["Vacuum fabric or wipe leather and leatherette every week. Dust works into the seams and the mechanism, so vacuum under the footrest too."] },
+      { h: "Power cuts and voltage", p: ["A motorised recliner stops where it is when the power goes. Where the supply is unsteady, use a surge protector or stabiliser, because Little Nap's warranty does not cover damage from power spikes."] },
+      { h: "A yearly service", p: ["Every few months, check the mechanism for loose screws and bolts. Little Nap recommends a professional service once a year, especially for motorised models, and its living room and home theatre recliners carry 3 years on the mechanism, 2 years on the motor and 1 year on accessories."] },
+    ],
+    faq: [
+      { q: "Does sunlight damage a recliner?", a: "Yes. Long direct sunlight can fade fabric and crack leather. Keep the chair out of strong afternoon sun." },
+      { q: "How do I protect a recliner in the monsoon?", a: "Keep it away from damp walls, let air move around it and wipe off moisture straight away." },
+      { q: "Does a power spike affect a motorised recliner?", a: "It can. Use a surge protector or stabiliser; Little Nap's warranty does not cover damage from power spikes." },
+      { q: "How often should a recliner be serviced?", a: "Little Nap recommends a professional service once a year, especially for motorised models." },
+    ],
+    sources: [
+      { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
+    ],
+    related: [
+      { label: "How long do recliners last", href: "/journal/how-long-do-recliners-last-and-how-to-care-for-them" },
+      { label: "Leather, leatherette or fabric", href: "/journal/leather-leatherette-or-fabric-recliner" },
+      { label: "Manual vs motorised recliners", href: "/journal/manual-vs-motorised-recliners" },
+    ],
+  },
 ];
 
 export const bySlug = (slug: string) => articles.find((a) => a.slug === slug);
@@ -992,5 +1191,11 @@ export const media: Record<string, { hero: Pic }> = {
   "leather-leatherette-or-fabric-recliner": { hero: { src: "concepts/learning.jpg", pos: "50% 50%" } },
   "recliner-showrooms-delhi-ncr-north-india": { hero: { src: "concepts/customers.jpg", pos: "50% 50%" } },
   "recliner-showrooms-south-west-central-india": { hero: { src: "concepts/india.jpg", pos: "50% 50%" } },
+  "recliner-size-and-dimensions": { hero: { src: "concepts/design.jpg", pos: "50% 50%" } },
+  "lounger-vs-recliner": { hero: { src: "concepts/comfort.jpg", pos: "50% 50%" } },
+  "swivel-glider-and-rocker-recliners": { hero: { src: "concepts/one-team.jpg", pos: "50% 50%" } },
+  "recliner-delivery-and-installation": { hero: { src: "concepts/ownership.jpg", pos: "50% 50%" } },
+  "made-to-order-recliners": { hero: { src: "concepts/learning.jpg", pos: "50% 50%" } },
+  "recliner-care-in-indian-weather": { hero: { src: "concepts/home.jpg", pos: "50% 50%" } },
 };
 export const caption = CAP;
