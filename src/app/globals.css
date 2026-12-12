@@ -3156,3 +3156,11 @@ img, .vp-frame, .vp-poster, .portrait-frame, .hero-photo, .film-photo, .split-ph
   .pk-bio p, .pk-faq p, .pk-contact p { max-width: 46rem; }
   .pk-photos ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
+
+/* Article pages: "Keep reading" runs the full width, three cards in a row */
+@media (min-width: 64rem) {
+  .article-more { width: min(72rem, calc(100vw - 2 * var(--gutter))); margin-left: calc(50% - min(36rem, 50vw - var(--gutter))); }
+  .article-more .jlist { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+  .article-more .jlist > .jlist-h { grid-column: 1 / -1; }
+  .article-more .jgrid { display: contents; }
+}
