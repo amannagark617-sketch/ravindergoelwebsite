@@ -3147,3 +3147,12 @@ img, .vp-frame, .vp-poster, .portrait-frame, .hero-photo, .film-photo, .split-ph
   .vision:not(.split > *):has(> .label) > :not(.label) { grid-column: 2; max-width: 28ch; }
   .pk-faq { row-gap: 0; }
 }
+
+/* Press kit and La-Z-Boy note: fill the width on large screens */
+.partner-note { text-align: center; }
+.presskit h2 { line-height: 1.15; }
+@media (min-width: 64rem) {
+  .presskit { padding-top: clamp(2.5rem, 5vw, 4rem); }
+  .pk-bio p, .pk-faq p, .pk-contact p { max-width: 46rem; }
+  .pk-photos ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
