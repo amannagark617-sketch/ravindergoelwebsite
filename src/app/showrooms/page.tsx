@@ -55,7 +55,9 @@ export default function Showrooms() {
         <p>
           Before you go, read <Link href="/journal/how-to-choose-a-recliner">how to choose a recliner</Link> and{" "}
           <Link href="/journal/manual-vs-motorised-recliners">manual vs motorised recliners</Link>, or plan a room with the{" "}
-          <Link href="/journal/home-theatre-recliners-how-to-plan">home theatre guide</Link>.
+          <Link href="/journal/home-theatre-recliners-how-to-plan">home theatre guide</Link>. There are also regional guides to the showrooms in{" "}
+          <Link href="/journal/recliner-showrooms-delhi-ncr-north-india">Delhi NCR and North India</Link> and in{" "}
+          <Link href="/journal/recliner-showrooms-south-west-central-india">South, West and Central India</Link>.
         </p>
         <h2>Little Nap Recliners showrooms by city</h2>
         {REGIONS.map((r) => {

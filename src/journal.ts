@@ -454,6 +454,7 @@ export const articles: Article[] = [
       { label: "Little Nap Recliners achieves BIS certification, ArticleBiz", href: "https://articlebiz.com/article/1052835058-little-nap-recliners-achieves-bis-certification-under-is-302-part-12024-for-motorized-recliners" },
     ],
     related: [
+      { label: "What is motion furniture?", href: "/journal/what-is-motion-furniture" },
       { label: "Little Nap recliners", href: "/recliners" },
       { label: "Showrooms", href: "/showrooms" },
       { label: "Choosing a recliner for elderly parents", href: "/journal/recliners-for-elderly-parents" },
@@ -496,6 +497,7 @@ export const articles: Article[] = [
       { label: "Best Single-Seater Recliners for Small Indian Apartments, Little Nap", href: "https://www.littlenap.in/blog/best-single-seater-recliners-for-small-indian-apartments" },
     ],
     related: [
+      { label: "Leather, leatherette or fabric", href: "/journal/leather-leatherette-or-fabric-recliner" },
       { label: "Little Nap recliners", href: "/recliners" },
       { label: "Showrooms", href: "/showrooms" },
       { label: "Manual vs motorised recliners", href: "/journal/manual-vs-motorised-recliners" },
@@ -574,6 +576,7 @@ export const articles: Article[] = [
       { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
     ],
     related: [
+      { label: "Cinema recliners for multiplexes", href: "/journal/cinema-recliners-for-multiplexes" },
       { label: "Little Nap recliners", href: "/recliners" },
       { label: "Recliners in 1,300 cinema screens", href: "/journal/recliners-in-1300-cinema-screens" },
       { label: "Showrooms", href: "/showrooms" },
@@ -715,6 +718,7 @@ export const articles: Article[] = [
       { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
     ],
     related: [
+      { label: "Recliner sofa or normal sofa", href: "/journal/recliner-sofa-vs-normal-sofa" },
       { label: "How to choose a recliner", href: "/journal/how-to-choose-a-recliner" },
       { label: "Planning a home theatre with recliners", href: "/journal/home-theatre-recliners-how-to-plan" },
       { label: "Showrooms", href: "/showrooms" },
@@ -754,6 +758,204 @@ export const articles: Article[] = [
       { label: "Showrooms", href: "/showrooms" },
     ],
   },
+  {
+    slug: "what-is-motion-furniture",
+    title: "What is motion furniture? Recliners, recliner sofas and loungers explained",
+    description:
+      "Motion furniture is seating that moves: recliners, recliner sofas, loungers, swivel gliders and cinema seats. What each type does, manual or motorised, and how to choose.",
+    date: "2026-12-12",
+    minutes: 3,
+    topic: "Guides",
+    body: [
+      {  p: ["Motion furniture is seating with a moving part: a back that reclines, a footrest that rises, a seat that swivels, glides or slides. The term covers single recliners, recliner sofas, loungers and cinema seats. In India most people simply call it recliner furniture, and Little Nap Recliners has made it since 2011."] },
+      { h: "Recliner chairs", p: ["The best-known piece of motion furniture. The back tilts and a footrest rises, either by hand or with a motor. A single recliner suits a corner, a bedroom or a reading spot."] },
+      { h: "Recliner sofas", p: ["A two- or three-seater sofa in which some or all seats recline. Little Nap makes single, two- and three-seater recliners, and sets such as 3+1+1 for a family and 3+2+1 for homes that host guests. In many homes only the end seats recline, which saves space and money."] },
+      { h: "Loungers", p: ["A lounger is a longer chair for stretching out. Little Nap's standard lounger is 6 feet long, larger sizes cost extra, and storage is possible only in 7-foot loungers. Its models include the Repose, Regalia and Primus loungers."] },
+      { h: "Swivel, glide and rock", p: ["Some recliners also turn or move gently. On Little Nap's swivel models the swivel can be stopped, and a swivel glider can be locked at 180 degrees. Rocking cannot be stopped, and a swivel glider does not rock once fully reclined."] },
+      { h: "Home theatre and cinema seating", p: ["Home theatre recliners have arms that sit on the floor and room for cup holders, chiller glass holders and USB ports. Cinema recliners add swivel tables and are planned row by row. Little Nap's seats are in more than 1,300 cinema screens."] },
+      { h: "Manual or motorised", p: ["Any of these can be manual or motorised. A manual recliner has 3 positions and needs no power. A motorised one stops at any angle and needs a 5-amp socket. Little Nap's options include a headrest motor, a dual motor and a triple motor."] },
+      { h: "What to check before you buy", p: ["Measure the room with the furniture fully open: a Little Nap recliner is about 69 inches long fully reclined and needs about 6 inches behind it. Sit in it before you buy, and ask what the warranty covers. On Little Nap living room and home theatre recliners it is 3 years on the mechanism, 2 years on the motor and 1 year on accessories."] },
+    ],
+    faq: [
+      { q: "What does motion furniture mean?", a: "Seating with a moving part, such as a reclining back, a rising footrest, or a seat that swivels, glides or slides. Recliners, recliner sofas, loungers and cinema seats are all motion furniture." },
+      { q: "Is a recliner sofa motion furniture?", a: "Yes. A recliner sofa is one of the most common kinds of motion furniture." },
+      { q: "Does motion furniture need electricity?", a: "Only motorised pieces do. Each motorised seat needs a 5-amp socket. Manual pieces need no power." },
+      { q: "Who makes motion furniture in India?", a: "Little Nap Recliners makes recliners, recliner sofas, loungers and cinema seating in its factories in IMT Manesar and Dewas, and is the exclusive La-Z-Boy partner in India." },
+    ],
+    sources: [
+      { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
+      { label: "Little Nap: loungers and recliner sofas", href: "https://www.littlenap.in/lounger" },
+      { label: "Little Nap: multiplex recliners", href: "https://www.littlenap.in/multiplex-recliners" },
+    ],
+    related: [
+      { label: "Little Nap recliners", href: "/recliners" },
+      { label: "Manual vs motorised recliners", href: "/journal/manual-vs-motorised-recliners" },
+      { label: "Single seater or 3-seater recliner", href: "/journal/single-seater-vs-three-seater-recliner" },
+    ],
+  },
+  {
+    slug: "recliner-sofa-vs-normal-sofa",
+    title: "Recliner sofa or normal sofa: which suits your living room?",
+    description:
+      "Recliner sofa vs a normal sofa: comfort, space, price, power, seating sets such as 3+1+1 and 3+2+1, and how to decide which suits your home and family.",
+    date: "2026-12-12",
+    minutes: 3,
+    topic: "Guides",
+    body: [
+      {  p: ["A recliner sofa looks much like a normal sofa when it is upright. The difference shows when you lean back: the backrest tilts and a footrest rises, so you can sit up for guests and stretch out for a film. Whether it is worth it depends on how you use the room."] },
+      { h: "Comfort over long hours", p: ["A normal sofa holds you in one position. A recliner sofa lets you change position through the evening, with your legs raised and your back supported. If the living room is where the family watches television together, this is the main reason to choose one."] },
+      { h: "Space", p: ["A recliner sofa needs more room than a normal one. Each reclining seat needs space behind it, about 6 inches on Little Nap's figures, and room in front for the footrest. Fully reclined, a seat is about 69 inches long. Measure the room with the sofa open, not closed."] },
+      { h: "Price", p: ["A recliner sofa costs more than a normal sofa of the same size, because each reclining seat has its own mechanism, and motorised seats add a motor and wiring. Choosing which seats recline, often only the two ends, keeps the price down."] },
+      { h: "Power", p: ["Manual seats need no power. Each motorised seat needs a 5-amp socket close by, so plan where the sofa will stand before it arrives."] },
+      { h: "Sets for different homes", p: ["Little Nap makes single, two- and three-seater recliners, and sets such as 3+1+1 for a family and 3+2+1 for homes that often host guests. A single recliner beside a normal sofa is another way to start."] },
+      { h: "Care and life", p: ["A recliner sofa has more moving parts than a normal sofa, so it benefits from a yearly service, especially if it is motorised. Little Nap says its recliners last 10 to 15 years with care, and gives 3 years on the mechanism, 2 years on the motor and 1 year on accessories on its living room and home theatre recliners."] },
+    ],
+    faq: [
+      { q: "Is a recliner sofa better than a normal sofa?", a: "For long evenings of television or rest, usually yes. For a small room used mostly for sitting upright with guests, a normal sofa may suit better." },
+      { q: "Does a recliner sofa take more space?", a: "Yes. Each reclining seat needs about 6 inches behind it and room in front for the footrest, about 69 inches in all when fully reclined." },
+      { q: "Do all seats on a recliner sofa need to recline?", a: "No. Many homes recline only the two end seats, which saves money and space." },
+      { q: "How long does a recliner sofa last?", a: "Little Nap says its recliners last 10 to 15 years with normal care and a yearly service." },
+    ],
+    sources: [
+      { label: "Little Nap: loungers and recliner sofas", href: "https://www.littlenap.in/lounger" },
+      { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
+    ],
+    related: [
+      { label: "Single seater or 3-seater recliner", href: "/journal/single-seater-vs-three-seater-recliner" },
+      { label: "What decides the price of a recliner", href: "/journal/what-decides-the-price-of-a-recliner" },
+      { label: "Showrooms", href: "/showrooms" },
+    ],
+  },
+  {
+    slug: "cinema-recliners-for-multiplexes",
+    title: "Cinema recliners for multiplexes: what cinema owners look for",
+    description:
+      "Choosing recliner seating for a multiplex or single screen: layout planning, motorised and slider seats, swivel tables, comfort over a full film, and Little Nap's cinema work.",
+    date: "2026-12-12",
+    minutes: 3,
+    topic: "Guides",
+    body: [
+      {  p: ["Recliner seating has changed what a cinema ticket buys. For a cinema owner, the seats are a large investment that has to fit the hall, survive daily use and still feel comfortable at the end of a three-hour film. Little Nap's seats are in more than 1,300 cinema screens, and these are the points its cinema work focuses on."] },
+      { h: "Plan the hall before the seats", p: ["The number of seats, row spacing, steps and sight lines decide the layout. Little Nap offers 3D layout help, detailed drawings and consultation before installation, so an owner can see the finished hall before the seats are made."] },
+      { h: "Motorised, manual or slider", p: ["Motorised recliners suit premium rows and tight spaces, because they recline without the seat moving forward much. Little Nap also makes slider seats, which need only about 5 inches behind them."] },
+      { h: "Tables and holders", p: ["Food and drink are part of the experience. Little Nap's cinema seats can have swivel tables that turn 90 degrees to stay clear of the next seat, along with cup holders."] },
+      { h: "Comfort for a full film", p: ["Every Little Nap seat passes a 67-point quality inspection, from material selection to final assembly, and the seats are made in the company's own factories in IMT Manesar and Dewas."] },
+      { h: "Who uses them", p: ["Little Nap began in cinema seating with a first order from PVR. Its cinema clients include PVR INOX, Cinepolis, Miraj Cinemas, NY Cinemas, Carnival and regional chains such as Rajhans, Connplex and Wave Cinemas. It also runs a joint venture with Seating Spectrum of Malaysia."] },
+      { h: "From cinemas to homes", p: ["The home theatre range brings the same kind of seating into homes, with arms that sit on the floor and room for cup holders and USB ports."] },
+    ],
+    faq: [
+      { q: "How many cinema screens have Little Nap seats?", a: "More than 1,300 cinema screens in India." },
+      { q: "Does Little Nap help with the cinema layout?", a: "Yes. It offers 3D layout help, detailed drawings and consultation before installation." },
+      { q: "What kinds of cinema seats does Little Nap make?", a: "Motorised recliners, including models for tight spaces, slider seats and seats with swivel tables that turn 90 degrees." },
+      { q: "Where are Little Nap cinema seats made?", a: "In Little Nap's own factories in IMT Manesar, Haryana, and Dewas, Madhya Pradesh." },
+    ],
+    sources: [
+      { label: "Little Nap: multiplex recliners", href: "https://www.littlenap.in/multiplex-recliners" },
+      { label: "Little Nap Recliners", href: "https://www.littlenap.in" },
+    ],
+    related: [
+      { label: "Recliners in 1,300 cinema screens", href: "/journal/recliners-in-1300-cinema-screens" },
+      { label: "Home theatre recliners: how to plan your room", href: "/journal/home-theatre-recliners-how-to-plan" },
+      { label: "The Little Nap story", href: "/little-nap" },
+    ],
+  },
+  {
+    slug: "leather-leatherette-or-fabric-recliner",
+    title: "Leather, leatherette or fabric: which recliner cover is right for you?",
+    description:
+      "Choosing a recliner cover: full leather, touch leather, leatherette and fabric compared for feel, heat, cleaning, children and pets, cost and colour choice.",
+    date: "2026-12-12",
+    minutes: 3,
+    topic: "Guides",
+    body: [
+      {  p: ["The cover is the part of a recliner you touch every day. It decides how the chair feels in summer, how easily it cleans and how it looks after a few years. Little Nap offers four kinds of cover, in more than 150 colours."] },
+      { h: "Full leather", p: ["Full leather looks rich and ages well with care. It costs more: Little Nap charges extra for leather, and one recliner uses about 150 sq ft of it. Little Nap uses bovine leather from Gruppo Mastrotto."] },
+      { h: "Touch leather", p: ["Little Nap also offers touch leather. Ask to see it beside full leather and leatherette at a showroom, as the feel is easier to judge in person than in a picture."] },
+      { h: "Leatherette", p: ["Leatherette is the easiest to keep clean: a wipe with a damp cloth removes most spills, which suits homes with children or pets. It can feel warm and sticky in hot weather. Little Nap's Napper leatherette is fire resistant."] },
+      { h: "Fabric", p: ["Fabric is soft and breathes, so it is cooler to sit on for long hours in summer. It needs more care, as spills can soak in. A recliner uses about 7 metres of fabric."] },
+      { h: "Colour", p: ["Light neutrals make a small room feel more open. Darker colours hide wear and suit home theatres, where they reflect less light from the screen."] },
+      { h: "Caring for each one", p: ["Vacuum or wipe the cover every week and keep the chair out of long direct sunlight, which can fade fabric and crack leather. Avoid harsh chemicals on leather and leatherette."] },
+    ],
+    faq: [
+      { q: "Is leather or fabric better for a recliner?", a: "Leather looks rich and lasts well; fabric is cooler and softer. Leatherette is the easiest to clean. Choose for your weather, your household and your budget." },
+      { q: "Which recliner cover is best with children or pets?", a: "Leatherette, because it wipes clean easily." },
+      { q: "Does leather cost more on a recliner?", a: "Yes. Little Nap charges extra for full leather." },
+      { q: "How many colours can I choose from?", a: "Little Nap offers more than 150 colours across fabric, leatherette, full leather and touch leather." },
+    ],
+    sources: [
+      { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
+      { label: "Little Nap Recliners", href: "https://www.littlenap.in" },
+    ],
+    related: [
+      { label: "How to choose a recliner", href: "/journal/how-to-choose-a-recliner" },
+      { label: "How long do recliners last", href: "/journal/how-long-do-recliners-last-and-how-to-care-for-them" },
+      { label: "How a Little Nap recliner is made", href: "/journal/how-a-little-nap-recliner-is-made" },
+    ],
+  },
+  {
+    slug: "recliner-showrooms-delhi-ncr-north-india",
+    title: "Recliner showrooms in Delhi NCR and North India",
+    description:
+      "Where to see and try Little Nap recliners in North India: showrooms in Kirti Nagar and Ghitorni in New Delhi, Panipat, Agra, Ludhiana and Jaipur, and the factory in IMT Manesar.",
+    date: "2026-12-12",
+    minutes: 3,
+    topic: "Guides",
+    body: [
+      {  p: ["A recliner is best chosen in person. Little Nap Recliners started in New Delhi in 2011, and North India has six of its 18 showrooms. Its main factory is in IMT Manesar, Haryana."] },
+      { h: "New Delhi: Kirti Nagar and Ghitorni", p: ["Little Nap has two showrooms in New Delhi, in Kirti Nagar and in Ghitorni. Kirti Nagar is one of Delhi's best-known furniture markets. Both are reachable on +91 88828 00600."] },
+      { h: "Haryana: Panipat", p: ["The Panipat showroom serves Haryana. It is also where the High Life podcast with Ravinder Goel was recorded, at the Little Nap experience centre."] },
+      { h: "Uttar Pradesh, Punjab and Rajasthan", p: ["There are showrooms in Agra, Ludhiana and Jaipur. Each can be reached on +91 88828 00600, and the showrooms page has directions to every one."] },
+      { h: "What to do at the showroom", p: ["Sit in a few chairs and recline them fully. Compare manual and motorised models, and see fabric, leatherette and leather in more than 150 colours. Ask about seat widths of 22, 23 or 24 inches and arm heights from 4 to 7 inches, and about La-Z-Boy recliners, which Little Nap brings to India as the brand's exclusive partner."] },
+      { h: "Before you visit", p: ["Measure your room with the chair fully reclined, about 69 inches long on Little Nap's figures, and the doors on the way in, which need to be at least 24 inches wide. If you cannot visit, Little Nap can show recliners live on a video call."] },
+    ],
+    faq: [
+      { q: "Where are Little Nap showrooms in Delhi?", a: "In Kirti Nagar and Ghitorni, New Delhi." },
+      { q: "Which North Indian cities have Little Nap showrooms?", a: "New Delhi (Kirti Nagar and Ghitorni), Panipat, Agra, Ludhiana and Jaipur." },
+      { q: "Where is the Little Nap factory near Delhi?", a: "In IMT Manesar, Haryana. The second factory is in Dewas, Madhya Pradesh." },
+      { q: "What is the phone number for North India showrooms?", a: "+91 88828 00600." },
+    ],
+    sources: [
+      { label: "Little Nap Recliners", href: "https://www.littlenap.in" },
+      { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
+    ],
+    related: [
+      { label: "All showrooms", href: "/showrooms" },
+      { label: "How to choose a recliner", href: "/journal/how-to-choose-a-recliner" },
+      { label: "Recliner showrooms in South, West and Central India", href: "/journal/recliner-showrooms-south-west-central-india" },
+    ],
+  },
+  {
+    slug: "recliner-showrooms-south-west-central-india",
+    title: "Recliner showrooms in South, West and Central India",
+    description:
+      "Where to see Little Nap recliners in Bangalore, Chennai, Coimbatore, Hyderabad, Karur, Mumbai, Pune, Ahmedabad, Vapi, Bhopal, Indore and Raipur, with what to check when you visit.",
+    date: "2026-12-12",
+    minutes: 3,
+    topic: "Guides",
+    body: [
+      {  p: ["Little Nap Recliners has 18 showrooms across India. Twelve of them are in the South, West and Central regions, and its second factory is in Dewas, Madhya Pradesh."] },
+      { h: "South India", p: ["There are showrooms in Bangalore (Bengaluru), Hyderabad, Chennai, Coimbatore and Karur. The Tamil Nadu showrooms in Chennai, Coimbatore and Karur can be reached on +91 94432 12345, and Bangalore and Hyderabad on +91 88828 00600."] },
+      { h: "West India", p: ["In Maharashtra there are showrooms in Mumbai and Pune, and in Gujarat in Ahmedabad and Vapi. All four can be reached on +91 88828 00600."] },
+      { h: "Central India", p: ["Bhopal, Indore and Raipur have showrooms, close to Little Nap's factory in Dewas. They can be reached on +91 88828 00600."] },
+      { h: "What you can see", p: ["Living room recliners, recliner sofas, loungers and home theatre recliners, in fabric, leatherette and leather in more than 150 colours. Little Nap is also the exclusive La-Z-Boy partner in India. Ask about made-to-order sizes: seat widths of 22, 23 or 24 inches and arm heights from 4 to 7 inches."] },
+      { h: "Before you visit", p: ["Measure the room with the chair fully reclined, about 69 inches on Little Nap's figures, and allow about 6 inches behind it. If you cannot reach a showroom, Little Nap can show recliners live on a video call."] },
+    ],
+    faq: [
+      { q: "Is there a Little Nap showroom in Bangalore?", a: "Yes. Little Nap has a showroom in Bangalore (Bengaluru), on +91 88828 00600." },
+      { q: "Which South Indian cities have Little Nap showrooms?", a: "Bangalore, Hyderabad, Chennai, Coimbatore and Karur." },
+      { q: "Are there Little Nap showrooms in Mumbai and Pune?", a: "Yes, and in Ahmedabad and Vapi in Gujarat." },
+      { q: "Where is Little Nap's factory in Central India?", a: "In Dewas, Madhya Pradesh, near the Indore, Bhopal and Raipur showrooms." },
+    ],
+    sources: [
+      { label: "Little Nap Recliners", href: "https://www.littlenap.in" },
+      { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
+    ],
+    related: [
+      { label: "All showrooms", href: "/showrooms" },
+      { label: "Recliner showrooms in Delhi NCR and North India", href: "/journal/recliner-showrooms-delhi-ncr-north-india" },
+      { label: "How to choose a recliner", href: "/journal/how-to-choose-a-recliner" },
+    ],
+  },
 ];
 
 export const bySlug = (slug: string) => articles.find((a) => a.slug === slug);
@@ -784,5 +986,11 @@ export const media: Record<string, { hero: Pic }> = {
   "what-decides-the-price-of-a-recliner": { hero: { src: "concepts/integrity.jpg", pos: "50% 50%" } },
   "single-seater-vs-three-seater-recliner": { hero: { src: "concepts/home.jpg", pos: "50% 50%" } },
   "recliners-for-elderly-parents": { hero: { src: "concepts/customers.jpg", pos: "50% 50%" } },
+  "what-is-motion-furniture": { hero: { src: "concepts/design.jpg", pos: "50% 50%" } },
+  "recliner-sofa-vs-normal-sofa": { hero: { src: "concepts/home.jpg", pos: "50% 50%" } },
+  "cinema-recliners-for-multiplexes": { hero: { src: "concepts/comfort.jpg", pos: "50% 50%" } },
+  "leather-leatherette-or-fabric-recliner": { hero: { src: "concepts/learning.jpg", pos: "50% 50%" } },
+  "recliner-showrooms-delhi-ncr-north-india": { hero: { src: "concepts/customers.jpg", pos: "50% 50%" } },
+  "recliner-showrooms-south-west-central-india": { hero: { src: "concepts/india.jpg", pos: "50% 50%" } },
 };
 export const caption = CAP;
