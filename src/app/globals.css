@@ -3110,8 +3110,40 @@ img, .vp-frame, .vp-poster, .portrait-frame, .hero-photo, .film-photo, .split-ph
 .article-faq p { margin-bottom: 0.6rem; }
 
 /* Showrooms: written guide and list by city */
-.showroom-guide { max-width: 72ch; margin: 3rem auto 4rem; padding: 0 1.25rem; }
-.showroom-guide h2 { margin-top: 2.2rem; }
+.showroom-guide h2 { margin-top: 0; }
 .showroom-guide h3 { font-family: var(--display); font-weight: 600; font-size: 1.15rem; margin: 1.6rem 0 0.5rem; }
 .showroom-region ul { list-style: none; padding: 0; margin: 0; }
 .showroom-region li { padding: 0.5rem 0; border-bottom: 1px solid var(--line, rgba(0, 0, 0, 0.08)); }
+
+/* Wide screens: page headers and text sections use the full width.
+   The title sits on the left with its introduction on the right, and each text section puts its heading
+   in a left column with the text beside it, so no page leaves the right half of the screen empty. */
+@media (min-width: 64rem) {
+  .page-intro:has(> p) {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    column-gap: clamp(2.5rem, 6vw, 6rem);
+    align-items: end;
+  }
+  .page-intro:has(> p) > p { margin-top: 0; max-width: 34rem; padding-bottom: 0.35rem; }
+  :is(.prose-block, .timeline, .group, .people-say, .pk-bio, .pk-faq, .pk-facts, .pk-photos, .pk-contact):has(> h2):not(.split > *) {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.6fr);
+    column-gap: clamp(2.5rem, 6vw, 6rem);
+    align-items: start;
+  }
+  :is(.prose-block, .timeline, .group, .people-say, .pk-bio, .pk-faq, .pk-facts, .pk-photos, .pk-contact):has(> h2):not(.split > *) > h2 { grid-column: 1; margin-bottom: 1rem; }
+  :is(.prose-block, .timeline, .group, .people-say, .pk-bio, .pk-faq, .pk-facts, .pk-photos, .pk-contact):has(> h2):not(.split > *) > :not(h2) { grid-column: 2; }
+  .prose-block:not(.split > *) > p { max-width: 46rem; }
+  .showroom-guide > h2 ~ h2 { margin-top: 2.5rem; }
+  .presskit { max-width: none; }
+  .vision:not(.split > *):has(> .label) {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.6fr);
+    column-gap: clamp(2.5rem, 6vw, 6rem);
+    align-items: baseline;
+  }
+  .vision:not(.split > *):has(> .label) > .label { grid-column: 1; margin-bottom: 0; }
+  .vision:not(.split > *):has(> .label) > :not(.label) { grid-column: 2; max-width: 28ch; }
+  .pk-faq { row-gap: 0; }
+}
