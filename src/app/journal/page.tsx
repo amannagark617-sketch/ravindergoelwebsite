@@ -4,6 +4,9 @@ import Link from "next/link";
 import PageIntro from "@/components/PageIntro";
 import JournalList from "@/components/JournalList";
 
+// Rebuilt hourly so a post queued for a future date appears on its day.
+export const revalidate = 3600;
+
 export const metadata: Metadata = pageMeta("/journal", {
   title: "Blog: Recliner Guides and Stories by Ravinder Goel",
   description:

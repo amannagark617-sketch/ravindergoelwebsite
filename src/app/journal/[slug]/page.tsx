@@ -4,21 +4,24 @@ import { notFound } from "next/navigation";
 import { existsSync } from "node:fs";
 import path from "node:path";
 import JournalList from "@/components/JournalList";
-import { articles, bySlug, media, caption } from "@/journal";
+import { articles, bySlug, media, caption, isPublished } from "@/journal";
 
 const SITE = "https://www.ravindergoel.com";
 const fmt = (d: string) => new Date(d).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
 
-export const dynamicParams = false;
+// Posts dated in the future stay hidden until their day (Indian time). Pages are rebuilt
+// at most an hour after midnight, so a queued post goes live on its date with no deploy.
+export const revalidate = 3600;
+export const dynamicParams = true;
 
 export function generateStaticParams() {
-  return articles.map((a) => ({ slug: a.slug }));
+  return articles.filter((a) => isPublished(a)).map((a) => ({ slug: a.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const a = bySlug(slug);
-  if (!a) return {};
+  if (!a || !isPublished(a)) return {};
   const img = existsSync(path.join(process.cwd(), "public/images/journal", `${a.slug}.jpg`)) ? `${SITE}/images/journal/${a.slug}.jpg` : `${SITE}/images/${media[a.slug].hero.src}`;
   return {
     title: a.title,
@@ -31,7 +34,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const a = bySlug(slug);
-  if (!a) notFound();
+  if (!a || !isPublished(a)) notFound();
   const m = media[a.slug];
   // A scene image dropped in public/images/journal/<slug>.jpg appears inside the article automatically.
   const scene = existsSync(path.join(process.cwd(), "public/images/journal", `${a.slug}.jpg`)) ? `/images/journal/${a.slug}.jpg` : null;

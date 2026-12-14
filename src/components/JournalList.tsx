@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { existsSync } from "node:fs";
 import path from "node:path";
-import { articles, media, type Article } from "@/journal";
+import { articles, media, isPublished, type Article } from "@/journal";
 
 const fmt = (d: string) => new Date(d).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
 
@@ -28,7 +28,7 @@ function Card({ a, big }: { a: Article; big?: boolean }) {
 }
 
 export default function JournalList({ exclude, limit, featured, heading }: { exclude?: string; limit?: number; featured?: boolean; heading?: string }) {
-  const sorted = [...articles].sort((x, y) => (x.date < y.date ? -1 : 1));
+  const sorted = articles.filter((a) => isPublished(a)).sort((x, y) => (x.date < y.date ? -1 : 1));
   const at = exclude ? sorted.findIndex((a) => a.slug === exclude) : -1;
   // On an article page, list the articles that follow it, wrapping round to the start.
   const ordered = at >= 0 ? [...sorted.slice(at + 1), ...sorted.slice(0, at)] : sorted;

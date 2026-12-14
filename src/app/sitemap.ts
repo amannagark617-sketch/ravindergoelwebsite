@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next";
-import { articles } from "@/journal";
+import { articles, isPublished } from "@/journal";
 
-export const dynamic = "force-static";
+// Rebuilt hourly so a post queued for a future date joins the sitemap on its day.
+export const revalidate = 3600;
 
 // [path, priority, date the page's content last changed]. Update the date when a page's text changes,
 // so search engines can tell which pages are new instead of seeing every page change on each deploy.
@@ -23,6 +24,6 @@ const routes: [string, number, string][] = [
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages = routes.map(([r, priority, d]) => ({ url: `https://www.ravindergoel.com${r}`, lastModified: new Date(d), priority }));
-  const posts = articles.map((a) => ({ url: `https://www.ravindergoel.com/journal/${a.slug}`, lastModified: new Date(a.updated ?? a.date), priority: 0.7 }));
+  const posts = articles.filter((a) => isPublished(a)).map((a) => ({ url: `https://www.ravindergoel.com/journal/${a.slug}`, lastModified: new Date(a.updated ?? a.date), priority: 0.7 }));
   return [...pages, ...posts];
 }
