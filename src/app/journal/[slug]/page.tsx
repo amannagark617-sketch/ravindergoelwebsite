@@ -118,6 +118,20 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           <JournalList exclude={a.slug} limit={3} heading="Keep reading" />
         </section>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              itemListElement: [
+                { "@type": "ListItem", position: 1, name: "Home", item: SITE },
+                { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE}/journal` },
+                { "@type": "ListItem", position: 3, name: a.title, item: `${SITE}/journal/${a.slug}` },
+              ],
+            }),
+          }}
+        />
         {a.faq?.length ? (
           <script
             type="application/ld+json"
