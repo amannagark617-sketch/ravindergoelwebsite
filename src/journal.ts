@@ -1180,7 +1180,7 @@ export const articles: Article[] = [
     title: "Best single seater recliners from Little Nap in 2026: models, prices and who each one suits",
     description:
       "Little Nap's single seater recliners compared: Otium, Swift, Versatil, Livo, Quotium, Helios, Quies, Galaxy, Amet, Avion and Urbania. How each one moves, what stands out, prices and how to pick.",
-    date: "2026-12-28",
+    date: "2026-12-16",
     minutes: 3,
     topic: "Guides",
     quick: "If you want a motorised chair with a footrest you can extend, look at the Versatil. For a chair that turns and glides, try the Livo or the Helios swivel glider. If you want the headrest to move on its own motor, the Quies does that. For a simple, comfortable first recliner at a lower price, the Galaxy and Avion are where most people start.",
@@ -1220,7 +1220,7 @@ export const articles: Article[] = [
     title: "Power recliner sofa buying guide for Indian homes (2026)",
     description:
       "Everything to check before buying a power recliner sofa in India: motors, headrests, sizes and sets, space, plug points, covers for our weather, warranty and what to try at the showroom.",
-    date: "2026-12-29",
+    date: "2026-12-17",
     minutes: 3,
     topic: "Guides",
     quick: "A power recliner sofa reclines each seat on a button instead of a lever. Before you buy, measure the room with the seats fully open, plan a 5-amp socket for every motorised seat, decide which seats really need to recline, and sit in it at a showroom. On Little Nap living room and home theatre recliners the warranty is 3 years on the mechanism and 2 years on the motor.",
@@ -1263,7 +1263,7 @@ export const articles: Article[] = [
     title: "How long do power recliner motors last, and what to do when one stops working",
     description:
       "How long a power recliner motor lasts, what shortens its life, the motor warranty, and a simple check-list for a power recliner that won't move, before you call service.",
-    date: "2026-12-30",
+    date: "2026-12-18",
     minutes: 3,
     topic: "Guides",
     quick: "Little Nap says its motorised recliners last 10 to 15 years with care. The motor is usually the first part to need attention, and unsteady power is its biggest enemy. If a power recliner stops, check the socket, the plug and the connections, and clear anything under the footrest before calling service.",
@@ -1301,7 +1301,7 @@ export const articles: Article[] = [
     title: "Recliners for small apartments: how to fit one into a compact Indian home",
     description:
       "How to fit a recliner into a small flat: space needed behind and in front, which types need the least room, single seaters, sliders, corners, door width and a measuring checklist.",
-    date: "2026-12-31",
+    date: "2026-12-19",
     minutes: 3,
     topic: "Guides",
     quick: "A recliner needs about 69 inches of length when fully open and about 6 inches behind it. In a small flat, choose a single seater or a slider, put it in a corner or beside a window, and measure the open chair, not the closed one. A recliner sofa where only the end seats recline also saves space.",
@@ -1341,7 +1341,7 @@ export const articles: Article[] = [
     title: "Recliner showroom in Bangalore: trying Little Nap recliners in the city",
     description:
       "Visiting the Little Nap Recliners showroom in Bangalore (Bengaluru): which models to try, sizes to ask for, covers for Bangalore's weather, what to measure first, and how to reach the showroom.",
-    date: "2027-01-01",
+    date: "2026-12-20",
     minutes: 3,
     topic: "Guides",
     quick: "Little Nap Recliners has a showroom in Bangalore, on +91 88828 00600, with directions on our showrooms page. Try a manual and a motorised chair back to back, sit in a swivel glider, ask about seat width and arm height, and bring your room measurements.",
@@ -1380,7 +1380,7 @@ export const articles: Article[] = [
     title: "Recliner showrooms in Chennai, Coimbatore and Karur: Little Nap in Tamil Nadu",
     description:
       "Little Nap Recliners in Tamil Nadu: showrooms in Chennai, Coimbatore and Karur, the number to call, what to try, which cover suits the heat and humidity, and what to measure first.",
-    date: "2027-01-02",
+    date: "2026-12-21",
     minutes: 3,
     topic: "Guides",
     quick: "Little Nap has three showrooms in Tamil Nadu, in Chennai, Coimbatore and Karur, all on +91 94432 12345. For the heat and humidity, compare fabric and leatherette side by side, and keep the chair a few inches off damp walls at home.",
@@ -1418,7 +1418,7 @@ export const articles: Article[] = [
     title: "Buying a recliner in Kirti Nagar, Delhi: a guide to the Little Nap showroom",
     description:
       "Shopping for a recliner in Kirti Nagar, Delhi's furniture market: how to compare recliners like for like, what to look for underneath, questions to ask, the Little Nap showroom and the second Delhi showroom in Ghitorni.",
-    date: "2027-01-03",
+    date: "2026-12-22",
     minutes: 3,
     topic: "Guides",
     quick: "Little Nap Recliners has a showroom in Kirti Nagar and another in Ghitorni, both on +91 88828 00600. When you compare recliners across the market, compare the same number of seats, the same cover, the same number of motors and the same warranty, and ask to see the frame and mechanism.",
