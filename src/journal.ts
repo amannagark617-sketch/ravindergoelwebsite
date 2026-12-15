@@ -671,7 +671,8 @@ export const articles: Article[] = [
     title: "Recliner price in India: what decides what you pay",
     description:
       "Why one recliner costs more than another: manual or motorised, number of seats, fabric or leather, frame, motors and extras, and how to compare prices fairly.",
-    date: "2026-12-18",
+    date: "2026-12-09",
+    updated: "2026-12-14",
     minutes: 3,
     topic: "Guides",
     body: [
@@ -706,7 +707,8 @@ export const articles: Article[] = [
     title: "Single seater or 3-seater recliner: which suits your home?",
     description:
       "Choosing between a single seater, two seater, three seater or L-shaped recliner sofa: room size, who sits where, space behind each seat, sockets and budget.",
-    date: "2026-12-19",
+    date: "2026-11-23",
+    updated: "2026-12-14",
     minutes: 3,
     topic: "Guides",
     body: [
@@ -741,7 +743,8 @@ export const articles: Article[] = [
     title: "Choosing a recliner for elderly parents",
     description:
       "What to look for in a recliner for an elderly parent: seat height, sturdy arms, simple controls, one-touch return to upright, easy-clean covers and space to move.",
-    date: "2026-12-17",
+    date: "2026-12-10",
+    updated: "2026-12-14",
     minutes: 3,
     topic: "Guides",
     body: [
@@ -811,7 +814,8 @@ export const articles: Article[] = [
     title: "Recliner sofa or normal sofa: which suits your living room?",
     description:
       "Recliner sofa vs a normal sofa: comfort, space, price, power, seating sets such as 3+1+1 and 3+2+1, and how to decide which suits your home and family.",
-    date: "2026-12-16",
+    date: "2026-12-11",
+    updated: "2026-12-14",
     minutes: 3,
     topic: "Guides",
     body: [
@@ -844,7 +848,8 @@ export const articles: Article[] = [
     title: "Cinema recliners for multiplexes: what cinema owners look for",
     description:
       "Choosing recliner seating for a multiplex or single screen: layout planning, motorised and slider seats, swivel tables, comfort over a full film, and Little Nap's cinema work.",
-    date: "2026-12-21",
+    date: "2026-11-21",
+    updated: "2026-12-14",
     minutes: 3,
     topic: "Guides",
     body: [
@@ -877,7 +882,8 @@ export const articles: Article[] = [
     title: "Leather, leatherette or fabric: which recliner cover is right for you?",
     description:
       "Choosing a recliner cover: full leather, touch leather, leatherette and fabric compared for feel, heat, cleaning, children and pets, cost and colour choice.",
-    date: "2026-12-20",
+    date: "2026-11-22",
+    updated: "2026-12-14",
     minutes: 3,
     topic: "Guides",
     body: [
@@ -975,7 +981,8 @@ export const articles: Article[] = [
     title: "Recliner size and dimensions: how much space a recliner needs",
     description:
       "Recliner dimensions in inches and feet: length fully reclined, depth upright, space behind the chair, seat widths, arm heights, lounger lengths and door width, with Little Nap's figures.",
-    date: "2026-12-22",
+    date: "2026-11-20",
+    updated: "2026-12-14",
     minutes: 3,
     topic: "Guides",
     body: [
@@ -1009,7 +1016,8 @@ export const articles: Article[] = [
     title: "Lounger or recliner: what is the difference?",
     description:
       "Lounger vs recliner: length, how each one opens, space behind it, storage, motorised options and which one suits a living room, bedroom or home theatre.",
-    date: "2026-12-23",
+    date: "2026-11-19",
+    updated: "2026-12-14",
     minutes: 3,
     topic: "Guides",
     body: [
@@ -1042,7 +1050,8 @@ export const articles: Article[] = [
     title: "Swivel, glider and rocker recliners explained",
     description:
       "How swivel, glider and rocker recliners work, which movements can be stopped or locked, and who each one suits, with details from Little Nap.",
-    date: "2026-12-24",
+    date: "2026-11-18",
+    updated: "2026-12-14",
     minutes: 3,
     topic: "Guides",
     body: [
@@ -1073,7 +1082,8 @@ export const articles: Article[] = [
     title: "Recliner delivery and installation: what to expect",
     description:
       "How long a made-to-order recliner takes, how it arrives in two parts, how it is put together at home, door width, sockets and after-sales service, with Little Nap's timelines.",
-    date: "2026-12-25",
+    date: "2026-11-17",
+    updated: "2026-12-14",
     minutes: 3,
     topic: "Guides",
     body: [
@@ -1104,7 +1114,8 @@ export const articles: Article[] = [
     title: "Made-to-order recliners: what you can customise",
     description:
       "What you can choose on a made-to-order recliner: seat width, arm height, firmness, cover and colour, motors, USB ports and cup holders, and how long it takes, with Little Nap's options.",
-    date: "2026-12-26",
+    date: "2026-11-16",
+    updated: "2026-12-14",
     minutes: 3,
     topic: "Guides",
     body: [
@@ -1137,7 +1148,8 @@ export const articles: Article[] = [
     title: "Looking after a recliner in Indian summers and monsoons",
     description:
       "How heat, sunlight, humidity, dust and power cuts affect a recliner in India, and simple care for leather, leatherette, fabric and motorised recliners through the year.",
-    date: "2026-12-27",
+    date: "2026-11-15",
+    updated: "2026-12-14",
     minutes: 3,
     topic: "Guides",
     body: [
