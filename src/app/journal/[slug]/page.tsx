@@ -22,8 +22,17 @@ const isLive = (href: string) => {
   return !!b && isPublished(b);
 };
 
-// Turns [label](href) inside text into links; internal links (starting with /) use Link.
-function inline(text: string) {
+// Turns **bold** and [label](href) inside text into markup; internal links (starting with /) use Link.
+function inline(text: string): ReactNode[] {
+  const out: ReactNode[] = [];
+  text.split(/(\*\*[^*]+\*\*)/g).forEach((seg, i) => {
+    if (seg.startsWith("**") && seg.endsWith("**")) out.push(<strong key={`b${i}`}>{links(seg.slice(2, -2))}</strong>);
+    else if (seg) out.push(...links(seg));
+  });
+  return out;
+}
+
+function links(text: string): ReactNode[] {
   const parts: ReactNode[] = [];
   const re = /\[([^\]]+)\]\(([^)\s]+)\)/g;
   let last = 0;
