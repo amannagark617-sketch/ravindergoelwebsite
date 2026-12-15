@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { existsSync } from "node:fs";
@@ -12,6 +13,31 @@ const fmt = (d: string) => new Date(d).toLocaleDateString("en-IN", { day: "numer
 // Posts dated in the future stay hidden until their day (Indian time). Pages are rebuilt
 // at most an hour after midnight, so a queued post goes live on its date with no deploy.
 export const revalidate = 3600;
+
+// A related link to a post that is still queued is left out until that post goes live.
+const isLive = (href: string) => {
+  const m = href.match(/^\/journal\/([^/#?]+)/);
+  if (!m) return true;
+  const b = bySlug(m[1]);
+  return !!b && isPublished(b);
+};
+
+// Turns [label](href) inside text into links; internal links (starting with /) use Link.
+function inline(text: string) {
+  const parts: ReactNode[] = [];
+  const re = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+  let last = 0;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(text))) {
+    if (m.index > last) parts.push(text.slice(last, m.index));
+    const [, label, href] = m;
+    if (href.startsWith("/")) parts.push(isLive(href) ? <Link key={m.index} href={href}>{label}</Link> : label);
+    else parts.push(<a key={m.index} href={href} target="_blank" rel="noopener noreferrer">{label}</a>);
+    last = m.index + m[0].length;
+  }
+  if (last < text.length) parts.push(text.slice(last));
+  return parts;
+}
 export const dynamicParams = true;
 
 export function generateStaticParams() {
@@ -74,14 +100,65 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           <img src={scene ?? `/images/${m.hero.src}`} alt={a.title} width={1600} height={900} />
         </figure>
         <div className="article-body">
+          {a.quick ? (
+            <aside className="quick-answer">
+              <b>Quick answer</b>
+              <p>{inline(a.quick)}</p>
+            </aside>
+          ) : null}
           {a.body.map((b, k) => (
             <section key={k}>
               {b.h ? <h2>{b.h}</h2> : null}
-              {b.p.map((t, j) => (
-                <p key={j}>{t}</p>
+              {b.h3 ? <h3>{b.h3}</h3> : null}
+              {(b.p ?? []).map((t, j) => (
+                <p key={j}>{inline(t)}</p>
               ))}
-                          </section>
+              {b.list ? (
+                <ul>
+                  {b.list.map((t, j) => (
+                    <li key={j}>{inline(t)}</li>
+                  ))}
+                </ul>
+              ) : null}
+              {b.steps ? (
+                <ol>
+                  {b.steps.map((t, j) => (
+                    <li key={j}>{inline(t)}</li>
+                  ))}
+                </ol>
+              ) : null}
+              {b.table ? (
+                <div className="article-table">
+                  <table>
+                    {b.table.caption ? <caption>{b.table.caption}</caption> : null}
+                    <thead>
+                      <tr>
+                        {b.table.head.map((h) => (
+                          <th key={h} scope="col">{h}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {b.table.rows.map((r, j) => (
+                        <tr key={j}>
+                          {r.map((c, i) => (i === 0 ? <th key={i} scope="row">{inline(c)}</th> : <td key={i}>{inline(c)}</td>))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              ) : null}
+            </section>
           ))}
+          {a.topic === "Guides" ? (
+            <aside className="article-cta">
+              <h2>Try it before you buy</h2>
+              <p>
+                Little Nap Recliners has 18 showrooms across India. <Link href="/showrooms">Find the one nearest you</Link>, or call{" "}
+                <a href="tel:+918882800600">+91 88828 00600</a>. If you can&apos;t visit, the team can show you recliners on a video call.
+              </p>
+            </aside>
+          ) : null}
         </div>
         {a.faq?.length ? (
           <section className="article-body article-faq">
@@ -107,7 +184,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           </ul>
           <h2>Related on this site</h2>
           <ul>
-            {a.related.map((r) => (
+            {a.related.filter((r) => isLive(r.href)).map((r) => (
               <li key={r.href}>
                 <Link href={r.href}>{r.label}</Link>
               </li>

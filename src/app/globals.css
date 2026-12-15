@@ -3164,3 +3164,24 @@ img, .vp-frame, .vp-poster, .portrait-frame, .hero-photo, .film-photo, .split-ph
   .article-more .jlist > .jlist-h { grid-column: 1 / -1; }
   .article-more .jgrid { display: contents; }
 }
+
+/* Guides: quick answer, sub-headings, lists, tables and the showroom box */
+.quick-answer { border: 1px solid var(--rule); border-left: 3px solid var(--garnet); background: #fff; padding: 1.1rem 1.3rem; margin: 0 0 2.2rem; }
+.quick-answer b { display: block; font-family: var(--display); font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--garnet); margin-bottom: 0.4rem; }
+.quick-answer p { margin: 0; font-size: 1.08rem; line-height: 1.65; color: var(--ink); }
+.article-body h3 { font-family: var(--display); font-weight: 600; font-size: 1.2rem; line-height: 1.3; margin: 1.4rem 0 0.6rem; color: var(--ink); }
+.article-body ul, .article-body ol { margin: 0 0 1.2rem 1.25rem; padding: 0; }
+.article-body li { margin-bottom: 0.45rem; padding-left: 0.2rem; }
+.article-body ul li::marker { color: var(--garnet); }
+.article-body ol li::marker { color: var(--garnet); font-weight: 600; }
+.article-body p a, .article-body li a, .article-body td a, .quick-answer a, .article-cta a { color: var(--garnet); text-decoration: underline; text-underline-offset: 0.15em; }
+.article-table { overflow-x: auto; margin: 0.4rem 0 1.6rem; border: 1px solid var(--rule); }
+.article-table table { width: 100%; border-collapse: collapse; font-size: 0.98rem; line-height: 1.5; }
+.article-table caption { caption-side: top; text-align: left; padding: 0.7rem 0.9rem; font-size: 0.9rem; color: var(--slate); border-bottom: 1px solid var(--rule); }
+.article-table th, .article-table td { padding: 0.7rem 0.9rem; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+.article-table thead th { background: var(--mist); font-family: var(--display); font-weight: 600; color: var(--ink); white-space: nowrap; }
+.article-table tbody th { font-weight: 600; color: var(--ink); }
+.article-table tbody tr:last-child th, .article-table tbody tr:last-child td { border-bottom: 0; }
+.article-cta { margin: 2.6rem 0 0; padding: 1.4rem 1.5rem; border: 1px solid var(--rule); border-top: 3px solid var(--ink); background: #fff; }
+.article-cta h2 { font-family: var(--display); font-size: 1.3rem; margin: 0 0 0.5rem; }
+.article-cta p { margin: 0; color: var(--slate); }
