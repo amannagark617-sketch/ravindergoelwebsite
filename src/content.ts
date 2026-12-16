@@ -4,6 +4,7 @@ export const PLAYLIST_URL = "https://www.youtube.com/playlist?list=PLJxo6eE9vELu
 
 // Chosen from the founder's vision playlist on the Little Nap Recliners channel, titles as published.
 export const videos = [
+  { id: "r3nnFgGnte8", title: "The Mindset Behind Building a Business Empire | The Bigg Daddy Talks" },
   { id: "7z89vQAWgk4", title: "Credit Card Debt to a ₹100 Crore Empire: The Little Nap Story" },
   { id: "XmLw0zq4ISY", title: "The Journey of Little Nap: Building a ₹100 Crore Recliner Empire" },
   { id: "59Su9Sp2uDw", title: "From 5 Lacs to 100Cr+: The Inspiring Journey of Ravinder Goel" },
@@ -598,6 +599,7 @@ export const recognition: { awards: Entry[]; press: Entry[]; talks: Entry[] } = 
     },
   ],
   talks: [
+    { year: "2026", title: "The Mindset Behind Building a Business Empire", source: "The Bigg Daddy Talks podcast", href: "https://www.youtube.com/watch?v=r3nnFgGnte8" },
     { year: "2026", title: "From 5 Lacs to 100Cr+: The Inspiring Journey of Ravinder Goel", source: "High Life podcast", note: "Recorded at the Little Nap experience centre in Panipat.", href: "https://youtu.be/59Su9Sp2uDw" },
     { year: "2025", title: "How He Built a ₹100 Crore Furniture Empire", source: "Personal story episode", note: "On failed entrance exams, a fifth-grade math book and learning sales door to door.", href: "https://youtu.be/lZpzhJfoxog" },
     { year: "2025", title: "Recliner manufacturer's journey from ₹22 Cr to ₹92 Cr revenue with joy", source: "Business Coaching India, Rahul Jain (Facebook reel)", href: "https://www.facebook.com/reel/1809809120240841/", hrefLabel: "Open on Facebook", img: aw + "rahul-jain-reel.jpg", embed: "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1809809120240841%2F&show_text=false&width=267&t=0" },
