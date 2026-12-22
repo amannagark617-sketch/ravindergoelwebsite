@@ -8,6 +8,9 @@ import JournalList from "@/components/JournalList";
 import { articles, bySlug, media, caption, isPublished } from "@/journal";
 
 const SITE = "https://www.ravindergoel.com";
+// Heading text to a link anchor, so each section can be linked to directly.
+const anchor = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
 const fmt = (d: string) => new Date(d).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
 
 // Posts dated in the future stay hidden until their day (Indian time). Pages are rebuilt
@@ -62,7 +65,21 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: a.title,
     description: a.description,
     alternates: { canonical: `/journal/${a.slug}` },
-    openGraph: { type: "article", title: a.title, description: a.description, publishedTime: a.date, url: `${SITE}/journal/${a.slug}`, images: [{ url: img, width: 1600, height: 900 }] }, twitter: { card: "summary_large_image", images: [img] },
+    ...(a.keywords?.length ? { keywords: a.keywords } : {}),
+    authors: [{ name: "Ravinder Goel", url: `${SITE}/journey` }],
+    openGraph: {
+      type: "article",
+      title: a.title,
+      description: a.description,
+      publishedTime: a.date,
+      modifiedTime: a.updated ?? a.date,
+      authors: [`${SITE}/journey`],
+      section: a.topic,
+      ...(a.keywords?.length ? { tags: a.keywords } : {}),
+      url: `${SITE}/journal/${a.slug}`,
+      images: [{ url: img, width: 1600, height: 900 }],
+    },
+    twitter: { card: "summary_large_image", images: [img] },
   };
 }
 
@@ -84,11 +101,15 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     inLanguage: "en-IN",
     mainEntityOfPage: `${SITE}/journal/${a.slug}`,
     image: `${SITE}${scene ?? `/images/${m.hero.src}`}`,
-    author: { "@id": `${SITE}/#person`, "@type": "Person", name: "Ravinder Goel", url: SITE },
+    author: { "@id": `${SITE}/#person`, "@type": "Person", name: "Ravinder Goel", url: SITE, jobTitle: "Founder and CEO, Little Nap Recliners" },
+    articleSection: a.topic,
+    ...(a.keywords?.length ? { keywords: a.keywords.join(", ") } : {}),
     publisher: { "@id": `${SITE}/#person` },
     about: { "@id": `${SITE}/#person` },
     citation: a.sources.map((s) => s.href),
   };
+
+  const toc = a.body.map((b) => b.h).filter((h): h is string => !!h);
 
   return (
     <main>
@@ -100,7 +121,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           <h1>{a.title}</h1>
           <p className="article-lede">{a.description}</p>
           <p className="j-meta">
-            {fmt(a.date)}
+            By <Link href="/journey">Ravinder Goel</Link>, Founder and CEO, Little Nap Recliners · {fmt(a.date)}
             {a.updated && a.updated !== a.date ? ` · Updated ${fmt(a.updated)}` : ""} · {a.minutes} min read
           </p>
         </header>
@@ -115,9 +136,21 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <p>{inline(a.quick)}</p>
             </aside>
           ) : null}
+          {toc.length >= 4 ? (
+            <nav className="article-toc" aria-label="In this article">
+              <b>In this article</b>
+              <ol>
+                {toc.map((h) => (
+                  <li key={h}>
+                    <a href={`#${anchor(h)}`}>{h}</a>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+          ) : null}
           {a.body.map((b, k) => (
             <section key={k}>
-              {b.h ? <h2>{b.h}</h2> : null}
+              {b.h ? <h2 id={anchor(b.h)}>{b.h}</h2> : null}
               {b.h3 ? <h3>{b.h3}</h3> : null}
               {(b.p ?? []).map((t, j) => (
                 <p key={j}>{inline(t)}</p>
@@ -169,6 +202,12 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             </aside>
           ) : null}
         </div>
+        <aside className="article-author">
+          <b>About the author</b>
+          <p>
+            <Link href="/journey">Ravinder Goel</Link> is the Founder and CEO of Little Nap Recliners, which he started in New Delhi in July 2011 with ₹5 lakh and a team of three. Today it makes recliners in two factories, sells them through 18 showrooms and seats more than 1,300 cinema screens. He is also Vice President of the North India Chapter of AFMT, the Association of Furniture Manufacturers &amp; Traders (India).
+          </p>
+        </aside>
         {a.faq?.length ? (
           <section className="article-body article-faq">
             <h2>Questions people ask</h2>

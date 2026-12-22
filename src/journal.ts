@@ -20,6 +20,7 @@ export type Article = {
   related: Source[];
   faq?: { q: string; a: string }[];
   quick?: string; // short answer shown in a box at the top
+  keywords?: string[]; // searches this post is written for (meta keywords and article tags)
 };
 
 const LI: Source = { label: "Ravinder Goel on LinkedIn", href: "https://www.linkedin.com/in/ravindergoel/" };

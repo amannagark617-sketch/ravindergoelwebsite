@@ -3185,3 +3185,17 @@ img, .vp-frame, .vp-poster, .portrait-frame, .hero-photo, .film-photo, .split-ph
 .article-cta { margin: 2.6rem 0 0; padding: 1.4rem 1.5rem; border: 1px solid var(--rule); border-top: 3px solid var(--ink); background: #fff; }
 .article-cta h2 { font-family: var(--display); font-size: 1.3rem; margin: 0 0 0.5rem; }
 .article-cta p { margin: 0; color: var(--slate); }
+
+/* Article: contents list and author note */
+.article-toc { border: 1px solid var(--rule); background: #fff; padding: 1rem 1.3rem; margin: 0 0 2rem; }
+.article-toc b { display: block; font-family: var(--display); font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink); margin-bottom: 0.5rem; }
+.article-toc ol { margin: 0 0 0 1.25rem; padding: 0; display: grid; gap: 0.3rem; }
+.article-toc li::marker { color: var(--garnet); font-weight: 600; }
+.article-toc a { color: var(--ink); text-decoration: none; }
+.article-toc a:hover { color: var(--garnet); text-decoration: underline; text-underline-offset: 0.15em; }
+.article-body h2[id] { scroll-margin-top: calc(var(--header) + 1rem); }
+.j-meta a { color: inherit; text-decoration: underline; text-underline-offset: 0.15em; }
+.article-author { margin: 2.6rem 0 0; padding: 1.3rem 1.5rem; border: 1px solid var(--rule); border-left: 3px solid var(--ink); background: #fff; }
+.article-author b { display: block; font-family: var(--display); font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink); margin-bottom: 0.4rem; }
+.article-author p { margin: 0; color: var(--slate); line-height: 1.65; }
+.article-author a { color: var(--garnet); text-decoration: underline; text-underline-offset: 0.15em; }
