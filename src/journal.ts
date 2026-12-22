@@ -3594,7 +3594,8 @@ export const articles: Article[] = [
     slug: "recliner-showrooms-ahmedabad-vapi-gujarat",
     title: "Recliner showrooms in Ahmedabad and Vapi: Little Nap in Gujarat",
     description: "Where to try Little Nap recliners in Gujarat: the Ahmedabad and Vapi showrooms, what to sit in, which cover suits Gujarat's hot summers, what to measure and how ordering works.",
-    date: "2026-12-23",
+    date: "2026-11-08",
+    updated: "2026-12-22",
     minutes: 3,
     topic: "Guides",
     keywords: [
@@ -3727,7 +3728,8 @@ export const articles: Article[] = [
     slug: "is-a-recliner-worth-buying",
     title: "Is a recliner worth buying? An honest look at the pros and cons",
     description: "Is a recliner worth the money? The real advantages and drawbacks of a recliner in an Indian home, what it costs, how long it lasts, who it suits and who should skip it.",
-    date: "2026-12-24",
+    date: "2026-11-09",
+    updated: "2026-12-22",
     minutes: 3,
     topic: "Guides",
     keywords: [
@@ -3860,7 +3862,8 @@ export const articles: Article[] = [
     slug: "little-nap-dewas-factory-indore-bhopal-showrooms",
     title: "Little Nap in Madhya Pradesh: the Dewas factory and showrooms in Indore and Bhopal",
     description: "Little Nap Recliners in Central India: the Dewas factory in Madhya Pradesh, the Indore, Bhopal and Raipur showrooms, what to try, what to ask and how ordering works.",
-    date: "2026-12-25",
+    date: "2026-11-10",
+    updated: "2026-12-22",
     minutes: 3,
     topic: "Guides",
     keywords: [
@@ -3984,7 +3987,8 @@ export const articles: Article[] = [
     slug: "recliner-vs-massage-chair",
     title: "Recliner or massage chair: which one should you buy?",
     description: "Recliner vs massage chair for an Indian home: what each one is for, comfort, space, upkeep, how they look in a living room, and how to decide which suits you.",
-    date: "2026-12-26",
+    date: "2026-11-11",
+    updated: "2026-12-22",
     minutes: 3,
     topic: "Guides",
     keywords: [
@@ -4098,7 +4102,8 @@ export const articles: Article[] = [
     slug: "recliner-showrooms-mumbai-pune",
     title: "Recliner showrooms in Mumbai and Pune: Little Nap in Maharashtra",
     description: "Where to try Little Nap recliners in Mumbai and Pune: the two showrooms, what to sit in, which recliners suit compact flats, covers for Mumbai's humidity and how ordering works.",
-    date: "2026-12-27",
+    date: "2026-11-12",
+    updated: "2026-12-22",
     minutes: 3,
     topic: "Guides",
     keywords: [
@@ -4236,7 +4241,8 @@ export const articles: Article[] = [
     slug: "sleeping-in-a-recliner",
     title: "Can you sleep in a recliner? What to know before you nap or sleep in one",
     description: "Is it okay to sleep in a recliner? Naps versus sleeping all night, the angle and support that help, which recliner features matter, and when to ask a doctor first.",
-    date: "2026-12-28",
+    date: "2026-11-13",
+    updated: "2026-12-22",
     minutes: 3,
     topic: "Guides",
     keywords: [
@@ -4344,7 +4350,8 @@ export const articles: Article[] = [
     slug: "recliner-showroom-hyderabad",
     title: "Recliner showroom in Hyderabad: trying Little Nap recliners in the city",
     description: "Visiting the Little Nap Recliners showroom in Hyderabad: which models to try, recliner sofas and home theatre seating, covers for Hyderabad's summers, what to measure and how ordering works.",
-    date: "2026-12-29",
+    date: "2026-11-14",
+    updated: "2026-12-22",
     minutes: 3,
     topic: "Guides",
     keywords: [
@@ -4465,7 +4472,8 @@ export const articles: Article[] = [
     title: "Recliner market in India 2026: size, growth, demand and what buyers want",
     description:
       "The recliner market in India in 2026: market size and growth forecasts, what is driving demand, where it comes from, price bands, what buyers look for, challenges and the outlook to 2034, from a recliner maker's view.",
-    date: "2026-12-30",
+    date: "2026-11-07",
+    updated: "2026-12-22",
     minutes: 4,
     topic: "Guides",
     quick: "The recliner chair market in India was worth about ₹3,850 crore (USD 416.8 million) in 2025 and is forecast to reach about ₹5,620 crore (USD 608.0 million) by 2034, growing at around 4% a year, according to IMARC Group. It sits inside a much larger Indian furniture market of about ₹2,70,600 crore (USD 29.27 billion). Demand is driven by rising incomes, city living, a focus on comfort and health, home makeovers and working from home, and comes mainly from living rooms, home theatres and cinemas.",
