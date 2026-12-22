@@ -44,7 +44,7 @@ export const articles: Article[] = [
       {
         p: [
           "Little Nap Recliners began in July 2011. Ravinder Goel had left a job in furniture sales and had no outside investor. The money was a ₹5 lakh loan on a single credit card. The business was a 600 sq. ft. display area and a team of three.",
-          "Fifteen years later the company says it has two factories, 18 showrooms, more than 470 people and a turnover above ₹100 crore, without outside funding.",
+          "Fifteen years later the company says it has two factories, 19 showrooms, more than 470 people and a turnover above ₹100 crore, without outside funding.",
         ],
       },
       {
@@ -369,7 +369,7 @@ export const articles: Article[] = [
       {
         h: "The numbers behind the team",
         p: [
-          "In 2011 the company had three people and a 600 sq. ft. room. Today the Little Nap Group has more than 470 people, two factories and 18 showrooms.",
+          "In 2011 the company had three people and a 600 sq. ft. room. Today the Little Nap Group has more than 470 people, two factories and 19 showrooms.",
         ],
       },
     ],
@@ -864,7 +864,7 @@ export const articles: Article[] = [
       {
         h: "A recliner manufacturer for homes and cinemas",
         p: [
-          "These factories also make the seats in more than 1,300 cinema screens, as well as everything sold through Little Nap's 18 showrooms.",
+          "These factories also make the seats in more than 1,300 cinema screens, as well as everything sold through Little Nap's 19 showrooms.",
         ],
       },
     ],
@@ -1641,7 +1641,7 @@ export const articles: Article[] = [
       },
       {
         q: "Where can I buy motion furniture in India?",
-        a: "Little Nap sells recliners, recliner sofas and loungers through 18 showrooms across India, and can show them on a video call.",
+        a: "Little Nap sells recliners, recliner sofas and loungers through 19 showrooms across India, and can show them on a video call.",
       },
     ],
     sources: [
@@ -1946,7 +1946,7 @@ export const articles: Article[] = [
     body: [
       {
         p: [
-          "You really do need to sit in a recliner before buying it. Little Nap Recliners started in New Delhi in 2011, and six of its 18 showrooms are in North India. The main factory is close by, at IMT Manesar in Haryana.",
+          "You really do need to sit in a recliner before buying it. Little Nap Recliners started in New Delhi in 2011, and six of its 19 showrooms are in North India. The main factory is close by, at IMT Manesar in Haryana.",
         ],
       },
       {
@@ -2008,7 +2008,7 @@ export const articles: Article[] = [
   {
     slug: "recliner-showrooms-south-west-central-india",
     title: "Recliner showrooms in South, West and Central India: Bangalore to Indore",
-    description: "Where to see Little Nap recliners in Bangalore, Chennai, Coimbatore, Hyderabad, Karur, Mumbai, Pune, Ahmedabad, Vapi, Bhopal, Indore and Raipur, with what to check when you visit.",
+    description: "Where to see Little Nap recliners in Bangalore, Chennai, Coimbatore, Hyderabad, Puducherry, Karur, Mumbai, Pune, Ahmedabad, Surat, Vapi, Bhopal, Indore and Raipur, with what to check when you visit.",
     date: "2026-12-14",
     updated: "2026-12-22",
     minutes: 3,
@@ -2021,24 +2021,24 @@ export const articles: Article[] = [
       "recliner showroom Chennai",
       "recliner showroom Indore",
     ],
-    quick: "Little Nap has twelve recliner showrooms in South, West and Central India: Bangalore, Hyderabad, Chennai, Coimbatore and Karur in the South; Mumbai, Pune, Ahmedabad and Vapi in the West; and Bhopal, Indore and Raipur in the Centre. The Tamil Nadu showrooms are on +91 94432 12345, and the rest are on +91 88828 00600.",
+    quick: "Little Nap has recliner showrooms across South, West and Central India: Bangalore, Hyderabad, Chennai, Coimbatore, Puducherry and Karur in the South; Mumbai, Pune, Ahmedabad, Surat and Vapi in the West; and Bhopal, Indore and Raipur in the Centre. The Tamil Nadu showrooms are on +91 94432 12345, and the rest are on +91 88828 00600.",
     body: [
       {
         p: [
-          "Little Nap Recliners has 18 showrooms across India, and twelve of them are in the South, West and Centre. Its second factory is at Dewas in Madhya Pradesh.",
+          "Little Nap Recliners has 19 showrooms across India, and most of them are in the South, West and Centre. Its second factory is at Dewas in Madhya Pradesh.",
         ],
       },
       {
         h: "Recliner showrooms in South India",
         p: [
-          "Showrooms in Bangalore (Bengaluru), Hyderabad, Chennai, Coimbatore and Karur. For the Tamil Nadu showrooms in Chennai, Coimbatore and Karur, call +91 94432 12345. For Bangalore and Hyderabad, call +91 88828 00600.",
+          "Showrooms in Bangalore (Bengaluru), Hyderabad, Chennai, Coimbatore, Puducherry and Karur. For the Tamil Nadu showrooms in Chennai, Coimbatore and Karur, call +91 94432 12345. For Bangalore, Hyderabad and Puducherry, call +91 88828 00600.",
           "City guides: [Bangalore](/journal/recliner-showroom-bangalore) and [Chennai, Coimbatore and Karur](/journal/recliner-showrooms-tamil-nadu).",
         ],
       },
       {
         h: "Recliner showrooms in West India",
         p: [
-          "Mumbai and Pune in Maharashtra, and Ahmedabad and Vapi in Gujarat. All four are on +91 88828 00600.",
+          "Mumbai and Pune in Maharashtra, and Ahmedabad, Surat and Vapi in Gujarat. All five are on +91 88828 00600.",
         ],
       },
       {
@@ -2060,8 +2060,8 @@ export const articles: Article[] = [
     ],
     faq: [
       { q: "Is there a Little Nap showroom in Bangalore?", a: "Yes. Little Nap has a showroom in Bangalore (Bengaluru), on +91 88828 00600." },
-      { q: "Which South Indian cities have Little Nap showrooms?", a: "Bangalore, Hyderabad, Chennai, Coimbatore and Karur." },
-      { q: "Are there Little Nap showrooms in Mumbai and Pune?", a: "Yes, and in Ahmedabad and Vapi in Gujarat." },
+      { q: "Which South Indian cities have Little Nap showrooms?", a: "Bangalore, Hyderabad, Chennai, Coimbatore, Puducherry and Karur." },
+      { q: "Are there Little Nap showrooms in Mumbai and Pune?", a: "Yes, and in Ahmedabad, Surat and Vapi in Gujarat." },
       { q: "Where is Little Nap's factory in Central India?", a: "In Dewas, Madhya Pradesh, near the Indore, Bhopal and Raipur showrooms." },
       { q: "Is there a Little Nap recliner showroom in Hyderabad?", a: "Yes. Call +91 88828 00600." },
       { q: "Which number should I call for the Chennai showroom?", a: "+91 94432 12345, which covers Chennai, Coimbatore and Karur." },
@@ -2722,7 +2722,7 @@ export const articles: Article[] = [
         q: "How long does a Little Nap recliner take to make?",
         a: "Most models take at least 15 days. The Versatil and Grande take 21 days, and some models take 45.",
       },
-      { q: "Where can I sit in these chairs?", a: "At any of Little Nap's 18 showrooms, or on a video call with the team if you can't visit." },
+      { q: "Where can I sit in these chairs?", a: "At any of Little Nap's 19 showrooms, or on a video call with the team if you can't visit." },
     ],
     sources: [
       { label: "Little Nap living room recliners", href: "https://www.littlenap.in/living-room-recliners" },
@@ -2854,7 +2854,7 @@ export const articles: Article[] = [
       {
         h: "Try it before you buy",
         p: [
-          "Little Nap has 18 showrooms across India, and if you can't visit, the team can show you the sofas on a video call.",
+          "Little Nap has 19 showrooms across India, and if you can't visit, the team can show you the sofas on a video call.",
         ],
         steps: [
           "Sit in it for five minutes, not thirty seconds.",
@@ -3341,6 +3341,7 @@ export const articles: Article[] = [
       {
         p: [
           "Little Nap Recliners has three showrooms in Tamil Nadu: Chennai, Coimbatore and Karur. All three share one number, +91 94432 12345, which is different from the number used by Little Nap's showrooms in the rest of India. The [showrooms page](/showrooms) has a Directions link for each one.",
+          "Little Nap also has a showroom in Puducherry, on 100 Feet Road in Mudaliarpet, on +91 88828 00600.",
         ],
       },
       {
@@ -3592,8 +3593,8 @@ export const articles: Article[] = [
   },
   {
     slug: "recliner-showrooms-ahmedabad-vapi-gujarat",
-    title: "Recliner showrooms in Ahmedabad and Vapi: Little Nap in Gujarat",
-    description: "Where to try Little Nap recliners in Gujarat: the Ahmedabad and Vapi showrooms, what to sit in, which cover suits Gujarat's hot summers, what to measure and how ordering works.",
+    title: "Recliner showrooms in Ahmedabad, Surat and Vapi: Little Nap in Gujarat",
+    description: "Where to try Little Nap recliners in Gujarat: the Ahmedabad, Surat and Vapi showrooms, what to sit in, which cover suits Gujarat's hot summers, what to measure and how ordering works.",
     date: "2026-11-08",
     updated: "2026-12-22",
     minutes: 3,
@@ -3601,24 +3602,26 @@ export const articles: Article[] = [
     keywords: [
       "recliner showroom Ahmedabad",
       "recliner showroom Vapi",
+      "recliner showroom Surat",
       "recliner shop Ahmedabad",
       "recliners in Gujarat",
       "recliner sofa Ahmedabad",
     ],
-    quick: "Little Nap Recliners has two showrooms in Gujarat, in Ahmedabad and Vapi, both on +91 88828 00600, with directions on our showrooms page. In Gujarat's long, hot summers, compare fabric and leatherette side by side, and try a manual and a motorised chair before you decide.",
+    quick: "Little Nap Recliners has three showrooms in Gujarat, in Ahmedabad, Surat and Vapi, all on +91 88828 00600, with directions on our showrooms page. In Gujarat's long, hot summers, compare fabric and leatherette side by side, and try a manual and a motorised chair before you decide.",
     body: [
       {
         p: [
-          "People in Ahmedabad often look for a recliner showroom before they buy, and it makes sense. A recliner is something you sit in every evening for ten years or more, so it needs to fit your back, your legs and your room. Little Nap Recliners has two showrooms in Gujarat where you can try that for yourself: one in Ahmedabad and one in Vapi. Both are on +91 88828 00600, and the showrooms page has a Directions link for each.",
-          "Vapi is in the south of the state, so it is also the nearer showroom for families in Valsad, Daman and Silvassa.",
+          "People in Ahmedabad often look for a recliner showroom before they buy, and it makes sense. A recliner is something you sit in every evening for ten years or more, so it needs to fit your back, your legs and your room. Little Nap Recliners has three showrooms in Gujarat where you can try that for yourself: in Ahmedabad, Surat and Vapi. All three are on +91 88828 00600, and the showrooms page has a Directions link for each.",
+          "Surat has its own showroom on Sachin Road, closed on Sundays. Vapi is further south, so it is the nearer showroom for families in Valsad, Daman and Silvassa.",
         ],
       },
       {
-        h: "Recliner showrooms in Ahmedabad and Vapi",
+        h: "Recliner showrooms in Ahmedabad, Surat and Vapi",
         table: {
           head: ["City", "Phone", "Directions"],
           rows: [
             ["Ahmedabad", "+91 88828 00600", "On the showrooms page"],
+            ["Surat", "+91 88828 00600", "On the showrooms page"],
             ["Vapi", "+91 88828 00600", "On the showrooms page"],
           ],
         },
@@ -3702,6 +3705,7 @@ export const articles: Article[] = [
         a: "Yes. Call +91 88828 00600, or use the Directions link on the showrooms page of this site.",
       },
       { q: "Is there a Little Nap showroom in Vapi?", a: "Yes, on the same number, +91 88828 00600." },
+      { q: "Is there a Little Nap showroom in Surat?", a: "Yes. It is on Sachin Road, open 10 AM to 8 PM and closed on Sundays. Call +91 88828 00600." },
       {
         q: "Which recliner cover is best for Ahmedabad's heat?",
         a: "Fabric stays cooler for long hours. Leatherette is easier to clean but can feel warm. Compare both at the showroom.",
@@ -3844,7 +3848,7 @@ export const articles: Article[] = [
       },
       {
         q: "Should I try a recliner before buying?",
-        a: "Yes. Comfort is personal. Little Nap has 18 showrooms and can also show chairs on a video call.",
+        a: "Yes. Comfort is personal. Little Nap has 19 showrooms and can also show chairs on a video call.",
       },
     ],
     sources: [
@@ -4479,7 +4483,7 @@ export const articles: Article[] = [
     quick: "The recliner chair market in India was worth about ₹3,850 crore (USD 416.8 million) in 2025 and is forecast to reach about ₹5,620 crore (USD 608.0 million) by 2034, growing at around 4% a year, according to IMARC Group. It sits inside a much larger Indian furniture market of about ₹2,70,600 crore (USD 29.27 billion). Demand is driven by rising incomes, city living, a focus on comfort and health, home makeovers and working from home, and comes mainly from living rooms, home theatres and cinemas.",
     keywords: ["recliner market in India", "recliner market India 2026", "recliner market size India", "recliner industry in India", "recliner demand in India", "recliner sofa market India", "recliner chair market India"],
     body: [
-      { p: ["In July 2011 I started Little Nap with a ₹5 lakh loan, a 600 sq. ft. display area in New Delhi and a team of three. Today Little Nap makes recliners in two factories, sells them through 18 showrooms and has seats in more than 1,300 cinema screens. Over those years the recliner has been steadily becoming a regular part of the Indian living room.", "This guide puts the published market numbers next to what we see as a maker: how big the recliner market in India is, how fast it is growing, what is driving demand, who is buying and what they look for in 2026."] },
+      { p: ["In July 2011 I started Little Nap with a ₹5 lakh loan, a 600 sq. ft. display area in New Delhi and a team of three. Today Little Nap makes recliners in two factories, sells them through 19 showrooms and has seats in more than 1,300 cinema screens. Over those years the recliner has been steadily becoming a regular part of the Indian living room.", "This guide puts the published market numbers next to what we see as a maker: how big the recliner market in India is, how fast it is growing, what is driving demand, who is buying and what they look for in 2026."] },
       { h: "How big is the recliner market in India?", p: ["Market research firms size the recliner market differently, because some count only recliner chairs and others include recliner sofas, loungers and cinema seating. Treat every figure as an estimate. The two most useful starting points are below."], table: {"head": ["Measure", "Figure", "Source"], "rows": [["India recliner chair market, 2025", "about ₹3,850 crore (USD 416.8 million)", "IMARC Group"], ["Forecast for 2034", "about ₹5,620 crore (USD 608.0 million)", "IMARC Group"], ["Growth rate, 2026 to 2034", "4.07% a year (CAGR)", "IMARC Group"], ["India furniture market, 2025", "about ₹2,70,600 crore (USD 29.27 billion)", "Mordor Intelligence"], ["India furniture market, 2031 forecast", "about ₹4,20,900 crore (USD 45.52 billion)", "Mordor Intelligence"], ["Furniture growth rate, 2026 to 2031", "7.63% a year (CAGR)", "Mordor Intelligence"]], "caption": "Each firm's figures, read in December 2026, converted at ₹92.46 to the US dollar (22 Dec 2026) and rounded."} },
       { p: ["Put simply, recliners are still a small part of Indian furniture, a little over 1% of the whole market by these numbers. That is why the growth matters: there is a long way to go before a recliner is as common in Indian homes as a sofa."] },
       { h: "What is driving recliner demand in India", list: ["**Rising incomes.** More households can spend on comfort, not only on the basic sofa set.", "**City living.** Flats in growing cities need furniture that does more in less space, and a single recliner or a recliner sofa often replaces an armchair.", "**Comfort and health.** Buyers increasingly ask for back and leg support, a headrest they can adjust and a chair that helps an older parent get up.", "**Home makeovers.** When families redo a living room or build a home theatre, recliners are now part of the plan from the start.", "**Working from home.** People spend more hours at home and want one seat that is comfortable for long stretches."] },
@@ -4489,7 +4493,7 @@ export const articles: Article[] = [
       { h: "What buyers look for in 2026", list: ["**Motorised over manual.** A motorised chair stops at any angle and brings you upright on a button. Manual chairs remain popular for their lower price and because they need no power.", "**A headrest that moves on its own.** Useful for watching TV lying back.", "**Made to measure.** Seat width, arm height and how firm the seat is, rather than one size for everyone.", "**Covers for Indian weather.** Fabric for heat, leatherette for easy cleaning, full leather for a richer look.", "**After-sales service.** A clear warranty and someone who comes home to fix it."] },
       { h: "Recliner price bands in India", p: ["Prices vary widely with the brand, the cover, the number of motors and the number of reclining seats. As one reference point, Little Nap's single seater recliners were listed on littlenap.in in December 2026 from ₹21,000 to ₹52,700. Recliner sofas cost more, because each reclining seat has its own mechanism, and a motor adds to the price. Our guide to what decides the price of a recliner explains where the money goes."] },
       { h: "Made in India", p: ["Little Nap makes its recliners in its own factories at IMT Manesar in Haryana and Dewas in Madhya Pradesh, which together can make about 5,000 recliners a month. In 2026 Little Nap Recliners got BIS certification under IS 302 (Part 1):2024 for its motorised recliners. Little Nap is also the exclusive partner in India for La-Z-Boy, the American recliner brand."] },
-      { h: "Where Little Nap sells across India", table: {"head": ["Region", "Showrooms"], "rows": [["North", "Kirti Nagar and Ghitorni (New Delhi), Panipat, Agra, Ludhiana, Jaipur"], ["West", "Mumbai, Pune, Ahmedabad, Vapi"], ["South", "Bangalore, Hyderabad, Chennai, Coimbatore, Karur"], ["Central", "Indore, Bhopal, Raipur"]]} },
+      { h: "Where Little Nap sells across India", table: {"head": ["Region", "Showrooms"], "rows": [["North", "Kirti Nagar and Ghitorni (New Delhi), Panipat, Agra, Ludhiana, Jaipur"], ["West", "Mumbai, Pune, Ahmedabad, Surat, Vapi"], ["South", "Bangalore, Hyderabad, Chennai, Coimbatore, Puducherry, Karur"], ["Central", "Indore, Bhopal, Raipur"]]} },
       { h: "Challenges for the recliner market", list: ["**Space.** A recliner needs room to open, about 69 inches of length fully reclined, which is hard in small flats.", "**Power.** Motorised recliners need a socket for each motorised seat and protection from voltage spikes.", "**Trying before buying.** Comfort is personal, so many buyers still want to sit in a chair before they pay for it.", "**Price.** For many families a good recliner is still a considered purchase."] },
       { h: "Outlook to 2030 and beyond", p: ["IMARC Group expects the recliner chair market in India to grow at about 4% a year to 2034, while Mordor Intelligence expects the wider furniture market to grow at about 7.6% a year to 2031. In our view the next stage of growth will come from smaller cities, from home theatres and from families buying for older parents, and it will go to makers who let people try the chair, build it to their size and look after it once it is home."] },
     ],
@@ -4760,7 +4764,7 @@ export const articles: Article[] = [
       { h: "Measure before you browse", list: ["**Length with the chair open**: about 69 inches for a Little Nap recliner", "**Space behind it**: about 6 inches for a standard recliner", "**Door width**: at least 24 inches; the chair comes in two parts", "**Stairs and corridor turns**, for a recliner sofa", "**The nearest 5-amp socket**, for a motorised chair"] },
       { p: ["[Recliner size and dimensions](/journal/recliner-size-and-dimensions) has the numbers for every type."] },
       { h: "What the product page should tell you", table: {"head": ["Check", "Why it matters"], "rows": [["Manual or motorised", "Motorised chairs need power and cost more, but bring you upright on a button"], ["Cover", "Fabric, leatherette or leather changes feel, care and price"], ["Frame and mechanism", "Decide how the chair holds up after five years"], ["Seat width and arm height", "Decide whether it fits your body"], ["Warranty, part by part", "Mechanism, motor and accessories often differ"], ["Making and delivery time", "Made-to-order chairs take weeks, not days"], ["Service", "Who comes, and how fast"]]} },
-      { h: "Judging comfort without sitting in it", p: ["Photos show colour and shape; they don't show seat depth or firmness. If you can, sit in the same model at a showroom, even if you then order online. Little Nap has 18 showrooms, listed on our [showrooms page](/showrooms), and if you can't visit, the team can show you chairs on a video call. Ask them to recline the chair fully on camera and show the footrest and the mechanism underneath.", "If the chair is made to order, you can also change the fit: seat width of 22, 23 or 24 inches, arm height from 4 to 7 inches and a harder or softer seat. [Made-to-order recliners](/journal/made-to-order-recliners) explains each choice."] },
+      { h: "Judging comfort without sitting in it", p: ["Photos show colour and shape; they don't show seat depth or firmness. If you can, sit in the same model at a showroom, even if you then order online. Little Nap has 19 showrooms, listed on our [showrooms page](/showrooms), and if you can't visit, the team can show you chairs on a video call. Ask them to recline the chair fully on camera and show the footrest and the mechanism underneath.", "If the chair is made to order, you can also change the fit: seat width of 22, 23 or 24 inches, arm height from 4 to 7 inches and a harder or softer seat. [Made-to-order recliners](/journal/made-to-order-recliners) explains each choice."] },
       { h: "Compare prices on the same terms", p: ["Two recliners at very different prices are often different products: one motor or two, leatherette or leather, all seats reclining or only some. Compare the same number of reclining seats, the same cover, the same motors and the same warranty. Prices on littlenap.in change with offers, so check the current price for the exact cover and motor you want. More in [what decides the price of a recliner](/journal/what-decides-the-price-of-a-recliner)."] },
       { h: "Warranty and service questions", steps: ["How long is the warranty on the mechanism, the motor and accessories, separately?", "Is damage from power spikes covered? (At Little Nap, it isn't, so use a surge protector.)", "Is service done at home, and how fast? (Little Nap says on-site within 7 working days.)", "Who installs the chair, and is assembly included?"] },
       { h: "After you order", p: ["Most Little Nap models take at least 15 days to make; the Grande and Versatil take 21 and some take 45. The chair arrives in two parts, the backrest and the seat, which lock together at home with a click. Check both sides have locked before anyone sits down. [Recliner delivery and installation](/journal/recliner-delivery-and-installation) walks through the day.", "On Little Nap living room and home theatre recliners the warranty is 3 years on the mechanism, 2 years on the motor and 1 year on accessories. Keep the invoice somewhere you can find it."] },

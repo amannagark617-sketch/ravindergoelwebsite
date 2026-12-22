@@ -26,7 +26,7 @@ export default function Journey() {
           <li>He failed several MBA entrance exams, started over, and earned a management degree in Mumbai in 2002.</li>
           <li>In July 2011 he started Little Nap with a ₹5 lakh credit card loan, a 600 sq. ft. display area and a team of three.</li>
           <li>In April 2020, during the lockdown, Little Nap became La-Z-Boy&apos;s exclusive partner in India.</li>
-          <li>Today it is a self-funded group of 470+ people with 2 factories and 18 showrooms.</li>
+          <li>Today it is a self-funded group of 470+ people with 2 factories and 19 showrooms.</li>
         </ol>
       </section>
       <FilmJourney images={images} />

@@ -3,12 +3,12 @@ import Link from "next/link";
 import { pageMeta } from "@/lib/seo";
 import PageIntro from "@/components/PageIntro";
 import ShowroomFinder from "@/components/ShowroomFinder";
-import { showrooms } from "@/content";
+import { showrooms, SHOWROOM_COUNT } from "@/content";
 
 export const metadata: Metadata = pageMeta("/showrooms", {
-  title: "Little Nap Recliners Showrooms in India: 18 Cities",
+  title: "Little Nap Recliners Showrooms in India: 19 Cities",
   description:
-    "Find a Little Nap Recliners showroom near you, in New Delhi, Mumbai, Bangalore, Chennai, Hyderabad, Pune, Ahmedabad, Jaipur, Coimbatore and more. Directions and phone numbers for all 18.",
+    "Find a Little Nap Recliners showroom near you, in New Delhi, Mumbai, Bangalore, Chennai, Hyderabad, Pune, Ahmedabad, Jaipur, Coimbatore and more. Addresses, opening hours, directions and phone numbers for all 19.",
 });
 
 const SITE = "https://www.ravindergoel.com";
@@ -26,7 +26,7 @@ const ld = {
     item: {
       "@type": "FurnitureStore",
       name: `Little Nap Recliners, ${s.city}`,
-      address: { "@type": "PostalAddress", addressLocality: s.city, addressRegion: s.state, addressCountry: "IN" },
+      address: { "@type": "PostalAddress", ...(s.address ? { streetAddress: s.address } : {}), addressLocality: s.city, addressRegion: s.state, addressCountry: "IN" },
       telephone: s.phone.replace(/\s/g, ""),
       hasMap: s.map,
       image: s.img,
@@ -45,7 +45,7 @@ export default function Showrooms() {
       <section className="prose-block showroom-guide">
         <h2>Visiting a Little Nap showroom</h2>
         <p>
-          Little Nap Recliners has {showrooms.length} showrooms across India, and two factories, in IMT Manesar in Haryana and in Dewas in Madhya Pradesh. A recliner is
+          Little Nap Recliners has {SHOWROOM_COUNT} showrooms across India, and two factories, in IMT Manesar in Haryana and in Dewas in Madhya Pradesh. A recliner is
           easiest to choose in person: sit in it, recline it fully, and check that your feet reach the floor and your head rests on the headrest.
         </p>
         <p>
@@ -68,7 +68,7 @@ export default function Showrooms() {
               <ul>
                 {list.map((s) => (
                   <li key={s.city}>
-                    <b>Little Nap Recliners, {cityName(s.city)}</b>, {s.state}. Phone {s.phone}.{" "}
+                    <b>Little Nap Recliners, {cityName(s.city)}</b>, {s.address ? s.address : s.state}.{s.hours ? ` Open ${s.hours}${s.weekOff ? `, closed on ${s.weekOff}` : ", all week"}.` : ""} Phone {s.phone}.{" "}
                     <a href={s.map} target="_blank" rel="noopener noreferrer">
                       Directions
                     </a>

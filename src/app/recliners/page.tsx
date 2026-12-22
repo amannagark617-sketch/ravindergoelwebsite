@@ -35,12 +35,12 @@ const range: [string, string, string][] = [
 ];
 
 const faq: [string, string][] = [
-  ["What is Little Nap?", "Little Nap Recliners, from Little Nap Designs Pvt. Ltd., is an Indian recliner company founded by Ravinder Goel in July 2011. It runs 2 factories, in IMT Manesar (Haryana) and Dewas (Madhya Pradesh), and 18 showrooms across India."],
+  ["What is Little Nap?", "Little Nap Recliners, from Little Nap Designs Pvt. Ltd., is an Indian recliner company founded by Ravinder Goel in July 2011. It runs 2 factories, in IMT Manesar (Haryana) and Dewas (Madhya Pradesh), and 19 showrooms across India."],
   ["Who makes Little Nap recliners?", "Little Nap makes its recliners in its own factories in IMT Manesar and Dewas, with a monthly capacity of 5,000 recliners. Each seat goes through a 67-point quality inspection."],
   ["Does Little Nap make motorized recliners?", "Yes. In 2026 Little Nap Recliners achieved BIS certification under IS 302 (Part 1):2024 for motorized recliners."],
   ["Is Little Nap the La-Z-Boy partner in India?", "Yes. In April 2020 La-Z-Boy, the American recliner brand founded in 1927, made Little Nap its exclusive partner in India."],
   ["Does Little Nap make cinema and home theatre recliners?", "Yes. Little Nap seats are in more than 1,300 cinema screens, and the company also makes recliners for home theatres, hospitals, clubhouses and luxury buses."],
-  ["Where can I see a Little Nap recliner?", "Little Nap has 18 exclusive showrooms across North, West, South and Central India. The showrooms page lists each city."],
+  ["Where can I see a Little Nap recliner?", "Little Nap has 19 exclusive showrooms across North, West, South and Central India. The showrooms page lists each city."],
   ["Who is the founder of Little Nap?", "Ravinder Goel, known as RG, is the Founder and CEO of Little Nap Recliners."],
 ];
 
@@ -62,7 +62,7 @@ export default function Recliners() {
         <p>
           Little Nap Recliners is one of India&apos;s recliner manufacturers. Founder and CEO Ravinder Goel started it in July 2011
           with a ₹5 lakh credit card loan and a 600 sq. ft. display area. Today it is a self-funded group of 470+ people, with 2
-          factories, 18 exclusive showrooms and a monthly capacity of 5,000 recliners.
+          factories, 19 exclusive showrooms and a monthly capacity of 5,000 recliners.
         </p>
         <p>
           Its recliners combine German engineering, Indian craftsmanship and global design, and every seat passes a 67-point

@@ -6,7 +6,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { webglOk } from "@/lib/chair";
 
-// The vision, flown as a journey: Little Nap's home in Manesar, an Indian legacy across 18 showrooms, then the world.
+// The vision, flown as a journey: Little Nap's home in Manesar, an Indian legacy across 19 showrooms, then the world.
 const BEATS = [
   { line: "To redefine the future of comfort", ring: "Little Nap" },
   { line: "and create an Indian legacy", ring: "India" },
@@ -19,11 +19,12 @@ const SHOWROOMS: Pt[] = [
   [27.18, 78.01], [23.03, 72.58], [12.97, 77.59], [23.26, 77.41], [13.08, 80.27], [11.02, 76.96],
   [28.48, 77.13], [17.38, 78.48], [22.72, 75.86], [26.91, 75.79], [10.96, 78.08], [28.65, 77.15],
   [30.9, 75.86], [19.08, 72.88], [29.39, 76.97], [18.52, 73.86], [21.25, 81.63], [20.37, 72.91],
+  [21.17, 72.83], [11.94, 79.81],
 ];
 
 const LABELS = [
   { text: "Manesar, Haryana", at: MANESAR, from: 0.12, to: 0.34 },
-  { text: "18 showrooms", at: [20.5, 79] as Pt, from: 0.36, to: 0.66 },
+  { text: "19 showrooms", at: [20.5, 79] as Pt, from: 0.36, to: 0.66 },
   { text: "Little Nap, to the world", at: [35, 20] as Pt, from: 0.74, to: 1.1 },
 ];
 

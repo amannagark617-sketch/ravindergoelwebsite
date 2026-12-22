@@ -88,7 +88,7 @@ const jsonLd = {
       name: "Little Nap Recliners",
       legalName: "Little Nap Designs Pvt. Ltd.",
       alternateName: "Little Nap",
-      description: "Indian recliner manufacturer with two factories, 18 showrooms and recliners in more than 1,300 cinema screens. Exclusive La-Z-Boy partner in India.",
+      description: "Indian recliner manufacturer with two factories, 19 showrooms and recliners in more than 1,300 cinema screens. Exclusive La-Z-Boy partner in India.",
       url: "https://www.littlenap.in",
       foundingDate: "2011",
       founder: { "@id": `${SITE_URL}/#person` },

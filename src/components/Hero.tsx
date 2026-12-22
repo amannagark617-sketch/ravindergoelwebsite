@@ -4,7 +4,7 @@ import { LINKEDIN, person } from "@/content";
 const facts = [
   { n: "2011", l: "Founded" },
   { n: "2", l: "Factories" },
-  { n: "18", l: "Showrooms" },
+  { n: "19", l: "Showrooms" },
   { n: "1,300+", l: "Cinema screens" },
   { n: "La-Z-Boy", l: "Exclusive partner in India" },
   { n: "AFMT", l: "Vice President, North India Chapter" },

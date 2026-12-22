@@ -11,7 +11,7 @@ export const COORDS: Record<string, [number, number]> = {
   Chennai: [80.27, 13.08], Coimbatore: [76.96, 11.02], Ghitorni: [77.13, 28.48], Hyderabad: [78.48, 17.38],
   Indore: [75.86, 22.72], Jaipur: [75.79, 26.91], Karur: [78.08, 10.96], "Kirti Nagar": [77.15, 28.65],
   Ludhiana: [75.86, 30.9], Mumbai: [72.88, 19.08], Panipat: [76.97, 29.39], Pune: [73.86, 18.52],
-  Raipur: [81.63, 21.25], Vapi: [72.91, 20.37],
+  Raipur: [81.63, 21.25], Vapi: [72.91, 20.37], Surat: [72.83, 21.17], Puducherry: [79.81, 11.94],
 };
 
 export type Factory = { id: string; name: string; lonlat: [number, number]; href: string };

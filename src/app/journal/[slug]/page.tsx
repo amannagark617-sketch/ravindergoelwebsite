@@ -196,7 +196,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             <aside className="article-cta">
               <h2>Try it before you buy</h2>
               <p>
-                Little Nap Recliners has 18 showrooms across India. <Link href="/showrooms">Find the one nearest you</Link>, or call{" "}
+                Little Nap Recliners has 19 showrooms across India. <Link href="/showrooms">Find the one nearest you</Link>, or call{" "}
                 <a href="tel:+918882800600">+91 88828 00600</a>. If you can&apos;t visit, the team can show you recliners on a video call.
               </p>
             </aside>
@@ -205,7 +205,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         <aside className="article-author">
           <b>About the author</b>
           <p>
-            <Link href="/journey">Ravinder Goel</Link> is the Founder and CEO of Little Nap Recliners, which he started in New Delhi in July 2011 with ₹5 lakh and a team of three. Today it makes recliners in two factories, sells them through 18 showrooms and seats more than 1,300 cinema screens. He is also Vice President of the North India Chapter of AFMT, the Association of Furniture Manufacturers &amp; Traders (India).
+            <Link href="/journey">Ravinder Goel</Link> is the Founder and CEO of Little Nap Recliners, which he started in New Delhi in July 2011 with ₹5 lakh and a team of three. Today it makes recliners in two factories, sells them through 19 showrooms and seats more than 1,300 cinema screens. He is also Vice President of the North India Chapter of AFMT, the Association of Furniture Manufacturers &amp; Traders (India).
           </p>
         </aside>
         {a.faq?.length ? (

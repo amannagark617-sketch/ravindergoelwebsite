@@ -2482,6 +2482,8 @@ body::before {
 .sf-body { padding: 1.1rem 1.25rem 1.4rem; display: flex; flex-direction: column; gap: 0.35rem; flex: 1; }
 .sf-body h3 { font-family: var(--display); font-weight: 700; font-size: 1.5rem; letter-spacing: -0.03em; }
 .sf-body p { color: var(--slate); font-size: 1rem; }
+.sf-body .sf-addr, .sf-side .sf-addr { font-size: 0.9rem; line-height: 1.45; margin-top: 0.35rem; }
+.sf-body .sf-hours, .sf-side .sf-hours { font-size: 0.85rem; margin-top: 0.25rem; }
 .sf-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: auto; padding-top: 0.9rem; }
 .sf-actions .btn { font-size: 0.9rem; padding: 0.75rem 1rem; }
 .sf-empty { color: var(--slate); padding: 2rem 0; }

@@ -15,7 +15,7 @@ const facts: [string, string][] = [
   ["Founded", "July 2011, with a ₹5 lakh credit card loan and a team of three"],
   ["Headquarters", "New Delhi, India"],
   ["Factories", "2 — IMT Manesar (Haryana) and Dewas (Madhya Pradesh)"],
-  ["Showrooms", "18, across North, West, South and Central India"],
+  ["Showrooms", "19, across North, West, South and Central India"],
   ["Team", "470+ people"],
   ["Cinema", "Recliners in 1,300+ cinema screens"],
   ["La-Z-Boy", "Exclusive partner in India since April 2020"],
@@ -27,7 +27,7 @@ const faq: [string, string][] = [
   ["Who is Ravinder Goel?", "Ravinder Goel is the founder and CEO of Little Nap Recliners, an Indian recliner manufacturer. He is also Vice President of the North India Chapter of AFMT, the Association of Furniture Manufacturers & Traders (INDIA)."],
   ["Why is he called RG?", "Colleagues and partners at Little Nap call him RG, from his initials."],
   ["When and how did he start Little Nap?", "In July 2011, with a ₹5 lakh credit card loan, a 600 sq. ft. display area and a team of three."],
-  ["How big is Little Nap today?", "Two factories, in IMT Manesar (Haryana) and Dewas (Madhya Pradesh), 18 showrooms across India, a team of more than 470 people, and recliners in more than 1,300 cinema screens."],
+  ["How big is Little Nap today?", "Two factories, in IMT Manesar (Haryana) and Dewas (Madhya Pradesh), 19 showrooms across India, a team of more than 470 people, and recliners in more than 1,300 cinema screens."],
   ["What is Little Nap's link with La-Z-Boy?", "In April 2020, La-Z-Boy, the American recliner brand founded in 1927, made Little Nap its exclusive partner in India."],
   ["What does Little Nap believe about comfort?", "Ravinder Goel believes comfort is not a luxury but a fundamental human experience, and Little Nap's vision is to redefine comfort as an experience."],
 ];
@@ -62,7 +62,7 @@ export default function Press() {
             card loan, a 600 sq. ft. display area and a team of three.
           </p>
           <p>
-            Today Little Nap runs two factories, in IMT Manesar and Dewas, 18 showrooms across
+            Today Little Nap runs two factories, in IMT Manesar and Dewas, 19 showrooms across
             India and a team of more than 470 people, and its recliners seat audiences in more
             than 1,300 cinema screens. In April 2020, La-Z-Boy, the American recliner brand
             founded in 1927, made Little Nap its exclusive partner in India, citing the

@@ -5,11 +5,11 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 const PEOPLE = 470;
-const ROOMS = 18;
+const ROOMS = 19;
 const stages = [
   { at: 0, year: "2011", text: "₹5 lakh, a 600 sq. ft. display area and a team of three." },
   { at: 0.38, year: "2022", text: "12 showrooms and 75,000 sq. ft. of production units." },
-  { at: 0.78, year: "2026", text: "2 factories, 18 showrooms and a team of 470+." },
+  { at: 0.78, year: "2026", text: "2 factories, 19 showrooms and a team of 470+." },
 ];
 
 const lerp = (a: number, b: number, t: number) => a + (b - a) * Math.min(Math.max(t, 0), 1);

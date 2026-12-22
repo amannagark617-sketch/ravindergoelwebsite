@@ -56,7 +56,7 @@ export const navGroups: NavGroup[] = [
     items: [
       { href: "/little-nap", label: "The Little Nap story", note: "From one chair to 1,300+ screens" },
       { href: "/recliners", label: "Recliners", note: "Motorized, home theatre and cinema recliners" },
-      { href: "/showrooms", label: "Showrooms", note: "18 showrooms and 2 factories" },
+      { href: "/showrooms", label: "Showrooms", note: "19 showrooms and 2 factories" },
       { href: "/la-z-boy", label: "La-Z-Boy", note: "The exclusive partnership in India" },
     ],
   },
@@ -107,7 +107,7 @@ export const origin = [
   " people, ",
   { n: 2 },
   " factories and ",
-  { n: 18 },
+  { n: 19 },
   " showrooms.",
 ];
 
@@ -249,7 +249,7 @@ export const chapters: Chapter[] = [
     title: "Fifteen years on.",
     img: "/images/journal/recliners-in-1300-cinema-screens.jpg",
     body:
-      "Little Nap now runs 2 factories and 18 showrooms with a team of 470+, and a monthly capacity of 5,000 recliners. Its seats are in 1,300+ cinema screens. In February 2026 the Indian Achievers Forum named him Entrepreneur of the Year.",
+      "Little Nap now runs 2 factories and 19 showrooms with a team of 470+, and a monthly capacity of 5,000 recliners. Its seats are in 1,300+ cinema screens. In February 2026 the Indian Achievers Forum named him Entrepreneur of the Year.",
   },
   {
     year: "Next",
@@ -620,7 +620,7 @@ export const littleNap = {
     " people, ",
     { n: 2 },
     " factories and ",
-    { n: 18 },
+    { n: 19 },
     " exclusive showrooms, with a monthly capacity of ",
     { n: 5000 },
     " recliners.",
@@ -639,7 +639,7 @@ export const littleNap = {
     {
       name: "Little Nap Designs Pvt. Ltd.",
       logo: "/logos/little-nap.png",
-      text: "The company he founded in July 2011, which makes Little Nap Recliners. It runs 2 manufacturing units at IMT Manesar, Haryana, and 18 exclusive showrooms.",
+      text: "The company he founded in July 2011, which makes Little Nap Recliners. It runs 2 manufacturing units at IMT Manesar, Haryana, and 19 exclusive showrooms.",
     },
     {
       name: "La-Z-Boy India",
@@ -719,7 +719,7 @@ export const recliner = [
   { year: "2018", title: "A purple ticket on national television.", text: "At the Franchise India Show on Times Now, Little Nap won the purple ticket." },
   { year: "2020", title: "A second name on the chair.", text: "During the lockdown, Little Nap signed its first contract with La-Z-Boy and became its exclusive partner in India." },
   { year: "2022", title: "Twelve showrooms.", text: "From a 600 sq. ft. showroom to 12 showrooms and 75,000 sq. ft. of production units." },
-  { year: "2026", title: "In 1,300+ cinema screens.", text: "2 factories, 18 showrooms, a team of 470+ and a monthly capacity of 5,000 recliners." },
+  { year: "2026", title: "In 1,300+ cinema screens.", text: "2 factories, 19 showrooms, a team of 470+ and a monthly capacity of 5,000 recliners." },
 ];
 
 /* ---------- Ravinder in his own words ----------
@@ -732,33 +732,37 @@ export const quotes: Record<string, Quote | undefined> = {};
 export const proof = [
   { n: "2011", l: "started with a ₹5 lakh credit card loan" },
   { n: "2", l: "factories" },
-  { n: "18", l: "showrooms" },
+  { n: "19", l: "showrooms" },
   { n: "470+", l: "people" },
 ];
 
 /* ---------- Showrooms (from the Little Nap store locator) ---------- */
 
-export type Showroom = { city: string; state: string; region: "North" | "West" | "South" | "Central"; phone: string; map: string; img: string };
+export type Showroom = { city: string; state: string; region: "North" | "West" | "South" | "Central"; phone: string; map: string; img: string; address?: string; hours?: string; weekOff?: string };
 const SR = "https://little-nap-website.savaapi.com/ssr/little/little-nap-website/assets/showrooms";
+/** Showrooms named in Little Nap's WhatsApp assistant list (Dec 2026). */
+export const SHOWROOM_COUNT = 19;
 export const showrooms: Showroom[] = [
-  { city: "Agra", state: "Uttar Pradesh", region: "North", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/pumK7cqwW7gA56Rs7", img: `${SR}/agra/1.webp?v=f0d71bb2` },
-  { city: "Ahmedabad", state: "Gujarat", region: "West", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/s4iqQH5hrSqzPgqx5", img: `${SR}/ahmedabad/1.webp?v=0ea4333d` },
-  { city: "Bangalore", state: "Karnataka", region: "South", phone: "+91 88828 00600", map: "https://g.page/little-nap-recliners-bangalore?share", img: `${SR}/bangalore/1.webp?v=c2570991` },
-  { city: "Bhopal", state: "Madhya Pradesh", region: "Central", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/gH2zc4DZ6sKjZYZeA", img: `${SR}/bhopal/1.webp?v=51e7b769` },
-  { city: "Chennai", state: "Tamil Nadu", region: "South", phone: "+91 94432 12345", map: "https://maps.app.goo.gl/KFgaJf1P5yg6HVSr9", img: `${SR}/chennai/1.webp?v=625a4bd6` },
-  { city: "Coimbatore", state: "Tamil Nadu", region: "South", phone: "+91 94432 12345", map: "https://maps.app.goo.gl/Dj1ecku5Li2t9tX77", img: `${SR}/coimbatore/1.webp?v=bd0f6a2c` },
-  { city: "Ghitorni", state: "New Delhi", region: "North", phone: "+91 88828 00600", map: "https://goo.gl/maps/aFTKbJWLDt1aatuPA", img: `${SR}/ghitorni/1.webp?v=0a362002` },
-  { city: "Hyderabad", state: "Telangana", region: "South", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/VvVUtCF6xf4raRVp6", img: `${SR}/hyderabad/1.webp?v=951fb81b` },
-  { city: "Indore", state: "Madhya Pradesh", region: "Central", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/3TxbHhsLBJs1RNJs5", img: `${SR}/indore/1.webp?v=b1805c65` },
-  { city: "Jaipur", state: "Rajasthan", region: "North", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/pqa1AnWjLS3BVb6T6", img: `${SR}/jaipur/1.webp?v=51d29844` },
+  { city: "Agra", state: "Uttar Pradesh", region: "North", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/pumK7cqwW7gA56Rs7", img: `${SR}/agra/1.webp?v=f0d71bb2`, address: "Unique Lites Furniture, Rishi Plaza, Agra Mathura Bypass Road, Khandari, Agra, Uttar Pradesh 282005", hours: "10:00 AM to 9:00 PM", weekOff: "Tuesday" },
+  { city: "Ahmedabad", state: "Gujarat", region: "West", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/s4iqQH5hrSqzPgqx5", img: `${SR}/ahmedabad/1.webp?v=0ea4333d`, address: "105 First Floor, Unicus Shyamal, Shyamal Crossroads, Ahmedabad, Gujarat 380015", hours: "11:00 AM to 8:00 PM" },
+  { city: "Bangalore", state: "Karnataka", region: "South", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/2WXrmXbEQgbs92Ee6", img: `${SR}/bangalore/1.webp?v=c2570991`, address: "Sony World Signal, Iyyapan Towers, 42/1, facing Intermediate Ring Road, signal Ejipura, Koramangala, Bengaluru, Karnataka 560047", hours: "10:30 AM to 9:00 PM" },
+  { city: "Bhopal", state: "Madhya Pradesh", region: "Central", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/wE59UoS7NqccUW6b6", img: `${SR}/bhopal/1.webp?v=51e7b769`, address: "Phase-2, Dmart Service Road, Plot No. 96, Narmadapuram Road, Vidhya Nagar, Bhopal, Madhya Pradesh 462026", hours: "11:00 AM to 8:00 PM" },
+  { city: "Chennai", state: "Tamil Nadu", region: "South", phone: "+91 94432 12345", map: "https://maps.app.goo.gl/KFgaJf1P5yg6HVSr9", img: `${SR}/chennai/1.webp?v=625a4bd6`, address: "1/4, Service Road West Mogappair, near Decathlon Sports, Nolambur, Chennai, Tamil Nadu 600058", hours: "10:00 AM to 8:00 PM" },
+  { city: "Coimbatore", state: "Tamil Nadu", region: "South", phone: "+91 94432 12345", map: "https://maps.app.goo.gl/Dj1ecku5Li2t9tX77", img: `${SR}/coimbatore/1.webp?v=bd0f6a2c`, address: "1/482, Avinashi Road, Near S.P. Apparels Ltd, Neelambur, Tamil Nadu 641062", hours: "10:00 AM to 9:00 PM" },
+  { city: "Ghitorni", state: "New Delhi", region: "North", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/AaGusGYyiYkzBpcz5", img: `${SR}/ghitorni/1.webp?v=0a362002`, address: "844, M.G road, Ghitorni (opposite metro pillar no 114), Ghitorni, New Delhi, Delhi 110030", hours: "11:00 AM to 8:30 PM" },
+  { city: "Hyderabad", state: "Telangana", region: "South", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/VvVUtCF6xf4raRVp6", img: `${SR}/hyderabad/1.webp?v=951fb81b`, address: "4th Floor, 12, Shivaji Maharaj Road, Ministers Colony, NBT Nagar, Banjara Hills, Hyderabad, Telangana 500028", hours: "11:00 AM to 8:00 PM", weekOff: "Sunday" },
+  { city: "Indore", state: "Madhya Pradesh", region: "Central", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/3TxbHhsLBJs1RNJs5", img: `${SR}/indore/1.webp?v=b1805c65`, address: "LG-1/2, Vidyapati Complex, Race Course Rd, New Palasia Extension, Indore, Madhya Pradesh 452001", hours: "11:00 AM to 8:00 PM", weekOff: "Sunday" },
+  { city: "Jaipur", state: "Rajasthan", region: "North", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/pqa1AnWjLS3BVb6T6", img: `${SR}/jaipur/1.webp?v=51d29844`, address: "1st Floor, Atalon Furniture Building, Surya Nagar, Near Ridhi Sidhi Circle, Gopalpura Bypass Road, Jaipur, Rajasthan 302019", hours: "11:00 AM to 8:00 PM" },
   { city: "Karur", state: "Tamil Nadu", region: "South", phone: "+91 94432 12345", map: "https://maps.app.goo.gl/HUJSnGz4jPcFFbvFA", img: `${SR}/karur/1.webp?v=5b966bdc` },
-  { city: "Kirti Nagar", state: "New Delhi", region: "North", phone: "+91 88828 00600", map: "https://goo.gl/maps/211idX4Ut2H7Qyec7", img: `${SR}/kirti-nagar/1.webp?v=567321d6` },
-  { city: "Ludhiana", state: "Punjab", region: "North", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/Rw249RKGwr2H7j8XA", img: `${SR}/ludhiana/1.webp?v=72265cf9` },
-  { city: "Mumbai", state: "Maharashtra", region: "West", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/p1u7RXnF3gqWhVpMA", img: `${SR}/mumbai/1.webp?v=c9901f5f` },
-  { city: "Panipat", state: "Haryana", region: "North", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/a4pagQjnBDDs1tTE6", img: `${SR}/panipat/1.webp?v=9f7200df` },
-  { city: "Pune", state: "Maharashtra", region: "West", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/54Pv9kdT2dzuxdMj6", img: `${SR}/pune/1.webp?v=198f3763` },
-  { city: "Raipur", state: "Chhattisgarh", region: "Central", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/dpXJU888sNZqVaD16", img: `${SR}/raipur/1.webp?v=5c6ec95c` },
-  { city: "Vapi", state: "Gujarat", region: "West", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/iTaWQZw1omvatDJD6", img: `${SR}/vapi/1.webp?v=412bc705` },
+  { city: "Kirti Nagar", state: "New Delhi", region: "North", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/WUTnaxUUL9fJMkRQ6", img: `${SR}/kirti-nagar/1.webp?v=567321d6`, address: "20 - 21, Mansarovar Garden, Furniture Block, Kirti Nagar, New Delhi, Delhi 110015", hours: "11:00 AM to 9:00 PM" },
+  { city: "Ludhiana", state: "Punjab", region: "North", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/65opQBXzDNGZ7twb6", img: `${SR}/ludhiana/1.webp?v=72265cf9`, address: "B-28/814, Punjab Mata Nagar, Pakhowal Road, Near Celebration Guest House, Ludhiana, Punjab 141013", hours: "11:00 AM to 8:00 PM" },
+  { city: "Mumbai", state: "Maharashtra", region: "West", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/C45i4JFST19szyWCA", img: `${SR}/mumbai/1.webp?v=c9901f5f`, address: "08, Raghuvanshi Mills, Senapati Bapat Marg, Lower Parel West, Mumbai, Maharashtra 400013", hours: "11:00 AM to 8:00 PM", weekOff: "Sunday" },
+  { city: "Panipat", state: "Haryana", region: "North", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/a4pagQjnBDDs1tTE6", img: `${SR}/panipat/1.webp?v=9f7200df`, address: "HIE Life Global Technologies, 182, Khasra #720, Adjacent Suvidha Bajaj Motorcycles, GT Road, Panipat, Haryana 132103", hours: "10:30 AM to 7:30 PM", weekOff: "Sunday" },
+  { city: "Puducherry", state: "Puducherry", region: "South", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/YMLA2iM2T748Hxy86", img: "/images/journal/recliner-showrooms-tamil-nadu.jpg", address: "149, 100 Feet Rd, Bharathidasan Nagar, Mudaliarpet, Puducherry 605004", hours: "10:00 AM to 8:00 PM", weekOff: "Sunday" },
+  { city: "Pune", state: "Maharashtra", region: "West", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/54Pv9kdT2dzuxdMj6", img: `${SR}/pune/1.webp?v=198f3763`, address: "CREATICITY MALL, Ishanya Mall Rd, Shastrinagar, Yerawada, Pune, Maharashtra 411006", hours: "11:00 AM to 8:00 PM" },
+  { city: "Raipur", state: "Chhattisgarh", region: "Central", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/dpXJU888sNZqVaD16", img: `${SR}/raipur/1.webp?v=5c6ec95c`, address: "Soha Homes, Block I - 14,15,16,17 Shriram Business Park, Vidhan Sabha Road, Opp. MGM Hospital, Raipur, Chhattisgarh 493111", hours: "11:00 AM to 8:30 PM" },
+  { city: "Surat", state: "Gujarat", region: "West", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/gwPw145wcoGDAoC56", img: "/images/journal/recliner-showrooms-ahmedabad-vapi-gujarat.jpg", address: "1st Floor, Shree Laxminarayan Industrial Society, Z 366 to 379, Sachin Road, Baroda Rayon Corporation, Pandesara, Udhana, Surat, Gujarat 394210", hours: "10:00 AM to 8:00 PM", weekOff: "Sunday" },
+  { city: "Vapi", state: "Gujarat", region: "West", phone: "+91 88828 00600", map: "https://maps.app.goo.gl/iHCTfWjzMWNA5qcG8", img: `${SR}/vapi/1.webp?v=412bc705`, address: "Plot No. 191, Vibrant Industrial Park, NH 48, Near Aum Auto, Phase 1, GIDC, Vapi, Gujarat 396191", hours: "10:00 AM to 8:00 PM" },
 ];
 
 /* ---------- AmbitionBox employee reviews (5-star, quoted as written) ---------- */
