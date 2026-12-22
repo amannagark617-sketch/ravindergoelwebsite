@@ -2008,7 +2008,7 @@ export const articles: Article[] = [
   {
     slug: "recliner-showrooms-south-west-central-india",
     title: "Recliner showrooms in South, West and Central India: Bangalore to Indore",
-    description: "Where to see Little Nap recliners in Bangalore, Chennai, Coimbatore, Hyderabad, Puducherry, Karur, Mumbai, Pune, Ahmedabad, Surat, Vapi, Bhopal, Indore and Raipur, with what to check when you visit.",
+    description: "Where to see Little Nap recliners in Bangalore, Chennai, Coimbatore, Hyderabad, Puducherry, Mumbai, Pune, Ahmedabad, Surat, Vapi, Bhopal, Indore and Raipur, with what to check when you visit.",
     date: "2026-12-14",
     updated: "2026-12-22",
     minutes: 3,
@@ -2021,18 +2021,18 @@ export const articles: Article[] = [
       "recliner showroom Chennai",
       "recliner showroom Indore",
     ],
-    quick: "Little Nap has recliner showrooms across South, West and Central India: Bangalore, Hyderabad, Chennai, Coimbatore, Puducherry and Karur in the South; Mumbai, Pune, Ahmedabad, Surat and Vapi in the West; and Bhopal, Indore and Raipur in the Centre. The Tamil Nadu showrooms are on +91 94432 12345, and the rest are on +91 88828 00600.",
+    quick: "Little Nap has recliner showrooms across South, West and Central India: Bangalore, Hyderabad, Chennai, Coimbatore and Puducherry in the South; Mumbai, Pune, Ahmedabad, Surat and Vapi in the West; and Bhopal, Indore and Raipur in the Centre. The Tamil Nadu showrooms are on +91 94432 12345, and the rest are on +91 88828 00600.",
     body: [
       {
         p: [
-          "Little Nap Recliners has 19 showrooms across India, and most of them are in the South, West and Centre. Its second factory is at Dewas in Madhya Pradesh.",
+          "Little Nap Recliners has 19 showrooms across India, and thirteen of them are in the South, West and Centre. Its second factory is at Dewas in Madhya Pradesh.",
         ],
       },
       {
         h: "Recliner showrooms in South India",
         p: [
-          "Showrooms in Bangalore (Bengaluru), Hyderabad, Chennai, Coimbatore, Puducherry and Karur. For the Tamil Nadu showrooms in Chennai, Coimbatore and Karur, call +91 94432 12345. For Bangalore, Hyderabad and Puducherry, call +91 88828 00600.",
-          "City guides: [Bangalore](/journal/recliner-showroom-bangalore) and [Chennai, Coimbatore and Karur](/journal/recliner-showrooms-tamil-nadu).",
+          "Showrooms in Bangalore (Bengaluru), Hyderabad, Chennai, Coimbatore and Puducherry. For the Tamil Nadu showrooms in Chennai and Coimbatore, call +91 94432 12345. For Bangalore, Hyderabad and Puducherry, call +91 88828 00600.",
+          "City guides: [Bangalore](/journal/recliner-showroom-bangalore) and [Chennai and Coimbatore](/journal/recliner-showrooms-tamil-nadu).",
         ],
       },
       {
@@ -2060,11 +2060,11 @@ export const articles: Article[] = [
     ],
     faq: [
       { q: "Is there a Little Nap showroom in Bangalore?", a: "Yes. Little Nap has a showroom in Bangalore (Bengaluru), on +91 88828 00600." },
-      { q: "Which South Indian cities have Little Nap showrooms?", a: "Bangalore, Hyderabad, Chennai, Coimbatore, Puducherry and Karur." },
+      { q: "Which South Indian cities have Little Nap showrooms?", a: "Bangalore, Hyderabad, Chennai, Coimbatore and Puducherry." },
       { q: "Are there Little Nap showrooms in Mumbai and Pune?", a: "Yes, and in Ahmedabad, Surat and Vapi in Gujarat." },
       { q: "Where is Little Nap's factory in Central India?", a: "In Dewas, Madhya Pradesh, near the Indore, Bhopal and Raipur showrooms." },
       { q: "Is there a Little Nap recliner showroom in Hyderabad?", a: "Yes. Call +91 88828 00600." },
-      { q: "Which number should I call for the Chennai showroom?", a: "+91 94432 12345, which covers Chennai, Coimbatore and Karur." },
+      { q: "Which number should I call for the Chennai showroom?", a: "+91 94432 12345, which covers Chennai and Coimbatore." },
     ],
     sources: [
       { label: "Little Nap Recliners", href: "https://www.littlenap.in" },
@@ -3286,7 +3286,7 @@ export const articles: Article[] = [
       {
         h: "Can't make it in person?",
         p: [
-          "Little Nap can show you recliners live on a video call. If you're elsewhere in the South, there are also showrooms in Hyderabad, Chennai, Coimbatore and Karur; see our [guide to showrooms in South, West and Central India](/journal/recliner-showrooms-south-west-central-india).",
+          "Little Nap can show you recliners live on a video call. If you're elsewhere in the South, there are also showrooms in Hyderabad, Chennai, Coimbatore and Puducherry; see our [guide to showrooms in South, West and Central India](/journal/recliner-showrooms-south-west-central-india).",
         ],
       },
     ],
@@ -3308,7 +3308,7 @@ export const articles: Article[] = [
         a: "Most Little Nap models take at least 15 days to make; some take 21 or 45 days. Ask for your model's time.",
       },
       { q: "Can I see recliners without visiting?", a: "Yes, Little Nap can show recliners on a video call." },
-      { q: "Which other cities in the South have Little Nap showrooms?", a: "Hyderabad, Chennai, Coimbatore and Karur." },
+      { q: "Which other cities in the South have Little Nap showrooms?", a: "Hyderabad, Chennai, Coimbatore and Puducherry." },
     ],
     sources: [
       { label: "Little Nap Recliners", href: "https://www.littlenap.in" },
@@ -3323,8 +3323,8 @@ export const articles: Article[] = [
   },
   {
     slug: "recliner-showrooms-tamil-nadu",
-    title: "Recliner showrooms in Chennai, Coimbatore and Karur: Little Nap in Tamil Nadu",
-    description: "Little Nap Recliners in Tamil Nadu: showrooms in Chennai, Coimbatore and Karur, the number to call, what to try, which cover suits the heat and humidity, and what to measure first.",
+    title: "Recliner showrooms in Chennai and Coimbatore: Little Nap in Tamil Nadu",
+    description: "Little Nap Recliners in Tamil Nadu: showrooms in Chennai and Coimbatore, the number to call, what to try, which cover suits the heat and humidity, and what to measure first.",
     date: "2026-12-21",
     updated: "2026-12-22",
     minutes: 3,
@@ -3332,20 +3332,19 @@ export const articles: Article[] = [
     keywords: [
       "recliner showroom Chennai",
       "recliner showroom Coimbatore",
-      "recliner showroom Karur",
       "recliners in Tamil Nadu",
       "recliner shop Chennai",
     ],
-    quick: "Little Nap has three showrooms in Tamil Nadu, in Chennai, Coimbatore and Karur, all on +91 94432 12345. For the heat and humidity, compare fabric and leatherette side by side, and keep the chair a few inches off damp walls at home.",
+    quick: "Little Nap has two showrooms in Tamil Nadu, in Chennai and Coimbatore, both on +91 94432 12345. For the heat and humidity, compare fabric and leatherette side by side, and keep the chair a few inches off damp walls at home.",
     body: [
       {
         p: [
-          "Little Nap Recliners has three showrooms in Tamil Nadu: Chennai, Coimbatore and Karur. All three share one number, +91 94432 12345, which is different from the number used by Little Nap's showrooms in the rest of India. The [showrooms page](/showrooms) has a Directions link for each one.",
+          "Little Nap Recliners has two showrooms in Tamil Nadu: Chennai and Coimbatore. Both share one number, +91 94432 12345, which is different from the number used by Little Nap's showrooms in the rest of India. The [showrooms page](/showrooms) has a Directions link for each one.",
           "Little Nap also has a showroom in Puducherry, on 100 Feet Road in Mudaliarpet, on +91 88828 00600.",
         ],
       },
       {
-        h: "Recliner showrooms in Chennai, Coimbatore and Karur",
+        h: "Recliner showrooms in Chennai and Coimbatore",
         p: [
           "What's on display changes, so call ahead if you want to sit in a particular model or see a particular colour.",
         ],
@@ -3354,7 +3353,6 @@ export const articles: Article[] = [
           rows: [
             ["Chennai", "+91 94432 12345", "On the [showrooms page](/showrooms)"],
             ["Coimbatore", "+91 94432 12345", "On the [showrooms page](/showrooms)"],
-            ["Karur", "+91 94432 12345", "On the [showrooms page](/showrooms)"],
           ],
         },
       },
@@ -3425,7 +3423,7 @@ export const articles: Article[] = [
       },
     ],
     faq: [
-      { q: "Where are Little Nap showrooms in Tamil Nadu?", a: "In Chennai, Coimbatore and Karur." },
+      { q: "Where are Little Nap showrooms in Tamil Nadu?", a: "In Chennai and Coimbatore. There is also a showroom in Puducherry." },
       { q: "What is the Little Nap phone number in Chennai?", a: "The Tamil Nadu showrooms share +91 94432 12345." },
       {
         q: "Which recliner cover is best for Chennai's heat?",
@@ -4442,7 +4440,7 @@ export const articles: Article[] = [
       {
         h: "Elsewhere in the South",
         p: [
-          "Little Nap also has showrooms in Bangalore, Chennai, Coimbatore and Karur. If you can't visit, the team can show you recliners live on a video call.",
+          "Little Nap also has showrooms in Bangalore, Chennai, Coimbatore and Puducherry. If you can't visit, the team can show you recliners live on a video call.",
         ],
       },
     ],
@@ -4458,7 +4456,7 @@ export const articles: Article[] = [
       },
       { q: "Can I order a custom size?", a: "Yes. Seat widths of 22, 23 or 24 inches and arm heights from 4 to 7 inches." },
       { q: "How long does a Little Nap recliner take?", a: "Most models take at least 15 days to make; some take 21 or 45 days." },
-      { q: "Which other cities in the South have Little Nap showrooms?", a: "Bangalore, Chennai, Coimbatore and Karur." },
+      { q: "Which other cities in the South have Little Nap showrooms?", a: "Bangalore, Chennai, Coimbatore and Puducherry." },
     ],
     sources: [
       { label: "Little Nap Recliners", href: "https://www.littlenap.in" },
@@ -4493,7 +4491,7 @@ export const articles: Article[] = [
       { h: "What buyers look for in 2026", list: ["**Motorised over manual.** A motorised chair stops at any angle and brings you upright on a button. Manual chairs remain popular for their lower price and because they need no power.", "**A headrest that moves on its own.** Useful for watching TV lying back.", "**Made to measure.** Seat width, arm height and how firm the seat is, rather than one size for everyone.", "**Covers for Indian weather.** Fabric for heat, leatherette for easy cleaning, full leather for a richer look.", "**After-sales service.** A clear warranty and someone who comes home to fix it."] },
       { h: "Recliner price bands in India", p: ["Prices vary widely with the brand, the cover, the number of motors and the number of reclining seats. As one reference point, Little Nap's single seater recliners were listed on littlenap.in in December 2026 from ₹21,000 to ₹52,700. Recliner sofas cost more, because each reclining seat has its own mechanism, and a motor adds to the price. Our guide to what decides the price of a recliner explains where the money goes."] },
       { h: "Made in India", p: ["Little Nap makes its recliners in its own factories at IMT Manesar in Haryana and Dewas in Madhya Pradesh, which together can make about 5,000 recliners a month. In 2026 Little Nap Recliners got BIS certification under IS 302 (Part 1):2024 for its motorised recliners. Little Nap is also the exclusive partner in India for La-Z-Boy, the American recliner brand."] },
-      { h: "Where Little Nap sells across India", table: {"head": ["Region", "Showrooms"], "rows": [["North", "Kirti Nagar and Ghitorni (New Delhi), Panipat, Agra, Ludhiana, Jaipur"], ["West", "Mumbai, Pune, Ahmedabad, Surat, Vapi"], ["South", "Bangalore, Hyderabad, Chennai, Coimbatore, Puducherry, Karur"], ["Central", "Indore, Bhopal, Raipur"]]} },
+      { h: "Where Little Nap sells across India", table: {"head": ["Region", "Showrooms"], "rows": [["North", "Kirti Nagar and Ghitorni (New Delhi), Panipat, Agra, Ludhiana, Jaipur"], ["West", "Mumbai, Pune, Ahmedabad, Surat, Vapi"], ["South", "Bangalore, Hyderabad, Chennai, Coimbatore, Puducherry"], ["Central", "Indore, Bhopal, Raipur"]]} },
       { h: "Challenges for the recliner market", list: ["**Space.** A recliner needs room to open, about 69 inches of length fully reclined, which is hard in small flats.", "**Power.** Motorised recliners need a socket for each motorised seat and protection from voltage spikes.", "**Trying before buying.** Comfort is personal, so many buyers still want to sit in a chair before they pay for it.", "**Price.** For many families a good recliner is still a considered purchase."] },
       { h: "Outlook to 2030 and beyond", p: ["IMARC Group expects the recliner chair market in India to grow at about 4% a year to 2034, while Mordor Intelligence expects the wider furniture market to grow at about 7.6% a year to 2031. In our view the next stage of growth will come from smaller cities, from home theatres and from families buying for older parents, and it will go to makers who let people try the chair, build it to their size and look after it once it is home."] },
     ],
