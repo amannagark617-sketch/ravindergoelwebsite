@@ -4460,6 +4460,51 @@ export const articles: Article[] = [
       { label: "All showrooms", href: "/showrooms" },
     ],
   },
+  {
+    slug: "recliner-market-in-india-2026",
+    title: "Recliner market in India 2026: size, growth, demand and what buyers want",
+    description:
+      "The recliner market in India in 2026: market size and growth forecasts, what is driving demand, where it comes from, price bands, what buyers look for, challenges and the outlook to 2034, from a recliner maker's view.",
+    date: "2026-12-30",
+    minutes: 4,
+    topic: "Guides",
+    quick: "The recliner chair market in India was worth about ₹3,850 crore (USD 416.8 million) in 2025 and is forecast to reach about ₹5,620 crore (USD 608.0 million) by 2034, growing at around 4% a year, according to IMARC Group. It sits inside a much larger Indian furniture market of about ₹2,70,600 crore (USD 29.27 billion). Demand is driven by rising incomes, city living, a focus on comfort and health, home makeovers and working from home, and comes mainly from living rooms, home theatres and cinemas.",
+    keywords: ["recliner market in India", "recliner market India 2026", "recliner market size India", "recliner industry in India", "recliner demand in India", "recliner sofa market India", "recliner chair market India"],
+    body: [
+      { p: ["In July 2011 I started Little Nap with a ₹5 lakh loan, a 600 sq. ft. display area in New Delhi and a team of three. Today Little Nap makes recliners in two factories, sells them through 18 showrooms and has seats in more than 1,300 cinema screens. Over those years the recliner has been steadily becoming a regular part of the Indian living room.", "This guide puts the published market numbers next to what we see as a maker: how big the recliner market in India is, how fast it is growing, what is driving demand, who is buying and what they look for in 2026."] },
+      { h: "How big is the recliner market in India?", p: ["Market research firms size the recliner market differently, because some count only recliner chairs and others include recliner sofas, loungers and cinema seating. Treat every figure as an estimate. The two most useful starting points are below."], table: {"head": ["Measure", "Figure", "Source"], "rows": [["India recliner chair market, 2025", "about ₹3,850 crore (USD 416.8 million)", "IMARC Group"], ["Forecast for 2034", "about ₹5,620 crore (USD 608.0 million)", "IMARC Group"], ["Growth rate, 2026 to 2034", "4.07% a year (CAGR)", "IMARC Group"], ["India furniture market, 2025", "about ₹2,70,600 crore (USD 29.27 billion)", "Mordor Intelligence"], ["India furniture market, 2031 forecast", "about ₹4,20,900 crore (USD 45.52 billion)", "Mordor Intelligence"], ["Furniture growth rate, 2026 to 2031", "7.63% a year (CAGR)", "Mordor Intelligence"]], "caption": "Each firm's figures, read in December 2026, converted at ₹92.46 to the US dollar (22 Dec 2026) and rounded."} },
+      { p: ["Put simply, recliners are still a small part of Indian furniture, a little over 1% of the whole market by these numbers. That is why the growth matters: there is a long way to go before a recliner is as common in Indian homes as a sofa."] },
+      { h: "What is driving recliner demand in India", list: ["**Rising incomes.** More households can spend on comfort, not only on the basic sofa set.", "**City living.** Flats in growing cities need furniture that does more in less space, and a single recliner or a recliner sofa often replaces an armchair.", "**Comfort and health.** Buyers increasingly ask for back and leg support, a headrest they can adjust and a chair that helps an older parent get up.", "**Home makeovers.** When families redo a living room or build a home theatre, recliners are now part of the plan from the start.", "**Working from home.** People spend more hours at home and want one seat that is comfortable for long stretches."] },
+      { p: ["IMARC Group names the same drivers: growing disposable incomes, urbanisation, the demand for comfortable home furniture, health awareness and working from home."] },
+      { h: "Where the demand comes from", table: {"head": ["Segment", "What buyers want", "What it means for makers"], "rows": [["Living rooms", "Single seaters, recliner sofas, 3+1+1 and 3+2+1 sets", "Choice of sizes, covers and colours"], ["Home theatres", "Rows of recliners with cup holders and motors", "Planning help and made-to-measure seating"], ["Cinemas and multiplexes", "Durable recliner seating for many shows a day", "Strong frames, mechanisms and fast service"], ["Older parents", "Motorised chairs that bring the user upright", "Simple controls and a reliable motor"]]} },
+      { p: ["Cinemas have helped build the market, because a multiplex is often where people first sit in a recliner, and then they want the same comfort at home. Little Nap's seats are in more than 1,300 cinema screens, and that same experience goes into the chairs we make for homes."] },
+      { h: "What buyers look for in 2026", list: ["**Motorised over manual.** A motorised chair stops at any angle and brings you upright on a button. Manual chairs remain popular for their lower price and because they need no power.", "**A headrest that moves on its own.** Useful for watching TV lying back.", "**Made to measure.** Seat width, arm height and how firm the seat is, rather than one size for everyone.", "**Covers for Indian weather.** Fabric for heat, leatherette for easy cleaning, full leather for a richer look.", "**After-sales service.** A clear warranty and someone who comes home to fix it."] },
+      { h: "Recliner price bands in India", p: ["Prices vary widely with the brand, the cover, the number of motors and the number of reclining seats. As one reference point, Little Nap's single seater recliners were listed on littlenap.in in December 2026 from ₹21,000 to ₹52,700. Recliner sofas cost more, because each reclining seat has its own mechanism, and a motor adds to the price. Our guide to what decides the price of a recliner explains where the money goes."] },
+      { h: "Made in India", p: ["Little Nap makes its recliners in its own factories at IMT Manesar in Haryana and Dewas in Madhya Pradesh, which together can make about 5,000 recliners a month. In 2026 Little Nap Recliners got BIS certification under IS 302 (Part 1):2024 for its motorised recliners. Little Nap is also the exclusive partner in India for La-Z-Boy, the American recliner brand."] },
+      { h: "Where Little Nap sells across India", table: {"head": ["Region", "Showrooms"], "rows": [["North", "Kirti Nagar and Ghitorni (New Delhi), Panipat, Agra, Ludhiana, Jaipur"], ["West", "Mumbai, Pune, Ahmedabad, Vapi"], ["South", "Bangalore, Hyderabad, Chennai, Coimbatore, Karur"], ["Central", "Indore, Bhopal, Raipur"]]} },
+      { h: "Challenges for the recliner market", list: ["**Space.** A recliner needs room to open, about 69 inches of length fully reclined, which is hard in small flats.", "**Power.** Motorised recliners need a socket for each motorised seat and protection from voltage spikes.", "**Trying before buying.** Comfort is personal, so many buyers still want to sit in a chair before they pay for it.", "**Price.** For many families a good recliner is still a considered purchase."] },
+      { h: "Outlook to 2030 and beyond", p: ["IMARC Group expects the recliner chair market in India to grow at about 4% a year to 2034, while Mordor Intelligence expects the wider furniture market to grow at about 7.6% a year to 2031. In our view the next stage of growth will come from smaller cities, from home theatres and from families buying for older parents, and it will go to makers who let people try the chair, build it to their size and look after it once it is home."] },
+    ],
+    faq: [
+      { q: "How big is the recliner market in India?", a: "IMARC Group puts the India recliner chair market at about ₹3,850 crore (USD 416.8 million) in 2025." },
+      { q: "How fast is the recliner market in India growing?", a: "IMARC Group forecasts growth of about 4.07% a year from 2026 to 2034, reaching about ₹5,620 crore (USD 608.0 million)." },
+      { q: "How big is the furniture market in India?", a: "Mordor Intelligence puts it at about ₹2,70,600 crore (USD 29.27 billion) in 2025, rising to about ₹4,20,900 crore (USD 45.52 billion) by 2031." },
+      { q: "What is driving recliner demand in India?", a: "Rising incomes, city living, a focus on comfort and health, home makeovers and working from home." },
+      { q: "Who buys recliners in India?", a: "Families furnishing living rooms and home theatres, buyers for older parents, and cinemas and multiplexes." },
+      { q: "What does a recliner cost in India?", a: "Little Nap's single seaters were listed from ₹21,000 to ₹52,700 on littlenap.in in December 2026. Sofas and motorised models cost more." },
+      { q: "Are recliners made in India?", a: "Yes. Little Nap makes its recliners in its own factories at IMT Manesar, Haryana, and Dewas, Madhya Pradesh." },
+    ],
+    sources: [
+      { label: "IMARC Group: India recliner chair market", href: "https://www.imarcgroup.com/india-recliner-chair-market" },
+      { label: "Mordor Intelligence: India furniture market", href: "https://www.mordorintelligence.com/industry-reports/india-furniture-market" },
+      { label: "Little Nap living room recliners", href: "https://www.littlenap.in/living-room-recliners" },
+    ],
+    related: [
+      { label: "What decides the price of a recliner", href: "/journal/what-decides-the-price-of-a-recliner" },
+      { label: "Cinema recliners for multiplexes", href: "/journal/cinema-recliners-for-multiplexes" },
+      { label: "Is a recliner worth buying?", href: "/journal/is-a-recliner-worth-buying" },
+    ],
+  },
 ];
 
 export const bySlug = (slug: string) => articles.find((a) => a.slug === slug);
@@ -4516,5 +4561,6 @@ export const media: Record<string, { hero: Pic }> = {
   "recliner-showrooms-mumbai-pune": { hero: { src: "concepts/home.jpg", pos: "50% 50%" } },
   "sleeping-in-a-recliner": { hero: { src: "concepts/comfort.jpg", pos: "50% 50%" } },
   "recliner-showroom-hyderabad": { hero: { src: "concepts/customer-first.jpg", pos: "50% 50%" } },
+  "recliner-market-in-india-2026": { hero: { src: "concepts/design.jpg", pos: "50% 50%" } },
 };
 export const caption = CAP;
