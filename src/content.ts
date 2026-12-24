@@ -15,6 +15,11 @@ export const videos = [
   { id: "h8XsLDtAtxQ", title: "How He Built a ₹100 Crore Empire by Selling Recliners" },
 ];
 
+// YouTube Shorts (vertical, 9:16). Newest first. date: when it went up on YouTube.
+export const shorts = [
+  { id: "07K8w8aM-jU", title: "Stop Complaining, Start Building: The Mindset Behind Every Successful Entrepreneur", date: "2026-12-24" },
+];
+
 export const LINKEDIN = "https://www.linkedin.com/in/ravindergoel/";
 
 export const person = {
@@ -138,7 +143,7 @@ export type Chapter = {
   facts?: string[];
   href?: string;
   hrefLabel?: string;
-  /** Facebook video embed address, shown in the viewer. */
+  /** Vertical video embed address (Facebook reel or YouTube Short), shown in the viewer. */
   embed?: string;
 };
 
@@ -401,7 +406,7 @@ export type Entry = {
   who?: "him" | "company";
   /** Label for the link in the viewer. Defaults to "Read at the source". */
   hrefLabel?: string;
-  /** Facebook video embed address, shown in the viewer. */
+  /** Vertical video embed address (Facebook reel or YouTube Short), shown in the viewer. */
   embed?: string;
 };
 
@@ -599,6 +604,7 @@ export const recognition: { awards: Entry[]; press: Entry[]; talks: Entry[] } = 
     },
   ],
   talks: [
+    { year: "2026", title: "Stop Complaining, Start Building", source: "YouTube Short, Little Nap Recliners", note: "A one-minute talk on the mindset behind every business that lasts.", href: "https://www.youtube.com/shorts/07K8w8aM-jU", hrefLabel: "Watch on YouTube", embed: "https://www.youtube-nocookie.com/embed/07K8w8aM-jU?autoplay=1&rel=0" },
     { year: "2026", title: "The Mindset Behind Building a Business Empire", source: "The Bigg Daddy Talks podcast", href: "https://www.youtube.com/watch?v=r3nnFgGnte8" },
     { year: "2026", title: "From 5 Lacs to 100Cr+: The Inspiring Journey of Ravinder Goel", source: "High Life podcast", note: "Recorded at the Little Nap experience centre in Panipat.", href: "https://youtu.be/59Su9Sp2uDw" },
     { year: "2025", title: "How He Built a ₹100 Crore Furniture Empire", source: "Personal story episode", note: "On failed entrance exams, a fifth-grade math book and learning sales door to door.", href: "https://youtu.be/lZpzhJfoxog" },

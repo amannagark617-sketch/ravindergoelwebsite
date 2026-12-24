@@ -13,8 +13,10 @@ const tabs = [
 type TabId = (typeof tabs)[number]["id"];
 
 // YouTube links get their own thumbnail; articles use the picture the publisher chose.
-function picture(e: Entry): { src: string; size: [number, number] } | undefined {
+function picture(e: Entry): { src: string; size: [number, number]; vertical?: boolean } | undefined {
   if (e.img) return { src: e.img, size: imageSizes[e.img] ?? [16, 10] };
+  const short = e.href?.match(/\/shorts\/([\w-]{11})/);
+  if (short) return { src: `https://i.ytimg.com/vi/${short[1]}/hqdefault.jpg`, size: [608, 1080], vertical: true };
   const m = e.href?.match(/(?:youtu\.be\/|[?&]v=)([\w-]{11})/);
   return m ? { src: `https://i.ytimg.com/vi/${m[1]}/mqdefault.jpg`, size: [320, 180] } : undefined;
 }
@@ -90,6 +92,7 @@ export default function RecognitionList() {
               width={w}
               height={h}
               style={cap}
+              className={pic.vertical ? "is-short" : undefined}
               alt={e.full ? `${e.title}, ${e.source}` : ""}
               loading="lazy"
               referrerPolicy="no-referrer"
