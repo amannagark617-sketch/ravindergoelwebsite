@@ -16,7 +16,7 @@ type TabId = (typeof tabs)[number]["id"];
 function picture(e: Entry): { src: string; size: [number, number]; vertical?: boolean } | undefined {
   if (e.img) return { src: e.img, size: imageSizes[e.img] ?? [16, 10] };
   const short = e.href?.match(/\/shorts\/([\w-]{11})/);
-  if (short) return { src: `https://i.ytimg.com/vi/${short[1]}/hqdefault.jpg`, size: [608, 1080], vertical: true };
+  if (short) return { src: `https://i.ytimg.com/vi/${short[1]}/oar2.jpg`, size: [608, 1080], vertical: true };
   const m = e.href?.match(/(?:youtu\.be\/|[?&]v=)([\w-]{11})/);
   return m ? { src: `https://i.ytimg.com/vi/${m[1]}/mqdefault.jpg`, size: [320, 180] } : undefined;
 }
@@ -93,6 +93,7 @@ export default function RecognitionList() {
               height={h}
               style={cap}
               className={pic.vertical ? "is-short" : undefined}
+              onError={pic.vertical ? (ev) => { const img = ev.currentTarget; if (img.src.endsWith("oar2.jpg")) img.src = img.src.replace("oar2.jpg", "hqdefault.jpg"); } : undefined}
               alt={e.full ? `${e.title}, ${e.source}` : ""}
               loading="lazy"
               referrerPolicy="no-referrer"

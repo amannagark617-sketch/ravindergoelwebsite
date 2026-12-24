@@ -20,7 +20,15 @@ function ShortCard({ s }: { s: S }) {
         ) : (
           <button className="short-poster" onClick={() => setOn(true)} aria-label={`Play: ${s.title}`}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`https://i.ytimg.com/vi/${s.id}/hqdefault.jpg`} alt="" loading="lazy" />
+            <img
+              src={`https://i.ytimg.com/vi/${s.id}/oar2.jpg`}
+              alt=""
+              loading="lazy"
+              onError={(ev) => {
+                const img = ev.currentTarget;
+                if (!img.src.endsWith("hqdefault.jpg")) img.src = `https://i.ytimg.com/vi/${s.id}/hqdefault.jpg`;
+              }}
+            />
             <span className="vp-play" aria-hidden="true" />
           </button>
         )}
