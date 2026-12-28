@@ -23,7 +23,7 @@ const shortsLd = shorts.map((s) => ({
   name: s.title,
   description: `${s.title}. A short video with Ravinder Goel, Founder and CEO of Little Nap Recliners.`,
   thumbnailUrl: [`https://i.ytimg.com/vi/${s.id}/oar2.jpg`, `https://i.ytimg.com/vi/${s.id}/hqdefault.jpg`],
-  uploadDate: s.date,
+  uploadDate: `${s.date}T00:00:00+05:30`,
   contentUrl: `https://www.youtube.com/shorts/${s.id}`,
   embedUrl: `https://www.youtube.com/embed/${s.id}`,
   publisher: { "@type": "Organization", name: "Little Nap Recliners" },
