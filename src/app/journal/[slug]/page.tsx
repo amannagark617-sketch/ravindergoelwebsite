@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { existsSync } from "node:fs";
 import path from "node:path";
 import JournalList from "@/components/JournalList";
-import { articles, bySlug, media, caption, isPublished } from "@/journal";
+import { articles, bySlug, caption, isPublished } from "@/journal";
 
 const SITE = "https://www.ravindergoel.com";
 // Heading text to a link anchor, so each section can be linked to directly.
@@ -60,7 +60,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const a = bySlug(slug);
   if (!a || !isPublished(a)) return {};
-  const img = existsSync(path.join(process.cwd(), "public/images/journal", `${a.slug}.jpg`)) ? `${SITE}/images/journal/${a.slug}.jpg` : `${SITE}/images/${media[a.slug].hero.src}`;
+  const img = existsSync(path.join(process.cwd(), "public/images/journal", `${a.slug}.jpg`)) ? `${SITE}/images/journal/${a.slug}.jpg` : `${SITE}/images/journal-fallback.jpg`;
   return {
     title: a.title,
     description: a.description,
@@ -87,7 +87,6 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const a = bySlug(slug);
   if (!a || !isPublished(a)) notFound();
-  const m = media[a.slug];
   // A scene image dropped in public/images/journal/<slug>.jpg appears inside the article automatically.
   const scene = existsSync(path.join(process.cwd(), "public/images/journal", `${a.slug}.jpg`)) ? `/images/journal/${a.slug}.jpg` : null;
 
@@ -100,7 +99,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     dateModified: a.updated ?? a.date,
     inLanguage: "en-IN",
     mainEntityOfPage: `${SITE}/journal/${a.slug}`,
-    image: `${SITE}${scene ?? `/images/${m.hero.src}`}`,
+    image: `${SITE}${scene ?? "/images/journal-fallback.jpg"}`,
     author: { "@id": `${SITE}/#person`, "@type": "Person", name: "Ravinder Goel", url: SITE, jobTitle: "Founder and CEO, Little Nap Recliners" },
     articleSection: a.topic,
     ...(a.keywords?.length ? { keywords: a.keywords.join(", ") } : {}),
@@ -127,7 +126,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         </header>
         <figure className="article-hero">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={scene ?? `/images/${m.hero.src}`} alt={a.title} width={1600} height={900} />
+          <img src={scene ?? "/images/journal-fallback.jpg"} alt={a.title} width={1600} height={900} />
         </figure>
         <div className="article-body">
           {a.quick ? (
