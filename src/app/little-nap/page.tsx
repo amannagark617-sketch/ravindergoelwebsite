@@ -13,9 +13,9 @@ import { abReviews } from "@/abReviews";
 const ReclinerJourney = dynamic(() => import("@/components/ReclinerJourney"));
 
 export const metadata: Metadata = pageMeta("/little-nap", {
-  title: "Little Nap Recliners: Company, Factories and Showrooms",
+  title: "Little Nap Recliners: Company, Factories and 19 Showrooms",
   description:
-    "Little Nap Recliners, founded by Ravinder Goel in 2011: two factories, 19 showrooms, 470+ people, recliners in 1,300+ cinema screens, and the companies in the group.",
+    "Little Nap Recliners (Little Nap Designs Pvt. Ltd.), founded by Ravinder Goel in 2011: two factories, 19 showrooms, 470+ people and recliners in 1,300+ cinema screens.",
 });
 
 const AB = "https://www.ambitionbox.com/overview/little-nap-recliners-overview?utm_source=employer-dashboard&utm_campaign=little-nap-recliners&utm_medium=badges";

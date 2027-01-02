@@ -8,7 +8,7 @@ import { laZBoy } from "@/content";
 export const metadata: Metadata = pageMeta("/la-z-boy", {
   title: "La-Z-Boy India: Little Nap, the Exclusive La-Z-Boy Partner",
   description:
-    "La-Z-Boy recliners in India: how the American recliner brand founded in 1927 chose Little Nap Recliners and Ravinder Goel as its exclusive partner in India in April 2020.",
+    "La-Z-Boy (often searched as Lazboy or Lazy Boy) recliners in India: how the American brand founded in 1927 chose Little Nap Recliners as its exclusive partner in India in April 2020.",
 });
 
 export default function LaZBoy() {

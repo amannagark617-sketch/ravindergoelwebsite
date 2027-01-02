@@ -1556,10 +1556,11 @@ export const articles: Article[] = [
   },
   {
     slug: "what-is-motion-furniture",
-    title: "What is motion furniture? Recliners, recliner sofas and loungers explained",
-    description: "Motion furniture is seating that moves: recliners, recliner sofas, loungers, swivel gliders and cinema seats. What each type does, manual or motorised, and how to choose.",
+    title: "What is motion furniture? Motion recliners and motion sofas explained",
+    description:
+      "What is motion furniture, and what is a motion recliner or a motion sofa? Recliners, recliner sofas, loungers and swivel gliders explained, manual or motorised.",
     date: "2026-12-15",
-    updated: "2026-12-22",
+    updated: "2027-01-02",
     minutes: 3,
     topic: "Guides",
     keywords: [
@@ -1569,7 +1570,7 @@ export const articles: Article[] = [
       "motion sofa",
       "recliner sofa",
     ],
-    quick: "Motion furniture is seating with a part that moves: a back that reclines, a footrest that rises, or a seat that swivels, glides or rocks. It includes recliner chairs, recliner sofas, loungers, swivel gliders and home theatre and cinema seats, manual or motorised. In India most people simply call it a recliner.",
+    quick: "Motion furniture is seating with parts that move. A motion recliner is a chair whose back reclines and footrest rises. A motion sofa is a sofa with one or more reclining seats. The term also covers loungers, swivel gliders and home theatre and cinema seats, manual or motorised. In India most people simply call it a recliner.",
     body: [
       {
         p: [
@@ -1614,6 +1615,8 @@ export const articles: Article[] = [
           "Any of these can be either. A manual recliner has 3 positions and needs no power. A motorised one stops wherever you want and needs a 5-amp socket. Little Nap offers a headrest motor, a dual motor and a triple motor.",
         ],
       },
+      { h: "What is a motion recliner?", p: ["A motion recliner is simply a recliner chair: the back tilts, the footrest rises and, in some models, the seat swivels or glides. A manual motion recliner moves with a lever or a push back and has 3 positions on Little Nap's chairs. A motorised one moves with buttons and stops at any angle."] },
+      { h: "What is a motion sofa?", p: ["A motion sofa looks like a normal sofa, but one or more of its seats recline on their own mechanisms. A 3 seater motion sofa often has reclining seats at each end and a fixed seat in the middle, though this varies by model. [Recliner sofa vs normal sofa](/journal/recliner-sofa-vs-normal-sofa) compares the two."] },
       {
         h: "Buying motion furniture in India",
         p: [
@@ -1622,6 +1625,8 @@ export const articles: Article[] = [
       },
     ],
     faq: [
+      { q: "What is a motion recliner?", a: "A recliner chair whose back tilts and footrest rises, moved by hand or by a motor." },
+      { q: "What are motion recliners used for?", a: "Watching TV and films, reading, resting the legs and short naps, at home or in a home theatre." },
       {
         q: "What does motion furniture mean?",
         a: "Seating with a moving part, such as a reclining back, a rising footrest, or a seat that swivels, glides or slides. Recliners, recliner sofas, loungers and cinema seats are all motion furniture.",
@@ -1748,10 +1753,11 @@ export const articles: Article[] = [
   },
   {
     slug: "cinema-recliners-for-multiplexes",
-    title: "Cinema recliner seats for multiplexes: what cinema owners look for",
-    description: "Choosing recliner seating for a multiplex or single screen: layout planning, motorised and slider seats, swivel tables, comfort over a full film, and Little Nap's cinema work.",
+    title: "Cinema recliner seats: recliners, sliders and loungers for multiplexes",
+    description:
+      "Cinema recliner seats for multiplexes and single screens: recliner, slider and lounger seats, motorised options, recliner rows, tables and cup holders, from an Indian maker.",
     date: "2026-11-21",
-    updated: "2026-12-22",
+    updated: "2027-01-02",
     minutes: 3,
     topic: "Guides",
     keywords: [
@@ -1798,6 +1804,7 @@ export const articles: Article[] = [
           "Little Nap's cinema work began with a single order. Its recliners are now in more than 1,300 screens, for national multiplex chains and regional cinemas across India. It also runs a joint venture with Seating Spectrum of Malaysia.",
         ],
       },
+      { h: "Recliner rows in a theatre", p: ["Recliner rows need more depth than ordinary cinema rows, because each seat needs room for its footrest and a clear path for people walking past. Slider seats save space behind each row, and lounger seats need the most. The right mix depends on the hall's depth, the screen and how many seats the owner needs, which is why we plan each hall with the owner using a 3D layout before anything is made."] },
       {
         h: "The same seats at home",
         p: [
@@ -2078,10 +2085,11 @@ export const articles: Article[] = [
   },
   {
     slug: "recliner-size-and-dimensions",
-    title: "Recliner size and dimensions: how much space a recliner needs, in inches and feet",
-    description: "Recliner dimensions in inches and feet: length fully reclined, depth upright, space behind the chair, seat widths, arm heights, lounger lengths and door width, with Little Nap's figures.",
+    title: "Recliner size and dimensions: seat width, depth and size in feet",
+    description:
+      "Recliner chair measurements in inches and feet: seat width, seat depth, length fully reclined, depth upright, space behind and door width, and how to measure a recliner.",
     date: "2026-11-20",
-    updated: "2026-12-22",
+    updated: "2027-01-02",
     minutes: 3,
     topic: "Guides",
     keywords: [
@@ -2136,6 +2144,11 @@ export const articles: Article[] = [
           "[Recliner delivery and installation](/journal/recliner-delivery-and-installation) explains how it arrives.",
         ],
       },
+      { h: "Recliner specs at a glance", table: {"head": ["Measurement", "Little Nap figure", "In feet"], "caption": "Little Nap's figures. Ask the showroom for the exact size of your model.", "rows": [["Length fully reclined", "About 69 inches", "About 5 ft 9 in"], ["Depth upright", "About 39 inches", "About 3 ft 3 in"], ["Seat width", "22, 23 or 24 inches", "About 2 ft"], ["Arm height", "4 to 7 inches, your choice", "Under 1 ft"], ["Gap behind", "5 to 18 inches by model", "Up to 1 ft 6 in"], ["Door needed", "At least 24 inches", "2 ft"], ["Weight", "About 65 kg manual, 75 kg motorised", ""]]} },
+      { h: "Recliner seat width: which to choose", p: ["Seat width is the space between the arms where you sit. Little Nap makes seats 22, 23 or 24 inches wide. Sit in the chair and put your hands flat on both arms: you should reach them easily without your hips pressing against either side. Broad shoulders or a heavier build usually suit 24 inches, and a slim build or a small room often suits 22."] },
+      { h: "Recliner seat depth", p: ["Seat depth is the distance from the front edge of the seat to the backrest. When you sit right back, you should be able to fit two or three fingers between the seat edge and the back of your knees, and your feet should rest flat on the floor with the chair upright. A seat that is too deep leaves your lower back unsupported. Seat depth varies by model, so ask the showroom for the figure and sit in it before you buy."] },
+      { h: "How to measure a recliner", steps: ["Measure the width across the outside of both arms.", "Measure the depth upright, from the back of the backrest to the front of the arms.", "Recline the chair fully and measure from the back of the backrest to the end of the footrest.", "Measure the height from the floor to the top of the backrest.", "Note the gap the chair needs behind it to recline without touching the wall.", "Measure your door, lift and stairs for the widest part of the chair."] },
+      { h: "Recliner size in feet", p: ["In feet, a recliner is about 5 feet 9 inches long fully reclined and about 3 feet 3 inches deep upright. Add the gap behind it, about 6 inches for a standard recliner, and you need roughly 6 feet 3 inches from the wall to the end of the footrest. Leave a walkway in front as well."] },
       {
         h: "Take these numbers with you",
         p: [
@@ -2144,6 +2157,10 @@ export const articles: Article[] = [
       },
     ],
     faq: [
+      { q: "What is the seat width of a recliner?", a: "Little Nap makes seats 22, 23 or 24 inches wide. Choose the width where you reach both arms easily without your hips touching the sides." },
+      { q: "What is the seat depth of a recliner?", a: "It varies by model. You should be able to fit two or three fingers between the seat edge and the back of your knees." },
+      { q: "How do I measure a recliner?", a: "Measure the width across the arms, the depth upright, the length fully reclined, the height and the gap it needs behind it, then check your door." },
+      { q: "What are standard recliner chair measurements?", a: "On Little Nap's figures, about 69 inches long fully reclined, about 39 inches deep upright and a seat 22 to 24 inches wide." },
       {
         q: "How long is a recliner when fully reclined?",
         a: "A Little Nap recliner is about 69 inches long fully reclined, a little under 6 feet.",
@@ -2175,10 +2192,11 @@ export const articles: Article[] = [
   },
   {
     slug: "lounger-vs-recliner",
-    title: "Lounger vs recliner: what is the difference, and which should you buy?",
-    description: "Lounger vs recliner: length, how each one opens, space behind it, storage, motorised options and which one suits a living room, bedroom or home theatre.",
+    title: "Lounger vs recliner: the difference at home and in a theatre",
+    description:
+      "What is a lounger seat and how is it different from a recliner? Lounger vs recliner at home and in a cinema hall, sofa slider vs lounger, and which one to choose.",
     date: "2026-11-19",
-    updated: "2026-12-22",
+    updated: "2027-01-02",
     minutes: 3,
     topic: "Guides",
     keywords: [
@@ -2188,7 +2206,7 @@ export const articles: Article[] = [
       "lounger with storage",
       "difference between lounger and recliner",
     ],
-    quick: "A recliner is a chair that opens into a resting position. A lounger is longer and made for lying right back, closer to a day bed. A Little Nap recliner is about 69 inches long fully reclined, while its standard lounger is 6 feet. Loungers need more space behind them, and only 7-foot loungers can have storage.",
+    quick: "The difference between a lounger and a recliner is how far back you go. A recliner tilts back and raises a footrest, so you stay half sitting. A lounger is longer and lets you lie almost flat, closer to a day bed. A Little Nap recliner is about 69 inches long fully reclined, while its standard lounger is 6 feet. In a theatre the same idea holds: lounger seats lie further back than recliner seats.",
     body: [
       {
         p: [
@@ -2225,6 +2243,10 @@ export const articles: Article[] = [
           "If you mostly sit, watch TV and read, or the room is tight, go for a recliner. If you want to lie right back for a long time, a nap after lunch or a full film, and you have the floor space, a lounger is the better fit.",
         ],
       },
+      { h: "What is a lounger seat in a theatre?", p: ["In a cinema hall, a lounger seat usually means a seat that goes back much further than a standard recliner, so you lie almost flat with your legs raised. Halls that have them usually place them in their own row or section, and they cost more to book.", "A recliner seat tilts the back and lifts a footrest, but you stay closer to sitting up, which many people prefer for eating and watching. Names differ from hall to hall, so read the seat description when you book."] },
+      { h: "Lounger vs recliner in a theatre at a glance", table: {"head": ["", "Recliner seat", "Lounger seat"], "rows": [["Position", "Back tilted, footrest up", "Almost flat, like a day bed"], ["Space in the row", "Less", "More"], ["Good for", "Most films, eating and watching", "Long films, lying back"], ["Getting up", "Easy", "Takes a moment longer"]]} },
+      { h: "Sofa slider vs lounger", p: ["A slider, sometimes called a sofa slider, moves the seat forward as the back tilts. Because it slides rather than swings back, it needs very little space behind it: about 5 inches on Little Nap's figures, against about 6 for a standard recliner and 9 to 15 for a lounger. A lounger goes much further back, so it needs more room both behind and in front."] },
+      { h: "What is a motorised slider seat in a cinema hall?", p: ["A motorised slider is a slider seat moved by a small motor, with buttons on the armrest. The seat slides forward and the back tilts when you press, so you don't push with your legs. Cinema owners often choose sliders where rows are close together, because they need little space behind. [Cinema recliner seats for multiplexes](/journal/cinema-recliners-for-multiplexes) covers how halls plan their seating."] },
       {
         h: "In a home theatre",
         p: [
@@ -2234,6 +2256,9 @@ export const articles: Article[] = [
       },
     ],
     faq: [
+      { q: "What is a lounger seat in a theatre?", a: "A seat that goes back much further than a recliner, so you lie almost flat with your legs raised. Halls usually keep them in their own row or section." },
+      { q: "What is the difference between a sofa slider and a lounger?", a: "A slider moves the seat forward as the back tilts, so it needs very little space behind it. A lounger goes much further back and needs more room." },
+      { q: "Which is better in a theatre, a lounger or a recliner?", a: "A lounger if you want to lie back through a long film. A recliner if you want to stay closer to upright for eating and watching." },
       {
         q: "Is a lounger the same as a recliner?",
         a: "No. A recliner is a chair that opens into a resting position. A lounger is longer and made for lying back for long periods.",
@@ -3728,10 +3753,11 @@ export const articles: Article[] = [
   },
   {
     slug: "is-a-recliner-worth-buying",
-    title: "Is a recliner worth buying? An honest look at the pros and cons",
-    description: "Is a recliner worth the money? The real advantages and drawbacks of a recliner in an Indian home, what it costs, how long it lasts, who it suits and who should skip it.",
+    title: "Are recliners worth it? Honest pros and cons before you buy",
+    description:
+      "Are recliners worth it? The real pros and cons of a recliner in an Indian home, what one costs, why some are expensive, how long they last and who should skip one.",
     date: "2026-11-09",
-    updated: "2026-12-22",
+    updated: "2027-01-02",
     minutes: 3,
     topic: "Guides",
     keywords: [
@@ -3815,6 +3841,7 @@ export const articles: Article[] = [
           "Ask what the warranty covers. On Little Nap living room recliners it's 3 years on the mechanism, 2 on the motor and 1 on accessories.",
         ],
       },
+      { h: "Why are recliners so expensive?", p: ["A recliner is a machine as well as a chair. It has a steel mechanism that moves every time you sit back, foam that has to keep its shape for years, a cover cut and stitched to fit moving parts and, in a motorised chair, a motor, handset and wiring. Most good recliners are also made to order, and the price includes delivery, assembly at home, a warranty and service.", "That is why a recliner costs more than a fixed chair of the same size. [What decides the price of a recliner](/journal/what-decides-the-price-of-a-recliner) goes through each part."] },
       {
         h: "The short answer",
         p: [
@@ -3823,6 +3850,7 @@ export const articles: Article[] = [
       },
     ],
     faq: [
+      { q: "Why are recliners so expensive?", a: "They have a steel mechanism, long-lasting foam, a fitted cover and often a motor, and the price usually includes delivery, assembly, warranty and service." },
       {
         q: "Is a recliner worth the money?",
         a: "For people who sit for long evenings, rest their legs or have an older parent at home, usually yes. If you rarely sit for long or your room is very small, a normal sofa may suit you better.",
@@ -4241,10 +4269,11 @@ export const articles: Article[] = [
   },
   {
     slug: "sleeping-in-a-recliner",
-    title: "Can you sleep in a recliner? What to know before you nap or sleep in one",
-    description: "Is it okay to sleep in a recliner? Naps versus sleeping all night, the angle and support that help, which recliner features matter, and when to ask a doctor first.",
+    title: "Can you sleep in a recliner every night? What to know first",
+    description:
+      "Is it OK to sleep in a recliner every night? Naps versus sleeping all night, the angle and support that help, which recliner features matter and when to ask a doctor.",
     date: "2026-11-13",
-    updated: "2026-12-22",
+    updated: "2027-01-02",
     minutes: 3,
     topic: "Guides",
     keywords: [
@@ -4310,6 +4339,7 @@ export const articles: Article[] = [
           "[Lounger vs recliner](/journal/lounger-vs-recliner) explains which suits lying back longer.",
         ],
       },
+      { h: "Is it OK to sleep in a recliner every night?", p: ["Some people sleep in a recliner every night and find it comfortable, especially those who sleep better with their head and legs raised. If you do, make sure your neck is supported, change position through the night and get up to move in the morning before you stiffen.", "If you are sleeping in a recliner because of a health reason, such as breathing, heart, back or reflux problems, or after surgery, ask your doctor first. A recliner is for comfort, not treatment, and your doctor can tell you what position is safe for you."] },
       {
         h: "Power cuts",
         p: [
@@ -4318,6 +4348,7 @@ export const articles: Article[] = [
       },
     ],
     faq: [
+      { q: "Is it bad to sleep in a recliner every night?", a: "Many people do it comfortably. Support your neck, change position and move in the morning. If it is for a health reason, ask your doctor first." },
       {
         q: "Is it okay to sleep in a recliner?",
         a: "A nap is fine for most people. For sleeping all night, regularly, or because of a health problem, ask your doctor first.",
@@ -4556,10 +4587,11 @@ export const articles: Article[] = [
   },
   {
     slug: "manual-recliner-problems-and-fixes",
-    title: "Manual recliner not working? Common problems and simple fixes",
+    title: "Recliner not working? Won't recline, won't close or footrest won't lock",
     description:
-      "A manual recliner whose footrest will not close, handle feels loose, back will not stay up or chair squeaks: what usually causes each problem, what you can safely check at home and when to call service.",
+      "Why a recliner won't recline, won't close or go down, or why the footrest stopped working or won't lock, with safe checks you can do at home and when to call service.",
     date: "2026-12-24",
+    updated: "2027-01-02",
     minutes: 3,
     topic: "Guides",
     quick: "Most manual recliner problems come from something trapped under the footrest, loose screws on the handle or mechanism, or weight on the footrest. Clear the space under the chair, tighten any loose visible screws and try again. If the footrest still won't close, the back won't hold or you hear grinding, stop using it and call service rather than opening the mechanism yourself.",
@@ -4571,9 +4603,16 @@ export const articles: Article[] = [
       { h: "The handle feels loose", p: ["Handles are fixed with screws on the side of the chair, and they can work loose after months of pulling. With the chair upright and empty, check the screws you can see and tighten them gently. If the handle spins freely and the chair won't release, the cable or catch behind it needs a technician."] },
       { h: "Squeaks and creaks", p: ["Dust is the usual reason. Vacuum under the footrest and around the mechanism once a week, and check every few months for loose screws and bolts. Little Nap recommends a professional service once a year, which is also when the mechanism is checked and adjusted."] },
       { h: "What shortens a manual recliner's life", list: ["Sitting or standing on the footrest", "Two people on one seat", "Children swinging on the open footrest", "Dragging the chair across the floor instead of lifting it", "Forcing the footrest closed with your hands"] },
+      { h: "Recliner won't recline", steps: ["Look under and behind the chair. A toy, cushion or cable caught in the mechanism is the most common cause.", "Check the gap behind the chair. If it is touching the wall, it can't tilt back.", "Pull the handle and listen. If it moves freely with no click, the cable inside may have come loose, which is a job for service.", "Sit right back as you pull, so your weight helps the back tilt.", "On a motorised chair, check the plug, the socket and the power supply first."] },
+      { h: "Recliner won't close or go down", p: ["Clear the space under the footrest, sit upright and press the footrest down firmly with the backs of your legs while leaning slightly forward. Don't force it with your hands or stand on it. If it still won't go down, or something grinds or bends, stop using the chair and call service. A bent arm in the mechanism needs a technician."] },
+      { h: "Footrest won't lock or stay up", p: ["If the footrest drops when you put your legs on it, the mechanism's lock or springs may be worn or an arm may have been bent, often after someone stood or sat on the footrest. This is not a home repair. Keep weight off it and call service."] },
+      { h: "Why my footrest stopped working", p: ["When a footrest suddenly stops working, the cause is usually one of four things: something trapped in the mechanism, a loose handle cable, a bent arm after too much weight on the footrest or, on a motorised chair, a power or motor fault. The first two you can check safely at home. For the other two, call service. [Power recliner motor problems](/journal/power-recliner-motor-life-and-problems) covers motorised chairs."] },
       { h: "When to stop and call service", p: ["Call service if the back won't hold, the footrest opens on its own, the chair leans, or you hear grinding metal. Little Nap says on-site service is provided within 7 working days, and its living room recliners carry 3 years on the mechanism. Keep your invoice handy and, if you can, record a short video of the fault on your phone; it helps the technician come prepared.", "[How long do recliners last](/journal/how-long-do-recliners-last-and-how-to-care-for-them) covers what to expect over the years, and if your chair is motorised, see [power recliner motor problems](/journal/power-recliner-motor-life-and-problems)."] },
     ],
     faq: [
+      { q: "Why won't my recliner recline?", a: "Usually something is trapped in the mechanism, the chair is touching the wall or the handle cable is loose. Clear the space and check the gap before calling service." },
+      { q: "Why won't my recliner go down?", a: "Check for anything under the footrest, then press it down firmly with the backs of your legs. If it still sticks or grinds, call service." },
+      { q: "Why won't my recliner footrest lock?", a: "The lock or springs may be worn or an arm may be bent, often after weight on the footrest. Keep off it and call service." },
       { q: "Why won't my recliner footrest close?", a: "Usually something is trapped underneath, or the footrest needs a firmer push. Clear the space, sit fully back and press down with your calves. Don't force it by hand." },
       { q: "How do I fix a loose recliner handle?", a: "With the chair empty and upright, tighten the visible screws on the handle. If it spins and the chair won't release, call service." },
       { q: "Why does my recliner squeak?", a: "Dust in the joints or a loose bolt. Vacuum under the chair, check for loose screws and book a yearly service." },
