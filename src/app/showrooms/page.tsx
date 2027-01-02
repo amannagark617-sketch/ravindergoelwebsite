@@ -10,7 +10,7 @@ import { bySlug, isPublished } from "@/journal";
 export const revalidate = 3600;
 
 export const metadata: Metadata = pageMeta("/showrooms", {
-  title: "Little Nap Recliners Showrooms: Kirti Nagar, Ghitorni and 17 More Cities",
+  title: "Little Nap Recliners Showrooms: Kirti Nagar and 18 More",
   description:
     "Find a Little Nap Recliners showroom near you, in New Delhi, Mumbai, Bangalore, Chennai, Hyderabad, Pune, Ahmedabad, Jaipur, Coimbatore and more. Addresses, opening hours, directions and phone numbers for all 19.",
 });

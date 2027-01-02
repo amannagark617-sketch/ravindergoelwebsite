@@ -5,7 +5,7 @@ import PageIntro from "@/components/PageIntro";
 import Parallax from "@/components/Parallax";
 
 export const metadata: Metadata = pageMeta("/recliners", {
-  title: "Little Nap Recliners: Motorized, Home Theatre and Cinema Recliners",
+  title: "Little Nap Recliners: Motorised, Home Theatre and Cinema",
   description:
     "Little Nap Recliners makes recliner chairs in India: living room recliners, motorized recliners, home theatre and multiplex recliners, loungers and massage chairs. Exclusive La-Z-Boy partner in India.",
   keywords: [

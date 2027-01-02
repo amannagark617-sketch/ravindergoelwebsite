@@ -9,6 +9,8 @@ export function pageMeta(path: string, m: Metadata & { title: string; descriptio
   const title = `${m.title} | Ravinder Goel`;
   return {
     ...m,
+    // Long titles skip the " | Ravinder Goel" ending so search results show the whole title.
+    title: m.title.length > 44 ? { absolute: m.title } : m.title,
     alternates: { canonical: path },
     openGraph: { title, description: m.description, url: `${SITE}${path}`, siteName: "Ravinder Goel", locale: "en_IN", type: "website", images: [IMAGE] },
     twitter: { card: "summary_large_image", title, description: m.description, images: [IMAGE.url] },

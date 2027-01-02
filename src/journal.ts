@@ -85,7 +85,7 @@ export const articles: Article[] = [
   },
   {
     slug: "the-observation-behind-little-nap",
-    title: "The observation behind Little Nap: customers who did not want to get up",
+    title: "The observation behind Little Nap: how the idea began",
     description: "In 2011 recliners were far from mainstream in India. Ravinder Goel noticed that people who sat in one did not want to leave, and built Little Nap around that.",
     date: "2026-11-25",
     updated: "2026-12-22",
@@ -137,7 +137,7 @@ export const articles: Article[] = [
   },
   {
     slug: "failing-and-starting-over",
-    title: "Failing the MBA exams and starting over: Ravinder Goel on rock bottom",
+    title: "Failing the MBA exams and starting over: Ravinder Goel",
     description: "Ravinder Goel failed several MBA entrance exams, bought a fifth-grade maths book to rebuild his basics, and learned sales by knocking on doors. He tells the story in a YouTube interview.",
     date: "2026-11-26",
     updated: "2026-12-22",
@@ -243,7 +243,7 @@ export const articles: Article[] = [
   },
   {
     slug: "la-z-boy-in-india",
-    title: "La-Z-Boy in India: how Little Nap became La-Z-Boy's exclusive partner",
+    title: "La-Z-Boy in India: how Little Nap became its exclusive partner",
     description: "La-Z-Boy, the American brand that invented the recliner, made Little Nap its exclusive partner in India in April 2020. What the partnership is and how it started.",
     date: "2026-11-28",
     updated: "2027-01-02",
@@ -290,7 +290,7 @@ export const articles: Article[] = [
   },
   {
     slug: "afmt-north-india-chapter",
-    title: "AFMT North India Chapter: what the association does and Ravinder Goel's role",
+    title: "AFMT North India Chapter: what it does and Ravinder Goel's role",
     description: "AFMT is India's largest furniture association. Ravinder Goel has been Vice President of its North India Chapter since 2023 and began a third consecutive term in 2026.",
     date: "2026-11-29",
     updated: "2026-12-22",
@@ -334,7 +334,7 @@ export const articles: Article[] = [
   },
   {
     slug: "building-a-470-person-team",
-    title: "Building a 470-person team: Ravinder Goel on the quarterly strategy meeting at Little Nap",
+    title: "Building a 470-person team: Ravinder Goel on strategy meetings",
     description: "Every quarter Little Nap holds a full-day strategy meeting where each department head presents. Ravinder Goel explains why he speaks for 25 minutes and then listens.",
     date: "2026-11-30",
     updated: "2026-12-22",
@@ -389,7 +389,7 @@ export const articles: Article[] = [
   },
   {
     slug: "leading-through-uncertainty",
-    title: "Leading a factory through uncertain times: Ravinder Goel's reflection as a manufacturer",
+    title: "Leading a factory through uncertain times: Ravinder Goel",
     description: "Ravinder Goel on rising costs, shifting supply chains and what a manufacturer can control: costs, discipline, systems and people.",
     date: "2026-12-01",
     updated: "2026-12-22",
@@ -474,7 +474,7 @@ export const articles: Article[] = [
   },
   {
     slug: "little-nap-franchise",
-    title: "Little Nap franchise: showroom size and investment for a recliner franchise in India",
+    title: "Little Nap franchise: recliner showroom size and investment",
     description: "In 2026 Ravinder Goel shared the basics of the Little Nap franchise model: a 1,500 to 2,500 sq. ft. showroom and an investment of ₹35 to ₹55 lakh.",
     date: "2026-12-03",
     updated: "2026-12-22",
@@ -793,19 +793,13 @@ export const articles: Article[] = [
   },
   {
     slug: "how-a-little-nap-recliner-is-made",
-    title: "How a recliner is made: inside Little Nap's recliner factories in India",
+    title: "How a recliner is made: inside Little Nap's factories",
     description: "What goes into a Little Nap recliner: teak and hardwood frame, no-sag springs, foam, Okin motor, leather, a 67-point inspection and the factories in Manesar and Dewas.",
     date: "2026-12-06",
     updated: "2027-01-02",
     minutes: 4,
     topic: "Guides",
-    keywords: [
-      "how recliners are made",
-      "recliner manufacturer in India",
-      "recliner factory India",
-      "made in India recliners",
-      "Little Nap factory",
-    ],
+    keywords: ["how recliners are made", "recliner manufacturer in India", "recliner factory India", "Little Nap factory"],
     quick: "A Little Nap recliner is made by hand at its factories in IMT Manesar, Haryana and Dewas, Madhya Pradesh. It has a teak and kiln-dried hardwood frame with no-sag springs, a lead-free mild steel mechanism, an Okin motor on motorised models, density-28 foam and a fabric, leatherette or leather cover. Each seat goes through a 67-point inspection, and most models take at least 15 days to make.",
     body: [
       {
@@ -1022,7 +1016,7 @@ export const articles: Article[] = [
   },
   {
     slug: "how-long-do-recliners-last-and-how-to-care-for-them",
-    title: "How long do recliners last? Recliner lifespan and how to care for one",
+    title: "How long do recliners last? Lifespan and care tips",
     description: "A recliner should last 10 to 15 years with care. Cleaning, sunlight, hardware checks and servicing for manual and motorised recliners, with Little Nap's warranty terms.",
     date: "2026-12-08",
     updated: "2026-12-22",
@@ -1255,13 +1249,7 @@ export const articles: Article[] = [
     updated: "2027-01-02",
     minutes: 3,
     topic: "Guides",
-    keywords: [
-      "recliner price in India",
-      "recliner price",
-      "recliner sofa price",
-      "motorised recliner price",
-      "recliner chair price",
-    ],
+    keywords: ["recliner price", "why are recliners expensive", "recliner price factors"],
     quick: "Recliner prices in India depend on whether the chair is manual or motorised, how many seats recline, the cover (fabric and leatherette cost less than leather), what is inside (frame, springs, foam and mechanism) and extras such as cup holders and USB ports. As one reference, Little Nap's single seater recliners were listed on littlenap.in in December 2026 from ₹21,000 to ₹52,700.",
     body: [
       {
@@ -1358,13 +1346,7 @@ export const articles: Article[] = [
     updated: "2026-12-22",
     minutes: 3,
     topic: "Guides",
-    keywords: [
-      "single seater recliner",
-      "3 seater recliner sofa",
-      "single vs 3 seater recliner",
-      "2 seater recliner sofa",
-      "recliner sofa set",
-    ],
+    keywords: ["single seater recliner", "single vs 3 seater recliner", "2 seater recliner sofa", "recliner sofa set"],
     quick: "A single seater recliner suits a corner, a bedroom, a reading spot or a small flat, often as one person's own chair. A 2 or 3 seater recliner sofa replaces the normal sofa and suits a family that watches TV together, and often only the end seats recline. Each reclining seat needs about 6 inches behind it and about 69 inches of length when open.",
     body: [
       {
@@ -1454,7 +1436,7 @@ export const articles: Article[] = [
   },
   {
     slug: "recliners-for-elderly-parents",
-    title: "Recliner for elderly parents: choosing a chair for senior citizens",
+    title: "Recliner for elderly parents: choosing one for seniors",
     description: "What to look for in a recliner for an elderly parent: seat height, sturdy arms, simple controls, one-touch return to upright, easy-clean covers and space to move.",
     date: "2026-12-10",
     updated: "2026-12-22",
@@ -1561,7 +1543,7 @@ export const articles: Article[] = [
   },
   {
     slug: "what-is-motion-furniture",
-    title: "What is motion furniture? Motion recliners and motion sofas explained",
+    title: "What is motion furniture? Motion recliners and sofas explained",
     description:
       "What is motion furniture, and what is a motion recliner or a motion sofa? Recliners, recliner sofas, loungers and swivel gliders explained, manual or motorised.",
     date: "2026-12-15",
@@ -1760,7 +1742,7 @@ export const articles: Article[] = [
   },
   {
     slug: "cinema-recliners-for-multiplexes",
-    title: "Cinema recliner seats: recliners, sliders and loungers for multiplexes",
+    title: "Cinema recliner seats for multiplexes: recliners and sliders",
     description:
       "Cinema recliner seats for multiplexes and single screens: recliner, slider and lounger seats, motorised options, recliner rows, tables and cup holders, from an Indian maker.",
     date: "2026-11-21",
@@ -1853,7 +1835,7 @@ export const articles: Article[] = [
   },
   {
     slug: "leather-leatherette-or-fabric-recliner",
-    title: "Leather, leatherette or fabric recliner: which recliner material is best?",
+    title: "Leather, leatherette or fabric recliner: which is best?",
     description: "Choosing a recliner cover: full leather, touch leather, leatherette and fabric compared for feel, heat, cleaning, children and pets, cost and colour choice.",
     date: "2026-11-22",
     updated: "2026-12-22",
@@ -1943,7 +1925,7 @@ export const articles: Article[] = [
   },
   {
     slug: "recliner-showrooms-delhi-ncr-north-india",
-    title: "Recliner showrooms in Delhi NCR and North India: where to try Little Nap recliners",
+    title: "Recliner showrooms in Delhi NCR and North India",
     description: "Where to see and try Little Nap recliners in North India: showrooms in Kirti Nagar and Ghitorni in New Delhi, Panipat, Agra, Ludhiana and Jaipur, and the factory in IMT Manesar.",
     date: "2026-12-13",
     updated: "2026-12-22",
@@ -2022,20 +2004,13 @@ export const articles: Article[] = [
   },
   {
     slug: "recliner-showrooms-south-west-central-india",
-    title: "Recliner showrooms in South, West and Central India: Bangalore to Indore",
+    title: "Recliner showrooms in South, West and Central India",
     description: "Where to see Little Nap recliners in Bangalore, Chennai, Coimbatore, Hyderabad, Puducherry, Mumbai, Pune, Ahmedabad, Surat, Vapi, Bhopal, Indore and Raipur, with what to check when you visit.",
     date: "2026-12-14",
     updated: "2026-12-22",
     minutes: 3,
     topic: "Guides",
-    keywords: [
-      "recliner showroom Bangalore",
-      "recliner showroom Hyderabad",
-      "recliner showroom Mumbai",
-      "recliner showroom Pune",
-      "recliner showroom Chennai",
-      "recliner showroom Indore",
-    ],
+    keywords: ["recliner showroom Hyderabad", "recliner showroom Mumbai", "recliner showrooms south india", "recliner showrooms west india"],
     quick: "Little Nap has recliner showrooms across South, West and Central India: Bangalore, Hyderabad, Chennai, Coimbatore and Puducherry in the South; Mumbai, Pune, Ahmedabad, Surat and Vapi in the West; and Bhopal, Indore and Raipur in the Centre. The Tamil Nadu showrooms are on +91 94432 12345, and the rest are on +91 88828 00600.",
     body: [
       {
@@ -2295,7 +2270,7 @@ export const articles: Article[] = [
   },
   {
     slug: "swivel-glider-and-rocker-recliners",
-    title: "Swivel, glider and rocker recliners: how each one works and who it suits",
+    title: "Swivel, glider and rocker recliners: how each one works",
     description: "How swivel, glider and rocker recliners work, which movements can be stopped or locked, and who each one suits, with details from Little Nap.",
     date: "2026-11-18",
     updated: "2026-12-22",
@@ -2375,7 +2350,7 @@ export const articles: Article[] = [
   },
   {
     slug: "recliner-delivery-and-installation",
-    title: "Recliner delivery and installation: how long it takes and what to expect",
+    title: "Recliner delivery and installation: timing and what to expect",
     description: "How long a made-to-order recliner takes, how it arrives in two parts, how it is put together at home, door width, sockets and after-sales service, with Little Nap's timelines.",
     date: "2026-11-17",
     updated: "2026-12-22",
@@ -2456,7 +2431,7 @@ export const articles: Article[] = [
   },
   {
     slug: "made-to-order-recliners",
-    title: "Made-to-order recliners: how to customise a recliner for you and your room",
+    title: "Made-to-order recliners: how to customise your recliner",
     description: "What you can choose on a made-to-order recliner: seat width, arm height, firmness, cover and colour, motors, USB ports and cup holders, and how long it takes, with Little Nap's options.",
     date: "2026-11-16",
     updated: "2026-12-22",
@@ -2631,7 +2606,7 @@ export const articles: Article[] = [
   },
   {
     slug: "best-single-seater-recliners-little-nap-2026",
-    title: "Best single seater recliners from Little Nap in 2026: models, prices and who each one suits",
+    title: "Best single seater recliners in India 2026: Little Nap models",
     description: "Little Nap's single seater recliners compared: Otium, Swift, Versatil, Livo, Quotium, Helios, Quies, Galaxy, Amet, Avion and Urbania. How each one moves, what stands out, prices and how to pick.",
     date: "2026-12-16",
     updated: "2026-12-22",
@@ -2960,7 +2935,7 @@ export const articles: Article[] = [
   },
   {
     slug: "power-recliner-motor-life-and-problems",
-    title: "How long do power recliner motors last, and what to do when one stops working",
+    title: "Power recliner motor life: how long it lasts and fixes",
     description: "How long a power recliner motor lasts, what shortens its life, the motor warranty, and a simple check-list for a power recliner that won't move, before you call service.",
     date: "2026-12-18",
     updated: "2026-12-22",
@@ -3099,7 +3074,7 @@ export const articles: Article[] = [
   },
   {
     slug: "recliners-for-small-apartments",
-    title: "Recliners for small apartments: how to fit one into a compact Indian home",
+    title: "Recliners for small apartments: fitting one in a compact home",
     description: "How to fit a recliner into a small flat: space needed behind and in front, which types need the least room, single seaters, sliders, corners, door width and a measuring checklist.",
     date: "2026-12-19",
     updated: "2026-12-22",
@@ -3228,7 +3203,7 @@ export const articles: Article[] = [
   },
   {
     slug: "recliner-showroom-bangalore",
-    title: "Recliner showroom in Bangalore: trying Little Nap recliners in the city",
+    title: "Recliner showroom in Bangalore: Little Nap in Koramangala",
     description: "Visiting the Little Nap Recliners showroom in Bangalore (Bengaluru): which models to try, sizes to ask for, covers for Bangalore's weather, what to measure first, and how to reach the showroom.",
     date: "2026-12-20",
     updated: "2026-12-22",
@@ -3356,18 +3331,13 @@ export const articles: Article[] = [
   },
   {
     slug: "recliner-showrooms-tamil-nadu",
-    title: "Recliner showrooms in Chennai and Coimbatore: Little Nap in Tamil Nadu",
+    title: "Recliner showrooms in Tamil Nadu: Chennai and Coimbatore",
     description: "Little Nap Recliners in Tamil Nadu: showrooms in Chennai and Coimbatore, the number to call, what to try, which cover suits the heat and humidity, and what to measure first.",
     date: "2026-12-21",
     updated: "2026-12-22",
     minutes: 3,
     topic: "Guides",
-    keywords: [
-      "recliner showroom Chennai",
-      "recliner showroom Coimbatore",
-      "recliners in Tamil Nadu",
-      "recliner shop Chennai",
-    ],
+    keywords: ["recliner showroom Coimbatore", "recliners in Tamil Nadu", "recliner shop Chennai"],
     quick: "Little Nap has two showrooms in Tamil Nadu, in Chennai and Coimbatore, both on +91 94432 12345. For the heat and humidity, compare fabric and leatherette side by side, and keep the chair a few inches off damp walls at home.",
     body: [
       {
@@ -3481,7 +3451,7 @@ export const articles: Article[] = [
   },
   {
     slug: "recliner-showroom-kirti-nagar-delhi",
-    title: "Buying a recliner in Kirti Nagar, Delhi: a guide to the Little Nap showroom",
+    title: "Little Nap Recliners Kirti Nagar, Delhi: showroom guide",
     description: "Shopping for a recliner in Kirti Nagar, Delhi's furniture market: how to compare recliners like for like, what to look for underneath, questions to ask, the Little Nap showroom and the second Delhi showroom in Ghitorni.",
     date: "2026-12-22",
     updated: "2026-12-22",
@@ -3624,7 +3594,7 @@ export const articles: Article[] = [
   },
   {
     slug: "recliner-showrooms-ahmedabad-vapi-gujarat",
-    title: "Recliner showrooms in Ahmedabad, Surat and Vapi: Little Nap in Gujarat",
+    title: "Recliner showrooms in Gujarat: Ahmedabad, Surat and Vapi",
     description: "Where to try Little Nap recliners in Gujarat: the Ahmedabad, Surat and Vapi showrooms, what to sit in, which cover suits Gujarat's hot summers, what to measure and how ordering works.",
     date: "2026-11-08",
     updated: "2026-12-22",
@@ -3900,19 +3870,13 @@ export const articles: Article[] = [
   },
   {
     slug: "little-nap-dewas-factory-indore-bhopal-showrooms",
-    title: "Little Nap in Madhya Pradesh: the Dewas factory and showrooms in Indore and Bhopal",
+    title: "Little Nap in Madhya Pradesh: Dewas factory, Indore, Bhopal",
     description: "Little Nap Recliners in Central India: the Dewas factory in Madhya Pradesh, the Indore, Bhopal and Raipur showrooms, what to try, what to ask and how ordering works.",
     date: "2026-11-10",
     updated: "2026-12-22",
     minutes: 3,
     topic: "Guides",
-    keywords: [
-      "Little Nap Dewas",
-      "recliner factory Dewas",
-      "recliner showroom Indore",
-      "recliner showroom Bhopal",
-      "recliner manufacturer Madhya Pradesh",
-    ],
+    keywords: ["Little Nap Dewas", "recliner factory Dewas", "recliner showroom Bhopal", "recliner manufacturer Madhya Pradesh"],
     quick: "Little Nap Recliners makes recliners at its own factory in Dewas, Madhya Pradesh, as well as at IMT Manesar in Haryana. In Central India you can try them at the showrooms in Indore, Bhopal and Raipur, all on +91 88828 00600.",
     body: [
       {
@@ -4146,13 +4110,7 @@ export const articles: Article[] = [
     updated: "2026-12-22",
     minutes: 3,
     topic: "Guides",
-    keywords: [
-      "recliner showroom Mumbai",
-      "recliner showroom Pune",
-      "recliner shop Mumbai",
-      "recliners for Mumbai flats",
-      "recliner sofa Pune",
-    ],
+    keywords: ["recliner showroom Mumbai", "recliner shop Mumbai", "recliners for Mumbai flats", "recliner sofa Pune"],
     quick: "Little Nap Recliners has showrooms in Mumbai and Pune, both on +91 88828 00600, with directions on our showrooms page. For a compact flat, try a single seater or a slider, and measure for the chair fully open. In Mumbai's humid weather, keep any recliner a few inches off damp walls.",
     body: [
       {
@@ -4391,7 +4349,7 @@ export const articles: Article[] = [
   },
   {
     slug: "recliner-showroom-hyderabad",
-    title: "Recliner showroom in Hyderabad: trying Little Nap recliners in the city",
+    title: "Recliner showroom in Hyderabad: Little Nap in Banjara Hills",
     description: "Visiting the Little Nap Recliners showroom in Hyderabad: which models to try, recliner sofas and home theatre seating, covers for Hyderabad's summers, what to measure and how ordering works.",
     date: "2026-11-14",
     updated: "2026-12-22",
@@ -4512,7 +4470,7 @@ export const articles: Article[] = [
   },
   {
     slug: "recliner-market-in-india-2026",
-    title: "Recliner market in India 2026: market size, TAM, CAGR and key players",
+    title: "Recliner market in India 2026: size, TAM, CAGR, key players",
     description:
       "Recliner market in India 2026: market size (TAM), growth rate (CAGR), segments, key players and what drives demand, with named sources and figures in ₹ crore and USD.",
     date: "2026-11-07",
@@ -4568,7 +4526,7 @@ export const articles: Article[] = [
   },
   {
     slug: "motorised-recliner-power-cut-inverter",
-    title: "Motorised recliner and power cuts: will a power recliner run on an inverter?",
+    title: "Motorised recliner and power cuts: will it run on an inverter?",
     description:
       "What happens to a motorised recliner in a power cut, whether it runs on a home inverter, how much electricity it uses, and how to protect the motor from voltage spikes.",
     date: "2026-12-23",
@@ -4607,7 +4565,7 @@ export const articles: Article[] = [
   },
   {
     slug: "manual-recliner-problems-and-fixes",
-    title: "Recliner not working? Won't recline, won't close or footrest won't lock",
+    title: "Recliner not working? Won't recline, close or lock: fixes",
     description:
       "Why a recliner won't recline, won't close or go down, or why the footrest stopped working or won't lock, with safe checks you can do at home and when to call service.",
     date: "2026-12-24",
@@ -4652,7 +4610,7 @@ export const articles: Article[] = [
   },
   {
     slug: "recliner-for-tall-and-heavy-people",
-    title: "Recliner for tall and heavy people: size, weight capacity and what to check",
+    title: "Recliner for tall and heavy people: size and weight capacity",
     description:
       "Choosing a recliner if you are tall or heavy: weight ratings, seat width, footrest length, firmness and arm height, with the sizes Little Nap makes to order.",
     date: "2026-12-25",
@@ -4729,7 +4687,7 @@ export const articles: Article[] = [
   },
   {
     slug: "recliner-showroom-jaipur",
-    title: "Recliner showroom in Jaipur: trying Little Nap recliners in Rajasthan",
+    title: "Recliner showroom in Jaipur: Little Nap Recliners, Rajasthan",
     description:
       "Visiting the Little Nap Recliners showroom in Jaipur: what to sit in, which cover suits Rajasthan's heat and dust, what to measure, questions to ask and how ordering works.",
     date: "2026-12-27",
@@ -4770,7 +4728,7 @@ export const articles: Article[] = [
   },
   {
     slug: "recliner-features-explained",
-    title: "Recliner features explained: headrest motor, USB ports, cup holders and more",
+    title: "Recliner features explained: headrest motor, cup holders",
     description:
       "What each recliner feature does and whether you need it: single, dual and triple motors, headrest motors, USB ports, cup and chiller glass holders, swivel and glide, lounger storage and one-touch upright.",
     date: "2026-12-28",
@@ -4808,7 +4766,7 @@ export const articles: Article[] = [
   },
   {
     slug: "how-to-buy-a-recliner-online-in-india",
-    title: "How to buy a recliner online in India: what to check before you order",
+    title: "How to buy a recliner online in India: what to check",
     description:
       "Buying a recliner online in India: what to measure, how to judge comfort without sitting in it, the warranty and service questions to ask, delivery times, and when a video call or showroom visit helps.",
     date: "2026-12-29",
@@ -4886,7 +4844,7 @@ export const articles: Article[] = [
   },
   {
     slug: "recliner-showroom-ludhiana-punjab",
-    title: "Recliner showroom in Ludhiana: trying Little Nap recliners in Punjab",
+    title: "Recliner showroom in Ludhiana: Little Nap Recliners, Punjab",
     description:
       "Visiting the Little Nap Recliners showroom in Ludhiana on Pakhowal Road: address, timings, what to try, which cover suits Punjab's hot summers and cold winters, and how ordering works.",
     date: "2026-12-31",
@@ -4927,7 +4885,7 @@ export const articles: Article[] = [
   },
   {
     slug: "where-to-place-a-recliner-in-living-room",
-    title: "Where to place a recliner in the living room: space, layout and simple rules",
+    title: "Where to place a recliner in the living room: space and layout",
     description:
       "How to place a recliner in an Indian living room: how much space it needs behind and in front, where it sits best with the TV and sofa, plug points for motorised chairs, sunlight, AC and walkways.",
     date: "2027-01-01",
@@ -4966,7 +4924,7 @@ export const articles: Article[] = [
   },
   {
     slug: "recliner-showroom-panipat",
-    title: "Recliner showroom in Panipat: trying Little Nap recliners on GT Road",
+    title: "Recliner showroom in Panipat: Little Nap on GT Road",
     description:
       "Visiting the Little Nap Recliners showroom in Panipat on GT Road: address, timings and week off, what to try, which cover suits Haryana's dust and heat, and how ordering works.",
     date: "2027-01-02",
@@ -6075,7 +6033,7 @@ export const articles: Article[] = [
     minutes: 3,
     topic: "Guides",
     quick: "Little Nap recliners are made in India in our own factories at IMT Manesar in Haryana and Dewas in Madhya Pradesh, with capacity for 5,000 recliners a month. Most chairs are made to order, so seat width, arm height and cover can be set for each home. Service is done at your home within 7 working days.",
-    keywords: ["made in India recliners", "Indian recliner manufacturer", "recliner manufacturer in India", "recliner factory India", "Indian recliner brand"],
+    keywords: ["made in India recliners", "Indian recliner manufacturer", "Indian recliner brand"],
     body: [
       { p: ["Ravinder Goel started Little Nap Recliners on 15 July 2011. [The observation behind Little Nap](/journal/the-observation-behind-little-nap) tells how the idea began. Fifteen years later we still make our recliners ourselves, here in India. A team of more than 470 people makes, sells and services them. This guide explains, as plainly as we can, what that means for you as a buyer."] },
       { h: "Little Nap at a glance", table: {"head": ["", "Details"], "rows": [["Started", "15 July 2011, by Ravinder Goel"], ["Factories", "IMT Manesar, Haryana and Dewas, Madhya Pradesh"], ["Capacity", "5,000 recliners a month"], ["Team", "470+ people"], ["Showrooms", "19"], ["Cinema seating", "Recliners in 1,300+ cinema screens"], ["Partnership", "Exclusive La-Z-Boy partner in India"]]} },
@@ -11479,7 +11437,7 @@ export const articles: Article[] = [
     minutes: 3,
     topic: "Guides",
     quick: "La-Z-Boy recliners in India are brought to Indian homes through Little Nap Recliners, La-Z-Boy's exclusive partner in India since April 2020. La-Z-Boy has its own segment on littlenap.in. Call +91 88828 00600 or ask at a Little Nap showroom which La-Z-Boy models you can see and what they cost.",
-    keywords: ["La-Z-Boy recliners in India", "La-Z-Boy India", "La-Z-Boy recliner price India", "buy La-Z-Boy recliner", "La-Z-Boy showroom India"],
+    keywords: ["La-Z-Boy recliners in India", "La-Z-Boy recliner price India", "buy La-Z-Boy recliner", "La-Z-Boy showroom India", "buy la-z-boy recliner india"],
     body: [
       { p: ["Many people in India know the name La-Z-Boy long before they sit in one. Little Nap is the brand's exclusive partner in India, so the way to a La-Z-Boy chair here runs through our showrooms and our team. If you are looking for one, this guide explains where to try it and what to ask. The story of how the partnership began is told in [La-Z-Boy in India](/journal/la-z-boy-in-india)."] },
       { h: "La-Z-Boy and Little Nap: a short timeline", table: {"head": ["When", "What happened"], "rows": [["1927", "Cousins Edward Knabusch and Edwin Shoemaker start La-Z-Boy in Monroe, Michigan"], ["1998", "La-Z-Boy Thailand begins as a joint venture with Thai and New Zealand partners"], ["2004", "A new factory is built in Chon Buri province, Thailand"], ["April 2020", "Little Nap signs its first contract and becomes La-Z-Boy's exclusive partner in India"], ["12 December 2022", "La-Z-Boy visits Little Nap for the first time to meet the team"], ["March 2023", "Little Nap's team attends a La-Z-Boy conference and receives a partner recognition award"], ["20 April 2023", "A contract ceremony is held at Little Nap's office with La-Z-Boy's Asia team"]]} },
@@ -11514,7 +11472,7 @@ export const articles: Article[] = [
     minutes: 3,
     topic: "Guides",
     quick: "A recliner showroom business in India starts with the customer: people want to sit in a recliner before they buy, so the showroom, the location and the service after the sale matter most. Decide whether to build your own brand or join a maker as a franchise partner. Talk to the brand and visit its showrooms before you commit any money.",
-    keywords: ["recliner showroom business", "recliner franchise India", "furniture showroom business", "start a furniture business India", "recliner dealership"],
+    keywords: ["recliner showroom business", "furniture showroom business", "start a furniture business India", "recliner dealership"],
     body: [
       { p: ["Ravinder Goel started Little Nap in July 2011. Today there are 19 showrooms. One of the questions we hear most often from visitors is how to open one. We cannot tell you whether a business will work in your city, but we can share what we have learnt about what customers expect from a recliner showroom."] },
       { h: "Why a recliner showroom business is different", list: ["**People want to try before they buy.** A recliner is chosen by sitting, reclining and feeling the cover, so the showroom does most of the selling.", "**Chairs need space.** A recliner fully back is about 69 inches long, so a floor that looks big when chairs are upright fills up fast.", "**Motorised chairs need demonstration.** Customers want to see the handset work and ask about power cuts.", "**Delivery is part of the product.** Recliners arrive in parts and are put together in the customer's home.", "**Service lasts for years.** A buyer may call about a chair long after the sale. The showroom is where they turn."] },

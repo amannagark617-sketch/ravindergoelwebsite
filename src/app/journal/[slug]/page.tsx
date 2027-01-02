@@ -50,6 +50,27 @@ function links(text: string): ReactNode[] {
   if (last < text.length) parts.push(text.slice(last));
   return parts;
 }
+// Live posts on the same topic, found by shared words in their titles and search phrases, so every
+// guide is linked from the guides closest to it, not only from the ones written to link to it.
+const STOP = new Set("a an and the of for in on to is it your you with how what which why vs or at by from do does can are be india indian little nap recliner recliners guide".split(" "));
+const words = (x: { title: string; keywords?: string[] }) =>
+  new Set(`${x.title} ${(x.keywords ?? []).join(" ")}`.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !STOP.has(w)));
+function similar(a: (typeof articles)[number], skip: Set<string>, n = 3) {
+  const mine = words(a);
+  return articles
+    .filter((b) => b.slug !== a.slug && isPublished(b) && !skip.has(`/journal/${b.slug}`))
+    .map((b) => {
+      const theirs = words(b);
+      let shared = 0;
+      theirs.forEach((w) => mine.has(w) && shared++);
+      return { b, score: shared / Math.sqrt(theirs.size * mine.size || 1) };
+    })
+    .filter((x) => x.score > 0)
+    .sort((x, y) => y.score - x.score || (x.b.date < y.b.date ? 1 : -1))
+    .slice(0, n)
+    .map((x) => ({ label: x.b.title, href: `/journal/${x.b.slug}` }));
+}
+
 export const dynamicParams = true;
 
 export function generateStaticParams() {
@@ -62,7 +83,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!a || !isPublished(a)) return {};
   const img = existsSync(path.join(process.cwd(), "public/images/journal", `${a.slug}.jpg`)) ? `${SITE}/images/journal/${a.slug}.jpg` : `${SITE}/images/journal-fallback.jpg`;
   return {
-    title: a.title,
+    // Long titles skip the " | Ravinder Goel" ending so Google shows the whole title.
+    title: a.title.length > 44 ? { absolute: a.title } : a.title,
     description: a.description,
     alternates: { canonical: `/journal/${a.slug}` },
     ...(a.keywords?.length ? { keywords: a.keywords } : {}),
@@ -231,7 +253,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           </ul>
           <h2>Related on this site</h2>
           <ul>
-            {a.related.filter((r) => isLive(r.href)).map((r) => (
+            {[...a.related.filter((r) => isLive(r.href)), ...similar(a, new Set(a.related.map((r) => r.href)))].map((r) => (
               <li key={r.href}>
                 <Link href={r.href}>{r.label}</Link>
               </li>
