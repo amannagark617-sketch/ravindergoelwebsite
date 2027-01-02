@@ -246,7 +246,7 @@ export const articles: Article[] = [
     title: "La-Z-Boy in India: how Little Nap became La-Z-Boy's exclusive partner",
     description: "La-Z-Boy, the American brand that invented the recliner, made Little Nap its exclusive partner in India in April 2020. What the partnership is and how it started.",
     date: "2026-11-28",
-    updated: "2026-12-22",
+    updated: "2027-01-02",
     minutes: 3,
     topic: "Partnerships",
     keywords: [
@@ -282,6 +282,7 @@ export const articles: Article[] = [
       { label: "Little Nap: La-Z-Boy at Little Nap", href: "https://www.littlenap.in/about-lazyboy" },
     ],
     related: [
+      { label: "Recliner market in India 2026", href: "/journal/recliner-market-in-india-2026" },
       { label: "La-Z-Boy in India: the full story", href: "/la-z-boy" },
       { label: "Little Nap recliners", href: "/recliners" },
       { label: "The Little Nap story", href: "/little-nap" },
@@ -434,7 +435,7 @@ export const articles: Article[] = [
     title: "Fifteen years of Little Nap: Ravinder Goel's note of thanks",
     description: "On 15 July 2026 Little Nap Recliners completed 15 years. Ravinder Goel marked the day with thanks to his team, customers, dealers, suppliers, family and mentors.",
     date: "2026-12-02",
-    updated: "2026-12-22",
+    updated: "2027-01-02",
     minutes: 2,
     topic: "Milestones",
     keywords: ["Little Nap 15 years", "Little Nap Recliners anniversary", "Ravinder Goel", "Little Nap since 2011"],
@@ -465,6 +466,7 @@ export const articles: Article[] = [
       },
     ],
     related: [
+      { label: "Recliner market in India 2026", href: "/journal/recliner-market-in-india-2026" },
       { label: "His journey", href: "/journey" },
       { label: "The Little Nap story", href: "/little-nap" },
       { label: "Little Nap recliners", href: "/recliners" },
@@ -794,7 +796,7 @@ export const articles: Article[] = [
     title: "How a recliner is made: inside Little Nap's recliner factories in India",
     description: "What goes into a Little Nap recliner: teak and hardwood frame, no-sag springs, foam, Okin motor, leather, a 67-point inspection and the factories in Manesar and Dewas.",
     date: "2026-12-06",
-    updated: "2026-12-22",
+    updated: "2027-01-02",
     minutes: 4,
     topic: "Guides",
     keywords: [
@@ -861,6 +863,7 @@ export const articles: Article[] = [
           "The chair travels in two parts, the backrest and the seat. At your home the backrest bracket slides into the seat's KD fitting, and you'll hear it lock. Little Nap says on-site service is provided within 7 working days.",
         ],
       },
+      { p: ["For the bigger picture of who buys recliners in India and how fast the market is growing, read [recliner market in India 2026](/journal/recliner-market-in-india-2026)."] },
       {
         h: "A recliner manufacturer for homes and cinemas",
         p: [
@@ -898,6 +901,7 @@ export const articles: Article[] = [
       { label: "Little Nap Recliners", href: "https://www.littlenap.in" },
     ],
     related: [
+      { label: "Recliner market in India 2026", href: "/journal/recliner-market-in-india-2026" },
       { label: "Made-to-order recliners", href: "/journal/made-to-order-recliners" },
       { label: "Little Nap recliners", href: "/recliners" },
       { label: "The Little Nap story", href: "/little-nap" },
@@ -1248,7 +1252,7 @@ export const articles: Article[] = [
     title: "Recliner price in India: what decides what you pay",
     description: "Why one recliner costs more than another: manual or motorised, number of seats, fabric or leather, frame, motors and extras, and how to compare prices fairly.",
     date: "2026-12-09",
-    updated: "2026-12-22",
+    updated: "2027-01-02",
     minutes: 3,
     topic: "Guides",
     keywords: [
@@ -1339,6 +1343,7 @@ export const articles: Article[] = [
       },
     ],
     related: [
+      { label: "Recliner market in India 2026", href: "/journal/recliner-market-in-india-2026" },
       { label: "Recliner delivery and installation", href: "/journal/recliner-delivery-and-installation" },
       { label: "Little Nap recliners", href: "/recliners" },
       { label: "Manual vs motorised recliners", href: "/journal/manual-vs-motorised-recliners" },
@@ -1617,6 +1622,7 @@ export const articles: Article[] = [
       },
       { h: "What is a motion recliner?", p: ["A motion recliner is simply a recliner chair: the back tilts, the footrest rises and, in some models, the seat swivels or glides. A manual motion recliner moves with a lever or a push back and has 3 positions on Little Nap's chairs. A motorised one moves with buttons and stops at any angle."] },
       { h: "What is a motion sofa?", p: ["A motion sofa looks like a normal sofa, but one or more of its seats recline on their own mechanisms. A 3 seater motion sofa often has reclining seats at each end and a fixed seat in the middle, though this varies by model. [Recliner sofa vs normal sofa](/journal/recliner-sofa-vs-normal-sofa) compares the two."] },
+      { p: ["Recliners are still a small but growing part of Indian furniture. [Recliner market in India 2026](/journal/recliner-market-in-india-2026) looks at the market size, growth and what is driving demand."] },
       {
         h: "Buying motion furniture in India",
         p: [
@@ -1655,6 +1661,7 @@ export const articles: Article[] = [
       { label: "Little Nap: multiplex recliners", href: "https://www.littlenap.in/multiplex-recliners" },
     ],
     related: [
+      { label: "Recliner market in India 2026", href: "/journal/recliner-market-in-india-2026" },
       { label: "Little Nap recliners", href: "/recliners" },
       { label: "Manual vs motorised recliners", href: "/journal/manual-vs-motorised-recliners" },
       { label: "Single seater or 3-seater recliner", href: "/journal/single-seater-vs-three-seater-recliner" },
@@ -1838,6 +1845,7 @@ export const articles: Article[] = [
       { label: "Little Nap Recliners", href: "https://www.littlenap.in" },
     ],
     related: [
+      { label: "Recliner market in India 2026", href: "/journal/recliner-market-in-india-2026" },
       { label: "Recliners in 1,300 cinema screens", href: "/journal/recliners-in-1300-cinema-screens" },
       { label: "Home theatre recliners: how to plan your room", href: "/journal/home-theatre-recliners-how-to-plan" },
       { label: "The Little Nap story", href: "/little-nap" },
@@ -3842,6 +3850,7 @@ export const articles: Article[] = [
         ],
       },
       { h: "Why are recliners so expensive?", p: ["A recliner is a machine as well as a chair. It has a steel mechanism that moves every time you sit back, foam that has to keep its shape for years, a cover cut and stitched to fit moving parts and, in a motorised chair, a motor, handset and wiring. Most good recliners are also made to order, and the price includes delivery, assembly at home, a warranty and service.", "That is why a recliner costs more than a fixed chair of the same size. [What decides the price of a recliner](/journal/what-decides-the-price-of-a-recliner) goes through each part."] },
+      { p: ["More Indian families are asking the same question each year. [Recliner market in India 2026](/journal/recliner-market-in-india-2026) shows how demand is growing and why."] },
       {
         h: "The short answer",
         p: [
@@ -3883,6 +3892,7 @@ export const articles: Article[] = [
       { label: "Little Nap living room recliners", href: "https://www.littlenap.in/living-room-recliners" },
     ],
     related: [
+      { label: "Recliner market in India 2026", href: "/journal/recliner-market-in-india-2026" },
       { label: "Recliner sofa or normal sofa", href: "/journal/recliner-sofa-vs-normal-sofa" },
       { label: "What decides the price of a recliner", href: "/journal/what-decides-the-price-of-a-recliner" },
       { label: "Manual vs motorised recliners", href: "/journal/manual-vs-motorised-recliners" },
@@ -4502,19 +4512,24 @@ export const articles: Article[] = [
   },
   {
     slug: "recliner-market-in-india-2026",
-    title: "Recliner market in India 2026: size, growth, demand and what buyers want",
+    title: "Recliner market in India 2026: market size, TAM, CAGR and key players",
     description:
-      "The recliner market in India in 2026: market size and growth forecasts, what is driving demand, where it comes from, price bands, what buyers look for, challenges and the outlook to 2034, from a recliner maker's view.",
+      "Recliner market in India 2026: market size (TAM), growth rate (CAGR), segments, key players and what drives demand, with named sources and figures in ₹ crore and USD.",
     date: "2026-11-07",
-    updated: "2026-12-22",
+    updated: "2027-01-02",
     minutes: 4,
     topic: "Guides",
-    quick: "The recliner chair market in India was worth about ₹3,850 crore (USD 416.8 million) in 2025 and is forecast to reach about ₹5,620 crore (USD 608.0 million) by 2034, growing at around 4% a year, according to IMARC Group. It sits inside a much larger Indian furniture market of about ₹2,70,600 crore (USD 29.27 billion). Demand is driven by rising incomes, city living, a focus on comfort and health, home makeovers and working from home, and comes mainly from living rooms, home theatres and cinemas.",
-    keywords: ["recliner market in India", "recliner market India 2026", "recliner market size India", "recliner industry in India", "recliner demand in India", "recliner sofa market India", "recliner chair market India"],
+    quick: "The recliner market in India, the total addressable market (TAM) for recliner chairs, was worth about ₹3,850 crore (USD 416.8 million) in 2025 and is forecast to reach about ₹5,620 crore (USD 608.0 million) by 2034, a CAGR of about 4.07%, according to IMARC Group. It is segmented by product type, seating, material, sales channel, end use and region. Demand is driven by rising incomes, city living, comfort and health, home makeovers and working from home.",
+    keywords: ["recliner market in India", "recliner market TAM India", "recliner market CAGR India", "recliner market segments", "key players recliner market India", "recliner market India 2026", "recliner market size India", "recliner industry in India", "recliner demand in India", "recliner sofa market India", "recliner chair market India"],
     body: [
       { p: ["In July 2011 I started Little Nap with a ₹5 lakh loan, a 600 sq. ft. display area in New Delhi and a team of three. Today Little Nap makes recliners in two factories, sells them through 19 showrooms and has seats in more than 1,300 cinema screens. Over those years the recliner has been steadily becoming a regular part of the Indian living room.", "This guide puts the published market numbers next to what we see as a maker: how big the recliner market in India is, how fast it is growing, what is driving demand, who is buying and what they look for in 2026."] },
       { h: "How big is the recliner market in India?", p: ["Market research firms size the recliner market differently, because some count only recliner chairs and others include recliner sofas, loungers and cinema seating. Treat every figure as an estimate. The two most useful starting points are below."], table: {"head": ["Measure", "Figure", "Source"], "rows": [["India recliner chair market, 2025", "about ₹3,850 crore (USD 416.8 million)", "IMARC Group"], ["Forecast for 2034", "about ₹5,620 crore (USD 608.0 million)", "IMARC Group"], ["Growth rate, 2026 to 2034", "4.07% a year (CAGR)", "IMARC Group"], ["India furniture market, 2025", "about ₹2,70,600 crore (USD 29.27 billion)", "Mordor Intelligence"], ["India furniture market, 2031 forecast", "about ₹4,20,900 crore (USD 45.52 billion)", "Mordor Intelligence"], ["Furniture growth rate, 2026 to 2031", "7.63% a year (CAGR)", "Mordor Intelligence"]], "caption": "Each firm's figures, read in December 2026, converted at ₹92.46 to the US dollar (22 Dec 2026) and rounded."} },
       { p: ["Put simply, recliners are still a small part of Indian furniture, a little over 1% of the whole market by these numbers. That is why the growth matters: there is a long way to go before a recliner is as common in Indian homes as a sofa."] },
+      { h: "Recliner market in India: TAM, SAM and SOM", p: ["TAM, SAM and SOM are three ways of sizing a market from the outside in. TAM is the total addressable market: every rupee spent on recliners in India. SAM is the serviceable addressable market: the part a business can actually reach with its products, price band, cities and sales channels. SOM is the serviceable obtainable market: the share it can realistically win.", "Only TAM has a published figure. SAM and SOM depend on the business, so each company works them out for itself."], table: {"head": ["Measure", "What it means for recliners", "Figure"], "caption": "TAM from IMARC Group's India recliner chair market figure for 2025, converted at ₹92.46 to the US dollar and rounded. SAM and SOM are different for every business.", "rows": [["TAM", "All recliner chair sales in India", "About ₹3,850 crore (USD 416.8 million), 2025"], ["SAM", "The cities, price bands and channels a business serves", "Works out from the TAM for each business"], ["SOM", "The share that business can win in the next few years", "A part of its SAM"]]} },
+      { h: "How to estimate SAM and SOM for a recliner business", steps: ["Start from the TAM, the total recliner market in India.", "Keep only the regions you sell in. IMARC splits the market into North, South, East and West India.", "Keep only your price band and product types, for example motorised single seaters or home theatre seating.", "Keep only the channels you use, such as your own showrooms, furniture stores or online.", "What is left is your SAM. Your SOM is the part of it you can win with your showrooms, sales team and capacity."] },
+      { h: "Recliner market CAGR in India", p: ["IMARC Group expects the India recliner chair market to grow at about 4.07% a year (CAGR) from 2026 to 2034. Mordor Intelligence expects the wider Indian furniture market to grow at about 7.63% a year from 2026 to 2031. The two figures measure different things and come from different firms, so compare them with care."] },
+      { h: "Recliner market segments in India", table: {"head": ["Segment", "Categories"], "caption": "Segments as IMARC Group divides the India recliner chair market.", "rows": [["Product type", "Wall hugging, push back, massage, riser and others"], ["Seating", "Single seater and multi seater"], ["Material", "Leather, fabric and others"], ["Sales channel", "Furniture and furnishing stores, hypermarkets, online and others"], ["End use", "Residential, commercial and others"], ["Region", "North, South, East and West India"]]} },
+      { h: "Key players in the Indian recliner market", p: ["The market has a few kinds of players: national furniture brands that sell recliners alongside sofas and beds; specialist recliner makers with their own factories and showrooms, such as Little Nap Recliners; global recliner brands sold through Indian partners, such as La-Z-Boy, whose exclusive partner in India has been Little Nap since April 2020; online marketplaces and direct-to-home brands; and regional makers and importers.", "Commercial buyers such as cinemas, hospitals, hotels and offices usually buy from makers that can plan a layout, make to order and service seats on site."] },
       { h: "What is driving recliner demand in India", list: ["**Rising incomes.** More households can spend on comfort, not only on the basic sofa set.", "**City living.** Flats in growing cities need furniture that does more in less space, and a single recliner or a recliner sofa often replaces an armchair.", "**Comfort and health.** Buyers increasingly ask for back and leg support, a headrest they can adjust and a chair that helps an older parent get up.", "**Home makeovers.** When families redo a living room or build a home theatre, recliners are now part of the plan from the start.", "**Working from home.** People spend more hours at home and want one seat that is comfortable for long stretches."] },
       { p: ["IMARC Group names the same drivers: growing disposable incomes, urbanisation, the demand for comfortable home furniture, health awareness and working from home."] },
       { h: "Where the demand comes from", table: {"head": ["Segment", "What buyers want", "What it means for makers"], "rows": [["Living rooms", "Single seaters, recliner sofas, 3+1+1 and 3+2+1 sets", "Choice of sizes, covers and colours"], ["Home theatres", "Rows of recliners with cup holders and motors", "Planning help and made-to-measure seating"], ["Cinemas and multiplexes", "Durable recliner seating for many shows a day", "Strong frames, mechanisms and fast service"], ["Older parents", "Motorised chairs that bring the user upright", "Simple controls and a reliable motor"]]} },
@@ -4527,6 +4542,11 @@ export const articles: Article[] = [
       { h: "Outlook to 2030 and beyond", p: ["IMARC Group expects the recliner chair market in India to grow at about 4% a year to 2034, while Mordor Intelligence expects the wider furniture market to grow at about 7.6% a year to 2031. In our view the next stage of growth will come from smaller cities, from home theatres and from families buying for older parents, and it will go to makers who let people try the chair, build it to their size and look after it once it is home."] },
     ],
     faq: [
+      { q: "What is the TAM of the recliner market in India?", a: "About ₹3,850 crore (USD 416.8 million) in 2025 for recliner chairs, according to IMARC Group. SAM and SOM depend on each business." },
+      { q: "What is the CAGR of the recliner market in India?", a: "About 4.07% a year from 2026 to 2034, according to IMARC Group." },
+      { q: "What are the segments of the recliner market in India?", a: "IMARC Group segments it by product type, seating, material, sales channel, end use and region." },
+      { q: "Who are the key players in the Indian recliner market?", a: "National furniture brands, specialist recliner makers with their own factories such as Little Nap Recliners, global brands through Indian partners such as La-Z-Boy, online brands, and regional makers and importers." },
+      { q: "What is the recliner market size in India?", a: "About ₹3,850 crore (USD 416.8 million) in 2025 for recliner chairs, forecast to reach about ₹5,620 crore (USD 608.0 million) by 2034, according to IMARC Group." },
       { q: "How big is the recliner market in India?", a: "IMARC Group puts the India recliner chair market at about ₹3,850 crore (USD 416.8 million) in 2025." },
       { q: "How fast is the recliner market in India growing?", a: "IMARC Group forecasts growth of about 4.07% a year from 2026 to 2034, reaching about ₹5,620 crore (USD 608.0 million)." },
       { q: "How big is the furniture market in India?", a: "Mordor Intelligence puts it at about ₹2,70,600 crore (USD 29.27 billion) in 2025, rising to about ₹4,20,900 crore (USD 45.52 billion) by 2031." },
@@ -5207,6 +5227,7 @@ export const articles: Article[] = [
       { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
     ],
     related: [
+      { label: "Recliner market in India 2026", href: "/journal/recliner-market-in-india-2026" },
       { label: "What decides the price of a recliner", href: "/journal/what-decides-the-price-of-a-recliner" },
       { label: "Manual vs motorised recliners", href: "/journal/manual-vs-motorised-recliners" },
       { label: "Is a recliner worth buying?", href: "/journal/is-a-recliner-worth-buying" },
@@ -6077,6 +6098,7 @@ export const articles: Article[] = [
       { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
     ],
     related: [
+      { label: "Recliner market in India 2026", href: "/journal/recliner-market-in-india-2026" },
       { label: "How a Little Nap recliner is made", href: "/journal/how-a-little-nap-recliner-is-made" },
       { label: "Made-to-order recliners", href: "/journal/made-to-order-recliners" },
       { label: "Fifteen years of Little Nap", href: "/journal/fifteen-years-of-little-nap" },
@@ -8177,6 +8199,7 @@ export const articles: Article[] = [
       { label: "Little Nap FAQ", href: "https://www.littlenap.in/faqs" },
     ],
     related: [
+      { label: "Recliner market in India 2026", href: "/journal/recliner-market-in-india-2026" },
       { label: "Which colour recliner for your living room", href: "/journal/which-colour-recliner-for-living-room" },
       { label: "Recliner features explained", href: "/journal/recliner-features-explained" },
       { label: "Made-to-order recliners", href: "/journal/made-to-order-recliners" },
@@ -12675,6 +12698,7 @@ export const articles: Article[] = [
       { label: "Little Nap Recliners", href: "https://www.littlenap.in" },
     ],
     related: [
+      { label: "Recliner market in India 2026", href: "/journal/recliner-market-in-india-2026" },
       { label: "Recliner buying checklist", href: "/journal/recliner-buying-checklist" },
       { label: "How to choose a recliner", href: "/journal/how-to-choose-a-recliner" },
       { label: "Recliner questions answered", href: "/journal/recliner-questions-answered" },

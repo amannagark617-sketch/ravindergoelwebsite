@@ -39,6 +39,9 @@ export default function LittleNap() {
           <h2>{littleNap.placesTitle}</h2>
           <p>{littleNap.places.join(", ")}.</p>
           <p>{littleNap.craft}</p>
+          <p>
+            Where the industry is heading: <Link href="/journal/recliner-market-in-india-2026">the recliner market in India in 2026</Link>.
+          </p>
         </section>
         <Parallax className="split-photo" src="/images/ravinder-showroom-lean.jpg" alt="Ravinder Goel in a Little Nap Recliners showroom" />
       </div>
